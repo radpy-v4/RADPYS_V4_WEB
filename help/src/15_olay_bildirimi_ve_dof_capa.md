@@ -2,16 +2,16 @@
 {
   "pageTitle": "15. Radyasyon Olay Bildirimi ve DÖF / CAPA (Kök Neden Analizi) — RADPYS v4 Kullanım Kılavuzu",
   "h1": "Olay Bildirimi ve DÖF (CAPA)",
-  "lead": "Radyasyon alanlarında oluşan kazaları, ramak kala olayları ve uygunsuzlukları SKS 6.1 uyumlu 3 adımlı bildirim sihirbazıyla (anonim seçenekli) kayıt altına alır; 1 ve 3 iş günlük NDK yasal süre takibini, olaya bağlı veya bağımsız DÖF yönetimini, açık DÖF kapatma emniyet kilidini ve tek sayfalık antetli resmi PDF tutanak çıktısını yönetmenizi sağlar.",
+  "lead": "Olay ve ramak kala bildirimlerini kaydeder, atanmış inceleyicinin sonucunu yönetici kararına taşır ve gerekiyorsa DÖF'ü kanıtlarıyla birlikte yönetici onayında sonuçlandırır. NDK bildirimi her olay veya DÖF için zorunlu değildir; zorunlu kayıtların kriterleri mevzuat incelemesi sonrasında belirlenecektir.",
   "overviewId": "overview",
   "badges": [
     {
-      "text": "SKS 6.1 & NDK RSGD-KLV-005",
-      "tone": "rose"
+      "text": "SKS 6.1 & Geçici NDK Takibi",
+      "tone": "amber"
     }
   ],
   "readingTime": "6 Dakika",
-  "legalNote": "<strong>Yasal Güvence:</strong> Anonim ramak kala ve olay bildirimleri SKS 6.1 güvenlik kültürü gereği resmi olarak geçerlidir; tamamlanmamış açık DÖF faaliyeti bulunan hiçbir olay dosyası kapatılamaz."
+  "legalNote": "<strong>NDK notu:</strong> Hangi olay ve DÖF'lerin NDK'ya bildirileceği henüz kesinleştirilmemiştir. Zorunlu olarak işaretlenen kayıtlar için şimdilik olay tarihinden itibaren 10 takvim günü kullanılır; bu geçici kurum içi takip süresi mevzuat yorumu değildir."
 }
 ---
 
@@ -19,85 +19,86 @@
 
 :::recipe Kısa Reçete: Olay Bildirimi, DÖF Takibi ve Resmi Tutanak | 20 SANİYELİK AKIŞ
 ### 1. İstenen Sonuç | slate
-İstenmeyen radyolojik olayların ve ramak kala durumların yasal NDK süreleri kaçırılmadan incelenmesi, düzeltici önlemlerin tamamlanması ve tek sayfa resmi tutanakla mühürlenmesi.
+Olayın atanmış sorumlu tarafından incelenmesi, yönetici kararının izlenmesi ve gerekli DÖF'ün kanıtlarıyla tamamlanıp yönetici onayıyla kapatılması.
 
 ### 2. Yapılacak İşlem | cyan
-<strong>Yeni Olay Bildirimi</strong> sekmesinden olayı kaydedin (veya doğrudan <strong>[Yeni DÖF Ekle]</strong> açın); <strong>[İncele ve DÖF Yönet]</strong> üzerinden 4 adımlı inceleme penceresinde sorumlu atayın, NDK bildirimini işleyin ve tüm DÖF'ler bitince <strong>[Olayı Kapat ve Tamamla]</strong> ile <strong>[Resmi Tutanağı Yazdır / PDF]</strong> adımlarını çalıştırın.
+Yönetici sorumlu atamasını kaydedip incelemeyi başlatır. İnceleyen kendi panelinde bulguları ve varsa kanıtları yöneticiye gönderir; yönetici düzeltme isteyebilir, DÖF açabilir veya DÖF gerekmiyorsa olayı kapatabilir. DÖF sonucu en az 50 karakterle açıklanır ve yönetici onayı beklenir.
 
 ### 3. Sistem Etkisi | emerald
-Hafta sonu ve resmi tatiller hariç tutularak 1 veya 3 iş günlük NDK süresi geri sayılır; cihaz kaynaklı olaylarda kurum içi arıza istatistik kaydı açılır; açık DÖF varken dosya kapatma engellenir.
+Yönetici kararı, DÖF onayı ve isteğe bağlı kanıtlar işlem geçmişinde saklanır. Son açık DÖF yönetici tarafından onaylanınca olay kapanır ve inceleyici ile bildirimi yapan kişiye sonuç bildirimi gönderilir.
 
-- [metric] NDK Bildirim Süresi | Acil 1 İş Günü / Diğer 3 İş Günü | rose
+- [metric] Geçici NDK Takibi | Zorunlu işaretlenen kayıtta 10 Takvim Günü | amber
 - [metric] Bildirim Sihirbazı | 3 Adım (Anonim Destekli) | cyan
-- [metric] İnceleme Akışı | 4 Adımlı Doğal Süreç | amber
-- [metric] Kalite Kilidi | Açık DÖF Varken Kapanmaz | emerald
+- [metric] DÖF Değerlendirmesi | En Az 50 Karakter | rose
+- [metric] Kanıt | Gerekliyse Eklenir; Zorunlu Değildir | emerald
 :::
 
 ## 5N1K Kural ve Arayüz Çözümleme Tablosu {#5w1h}
 
-*Anonim bildirim, NDK yasal iş günü sayacı, bağımsız DÖF, açık DÖF kapatma kilidi ve resmi PDF tutanağı kuralları.*
+*İnceleme sonucu, yönetici kararı, DÖF onayı, isteğe bağlı kanıt ve geçici NDK takip kuralı.*
 
 | NE? (Bileşen / Kontrol) | NEDEN? (Amacı) | NASIL? (Çalışma Mantığı) | NE ZAMAN? (Tetiklenme) | KİM? (Yetkili Rol) |
 | --- | --- | --- | --- | --- |
 | <strong>3 Adımlı Bildirim &amp; [Anonim Bildirim Yap]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Yeni Olay Bildirimi, Otomatik Liste Dönüşü &amp; Anlık RKS/Birim Bildirimi</span> | Kaza ve ramak kala olaylarını çalışanı çekindirmeden yalnızca ilgili birime kaydetmek, kayıt sonrası listeye dönmek ve ilgili sorumlu/RKS'yi gecikmeden haberdar etmek. | Tarih, birim, şiddet, kategori, alt detay ve kök nedenleri toplar; ek açıklamayı yalnızca açıklama gerektiren seçeneğe yazar, anonim işaretlenirse kimliği gizler, kokpit/raporlarda yalnızca yetkili birim kapsamını gösterir, kayıt tamamlandığında veya onaylandığında yönetici, ilgili birim sorumlusu ve aktif RGS/RKS görevlilerine anlık bildirim göndererek kullanıcıyı doğrudan olay listesi sekmesine döndürür. | Olay veya ramak kala anında / onayında. | Tüm Personel |
-| <strong>NDK Süre Sayacı ve [NDK Bildir]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">1 İş Günü / 3 İş Günü &amp; Bildirim No</span> | Radyolojik kazalarda NDK'ya yasal sürede bildirim yapılmasını ve son tarih ile evrak numarasının korunmasını sağlamak. | Hafta sonu ve resmi tatilleri dışarıda bırakarak acil kazada 1 iş günü, diğer olaylarda 3 iş günü geri sayar; inceleme ekranında kalan günü ve gecikme durumunu canlı gösterir, bildirim yapıldığında son bildirim tarihini bozmadan NDK bildirim numarasını tarihçeye işler. | Radyolojik olay kaydında ve bildirimde. | RKS / Birim Sorumlusu |
-| <strong>Yetkili Sorumlu Havuzu ve Tek Adımda İnceleme Kaydı</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">2. Adım: Atomik İnceleme, Yetki &amp; Onay Koruması</span> | İncelemeyi olayın yaşandığı birimin sorumlusuna veya RKS'ye devretmek, salt-okunur rolleri kilitlemek ve onay sürecinde parçalı talep oluşmasını önlemek. | Listede birim sorumlusunu öncelikli (`[Birim Sorumlusu]`) gösterir ve seçimi sonraki adıma geçerken otomatik kaydeder; sorumlu atama ile durum/kapanış güncellemesini tek atomik işlem ve tek onay talebiyle saklar, satır seçildiğinde salt-okunur kullanıcılara kapalı olan aksiyon butonlarını yeniden açmaz. | İnceleme süreci başlatıldığında ve güncellendiğinde. | Yönetici / RKS |
-| <strong>[Yeni DÖF Ekle] (Bağlı / Bağımsız Faaliyet)</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Araç Çubuğu &amp; İnceleme 3. Adım</span> | Olaya bağlı önlemlerin yanında kurum geneli önleyici kalite iyileştirmeleri de açabilmek. | Açık bir olaya bağlanabilir veya bağımsız seçilir; Planlandı, Devam Ediyor, Tamamlandı ve İptal aşamalarıyla yönetilir, cihaz arızası içeren olayda kurum içi arıza istatistik kaydı oluşturur. | DÖF planlanırken ve güncellenirken. | RKS / Kalite Sorumlusu |
-| <strong>Açık DÖF Kapatma &amp; İptal Emniyet Kilidi</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Olayı Kapat ve Tamamla] &amp; Rapor Kapsamı</span> | Tamamlanmamış veya planlanmış DÖF varken olay dosyasının kapatılmasını önlemek ve bitiş günü kayıtlarını koruyup iptal edilenleri ayırmak. | Tamamlanmamış veya planlanmış tek bir DÖF varsa hem doğrudan güncellemede hem onay akışında kapatmayı kilitler; iptal edilen olaylarda gerekçe, tarih ve kullanıcıyı kaydederek bekleyen kaza sayacından çıkarır, tarih aralığı raporlarında bitiş gününün tamamını (23:59'a kadar) dahil eder. | Dosya kapatma, iptal ve raporlamada. | Sistem Kilidi / Yönetici |
-| <strong>[Resmi Tutanağı Yazdır / PDF]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Tek Sayfa A4 SKS/NDK Tutanağı (Arka Plan Hazırlık)</span> | Denetimlere kurum antetli, gerçek aktif RKS imzalı ve yasal süre bilgili resmi kanıt belgesini ekranı dondurmadan sunmak. | Kurum anteti, doküman takip kartı, şiddet ve NDK rozetleri ile aktif RKS görevlendirmesinden alınan gerçek sorumlu adını ve olayın gerçek 24 saat / 72 saat yasal süresini arka planda hazırlayarak tek A4 PDF olarak üretir; liste ve inceleme yüklemelerinde arayüz akıcılığını korur. | İnceleme sırasında ve kapanışta. | RKS / Kalite Birimi |
-| <strong>DÖF Sorumlu Zorunluluğu, E-Posta Doğrulaması ve Otomatik Filtre Sıfırlama</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Olay &amp; DÖF İş Akışı</span> | Sorumlusuz düzeltici faaliyet açılmasını, hatalı iletişim adresi girilmesini ve filtrelenmiş listede ilgili olayın gözden kaçmasını önlemek. | Tüm DÖF ekleme akışlarında sorumlu personel seçimini ve geri bildirim e-posta biçim kontrolünü zorunlu kılar; dış bağlantıdan belirli bir olay seçildiğinde aktif süzgeç gizliyorsa filtreleri sıfırlayarak kaydı öne getirir. | DÖF eklerken, bildirim kaydederken veya olay bağlantısına tıklarken. | RKS / Kalite Sorumlusu / Yönetici |
+| <strong>NDK Takip Süresi</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Geçici 10 Takvim Günü</span> | NDK bildirimi zorunlu olarak işaretlenen kayıtların geçici son tarihini izlemek. | Yönetici panelindeki NDK bildirimi yalnızca gerekli olarak işaretlenen kayıtlarda kullanılabilir. Süre olay tarihinden başlar ve 10 takvim günü olarak hesaplanır. Hangi olay ve DÖF'lerin zorunlu olduğu mevzuat incelemesi sonrasında belirlenecektir; tüm kayıtlar otomatik olarak zorunlu sayılmaz. | Bir kayıt NDK bildirimi gerekli olarak işaretlendiğinde. | Yetkili Yönetici / RKS |
+| <strong>Yönetici ve İnceleyici Panelleri</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Rol Odaklı Olay İncelemesi</span> | Her kullanıcının yalnızca kendi görevine ait işlem ve kararları görmesini sağlamak. | Yönetici tek işlemle sorumlu atamasını kaydedip incelemeyi başlatır. Atanmış inceleyici ayrı panelde bulguları ve varsa kanıtları yöneticiye gönderir; yönetici gerekçeyle düzeltme isteyebilir, DÖF açabilir veya DÖF gerekmiyorsa olayı kapatabilir. İnceleyici kendi süreç tarihçesini görür; satıra çift tıklayarak önceki değer, yeni değer ve gerekçeyi inceler. | Atama, inceleme veya düzeltme gerektiğinde. | Yönetici / Atanmış İnceleyici |
+| <strong>DÖF Sonucu ve Yönetici Onayı</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">En Az 50 Karakter</span> | DÖF faaliyetinin sonucunu değerlendirilebilir biçimde kaydetmek ve onaysız kapanışı önlemek. | Araştırma sorumlusu etkinlik değerlendirmesini en az 50 karakterle yöneticiye gönderir. Yönetici onaylayabilir veya gerekçeyle geri gönderebilir; son açık DÖF onaylandığında olay kapanır. | DÖF araştırması tamamlandığında. | Atanmış Araştırma Sorumlusu / Yönetici |
+| <strong>İsteğe Bağlı Kanıt</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Belge veya Fotoğraf</span> | İnceleme veya DÖF sonucunu destekleyen kanıtı gerektiğinde olay kaydıyla ilişkilendirmek. | Kanıt zorunlu değildir. Bildiren, inceleyici veya yönetici gerekiyorsa belge ya da fotoğraf ekleyebilir; dosya şifreli evrak kasasında tutulur ve ilgili olay/DÖF'e bağlanır. | Sonuç hazırlanırken veya yönetici kapanış kararı vermeden önce. | Bildiren / İnceleyici / Yönetici |
+| <strong>[Resmi Tutanağı Yazdır / PDF]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Olay ve DÖF Sonuç Tutanağı</span> | İnceleme ve kapanış sonuçlarını kayıt altına alınabilir bir tutanakla sunmak. | Mevcut olay ve DÖF bilgilerini tutanak çıktısına aktarır. NDK bildirimi zorunluluğu ve yasal süre, mevzuat incelemesi tamamlanana kadar bu çıktıdan bağımsız değerlendirilir. | İnceleme ve kapanış sonrasında. | Yetkili Kullanıcı |
+| <strong>DÖF Sorumlusu ve Sonuç Bildirimi</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Olay &amp; DÖF İş Akışı</span> | DÖF çalışmasının atanmış sorumlu tarafından yürütülmesini ve karar sonucunun ilgililere ulaşmasını sağlamak. | Atanmış inceleyici DÖF araştırma sorumlusu olur. Yönetici son kararı verdikten sonra inceleyiciye ve bildirimi yapan kişiye sonuç bildirimi gönderilir. | DÖF açılıp yönetici tarafından sonuçlandırıldığında. | Atanmış İnceleyici / Yönetici |
 
 ## Kritik Sahada Yanlış Bilinen Kurallar (Mit Avcısı) {#myth-buster}
 
-:::myth Açık DÖF Varken Olay Kapatılabilir mi ve Olaydaki Cihaz Arızası Harici Servise Çağrı Açar mı?
+:::myth Her Olay NDK'ya Bildirilir mi ve DÖF Kanıtı Zorunlu mudur?
 ### Yanlış Algı
-<em>"Olayı acilen kapatmak için açık duran DÖF faaliyeti olsa bile dosyayı Kapalı yapabiliriz; ayrıca olayda cihaz arızası seçtiğimizde yetkili teknik servise otomatik iş emri gider."</em>
+<em>"Her olay ve DÖF NDK'ya bildirilmelidir; ayrıca DÖF'ü kapatmak için mutlaka kanıt yüklenmelidir."</em>
 
 ### Gerçek Sistem Mantığı
-<strong>İkisi de doğru değildir.</strong> Açık ve tamamlanmamış bir DÖF faaliyeti varken sistem olay kapatma işlemini kesinlikle kilitler; her faaliyet tamamlanmalı veya gerekçeli iptal edilmelidir. Cihaz kaynaklı olaylarda açılan kayıt ise yalnızca kurum içi Radyasyon Güvenliği Komitesi arıza-kaza istatistiğini izlemek içindir; harici bakım firmasına resmi servis çağrısı göndermez (harici servis Modül 19'dan yönetilir).
+<strong>Bu iki kural da geçerli değildir.</strong> NDK'ya bildirim kriterleri mevzuat incelemesi sonrasında tanımlanacaktır; şimdilik yalnızca NDK bildirimi gerekli olarak işaretlenen kayıtlarda olay tarihinden başlayan 10 takvim günlük geçici kurum içi takip süresi kullanılır. Kanıt zorunlu değildir; gerekiyorsa belge veya fotoğraf eklenebilir. DÖF ise yönetici onayı olmadan kapanmaz.
 :::
 
 ## Süreç Akış Şeması {#workflow}
 
 ```mermaid
 flowchart TB
- subgraph S1 ["1. AŞAMA: BİLDİRİM VE NDK SÜRE TAKİBİ"]
+ subgraph S1 ["1. AŞAMA: BİLDİRİM VE İNCELEME"]
   direction LR
-  A(["Masaüstü veya Mobil Web Bildirimi"]) --> B["3 Adımlı Form: Künye, Kök Neden, Tanım"]
-  B --> C{"NDK Bildirimi<br/>Gerekli mi?"}
-  C -->|Evet| D["1 veya 3 İş Günü Sayacı Başlar"]
-  C -->|Hayır| E["Kurum İçi SKS İncelemesi"]
+  A(["Masaüstü veya Web Bildirimi"]) --> B["Olay tarihi ve bildirim bilgileri kaydedilir"]
+  B --> C["Atanmış inceleyici sonucu yöneticiye gönderir"]
  end
 
- subgraph S2 ["2. AŞAMA: 4 ADIMLI İNCELEME VE DÖF"]
+ subgraph S2 ["2. AŞAMA: YÖNETİCİ KARARI VE DÖF"]
   direction LR
-  F["1: Künye → 2: İnceleme ve Sorumlu Atama"] --> G["3: Bağlı / Bağımsız DÖF Faaliyetleri"]
-  G --> H{"Tüm DÖF'ler<br/>Tamamlandı mı?"}
-  H -->|Açık DÖF Var| I["ENGEL: Kapatma Kilitlenir"]
+  D{"Yönetici kararı"}
+  D -->|Düzeltme / ek inceleme| E["İnceleyiciye geri gönderilir"]
+  D -->|DÖF aç| F["Sorumlu araştırmayı tamamlar ve sonucu gönderir"]
+  D -->|DÖF gerekmiyor| G["Yönetici olayı kapatır"]
  end
 
- subgraph S3 ["3. AŞAMA: KAPANIŞ VE RESMİ TUTANAK"]
+ subgraph S3 ["3. AŞAMA: DÖF ONAYI VE BİLDİRİM"]
   direction LR
-  J["Zorunlu Kapanış Notu &amp; Olayı Kapat"] --> K(["Tek Sayfa Antetli Resmi A4 PDF Tutanak"])
+  F --> H{"Yönetici onayı"}
+  H -->|Düzeltme gerekli| E
+  H -->|Onayla| I["Açık DÖF kalmadıysa olay kapanır"]
+  I --> J(["İnceleyiciye ve bildirene sonuç bildirimi"])
  end
 
- D & E ==> F
- H -->|Tamamlandı| J
+ C ==> D
 ```
 
-1. **Bildirim ve NDK Süresi:** Masaüstü veya sahadan anonim seçenekli 3 adımlı olay bildirimi açılır; radyolojik olaylarda hafta sonu hariç 1 veya 3 iş günlük NDK geri sayımı işler.
-2. **4 Adımlı İnceleme ve DÖF:** Birim sorumlusu veya RKS atanıp düzeltici/önleyici faaliyetler yürütülür; açık DÖF kaldığı sürece dosya kapanışı sistem tarafından engellenir.
-3. **Kapanış ve Resmi Tutanak:** Tüm DÖF faaliyetleri bittiğinde zorunlu kapanış notuyla dosya kapatılır ve tek sayfalık antetli resmi SKS/NDK PDF tutanağı alınır.
+1. **Bildirim ve inceleme:** Olay tarihi başlangıç kabul edilir; atanmış inceleyici bulgularını tamamlayıp sonucu yöneticiye gönderir.
+2. **Yönetici kararı:** Yönetici düzeltme/ek inceleme isteyebilir, DÖF açabilir veya DÖF gerekmiyorsa olayı kapatabilir. Geri gönderme gerekçesi zorunludur.
+3. **DÖF onayı ve sonuç:** Sorumlu en az 50 karakterlik değerlendirmeyi gönderir; kanıt varsa ekler. Yönetici onaylar veya gerekçeyle geri gönderir. Son DÖF onaylandığında olay kapanır ve inceleyici ile bildirene sonuç bildirimi gider.
 
 ## Arayüz Ekran Görünümleri {#screenshots}
 
-![Olay Bildirimi ve DÖF Yönetimi Ana Ekranı | Kalite > Olay Bildirimi ve DÖF (CAPA) Yönetimi | Ana Liste, NDK Sayacı & Hızlı DÖF | rose](assets/img/15_1_olay_bildirim_ve_dof_yonetimi_ana_ekran.png)
+![Olay Bildirimi ve DÖF Yönetimi Ana Ekranı | Kalite > Olay Bildirimi ve DÖF (CAPA) Yönetimi | Ana Liste ve DÖF Takibi | rose](assets/img/15_1_olay_bildirim_ve_dof_yonetimi_ana_ekran.png)
 
-![Olay İnceleme Sihirbazı 1. Adım Olay Künyesi | Olay Bildirimi > İncele ve DÖF Yönet | 1. Adım: Olay Künyesi | cyan](assets/img/15_2_1_olay_inceleme_ve_dof_dialog.png)
+![Olay İnceleme Penceresi | Olay Bildirimi > İnceleme ve DÖF Yönetimi | Olay Bilgileri | cyan](assets/img/15_2_1_olay_inceleme_ve_dof_dialog.png)
 
-![Olay İnceleme Sihirbazı 2. Adım İnceleme ve Atama | Olay Bildirimi > İncele ve DÖF Yönet | 2. Adım: İnceleme, NDK & Sorumlu Atama | amber](assets/img/15_2_2_olay_inceleme_ve_dof_dialog.png)
+![İnceleme Sorumlusu ve NDK Takibi | Olay Bildirimi > İnceleme ve DÖF Yönetimi | Atama ve Geçici Takip | amber](assets/img/15_2_2_olay_inceleme_ve_dof_dialog.png)
 
-![Olay İnceleme Sihirbazı 3. Adım DÖF ve Kapanış | Olay Bildirimi > İncele ve DÖF Yönet | 3. Adım: DÖF Planlama & Kapanış Kilidi | emerald](assets/img/15_2_3_olay_inceleme_ve_dof_dialog.png)
+![DÖF ve Olay Kapanış Bilgileri | Olay Bildirimi > İnceleme ve DÖF Yönetimi | DÖF Sonucu ve Kapanış | emerald](assets/img/15_2_3_olay_inceleme_ve_dof_dialog.png)
 
 ## Adım Adım İşlem Rehberi {#step-by-step}
 
@@ -107,16 +108,17 @@ flowchart TB
 2. **1. Adım: Olay Temel Bilgileri** bölümünde tarih, birim (gerekirse **[Diğer (Serbest Yaz)]**), olay sonucu ve bildireni seçin (kimliğinizi gizlemek için **[Anonim Bildirim Yap]** veya e-posta dönüşü için **[Geri Bildirim İstiyorum]** işaretleyebilirsiniz).
 3. **[İleri]** butonlarıyla **2. Adım: Olay Sınıflandırması** (kategori, alt detaylar, olası kök nedenler) ve **3. Adım: Açıklamalar ve Öneriler** alanlarını doldurup **[Gönder / Olayı Bildir]** butonuna basın.
 
-### 2. 4 Adımlı İnceleme Sihirbazı, Sorumlu Atama ve DÖF Yönetimi
+### 2. İnceleme Sonucunu Gönderme ve Yönetici Kararı
 
-1. Ana listeden bir satır seçip **[İncele ve DÖF Yönet]** butonuna tıklayın; 1. adımda olay künyesini inceleyip 2. adıma geçin, **[İncelemeye Al]** veya **[NDK Bildir]** işlemlerini yapın ve listeden yetkili sorumluyu seçin (**[Sonraki Adım]**'a geçerken atama otomatik kaydedilir).
-2. 3. adımda **[Faaliyet Başlat]** ile Düzeltici, Önleyici veya İyileştirici DÖF tanımlayın; tamamlanan aksiyonlarda **[Seçili DÖF'ü Tamamlandı Yap]** butonunu kullanın (olaydan bağımsız genel kalite iyileştirmeleri için ana araç çubuğundaki **[Yeni DÖF Ekle]** butonu kullanılabilir).
-3. 4. adımda tüm DÖF'lerin kapandığı doğrulandıktan sonra kapanış notunu yazıp **[Olayı Kapat ve Tamamla]** butonuna basın; **[Resmi Tutanağı Yazdır / PDF]** ile antetli resmi tutanağı, ana çubuktaki **[Excel]** ve **[Trend Raporu]** ile toplu analizleri alın.
+1. Yönetici inceleme sorumlusunu seçip **[Atamayı Kaydet ve İncelemeyi Başlat]** düğmesine basar. Atama kaydı ve inceleme başlangıcı tek işlemde yapılır.
+2. Atanmış inceleyici kendi panelinde bulgularını yazar, gerekliyse kanıt ekler ve **[İncelemeyi Yöneticiye Gönder]** düğmesine basar. Yönetici geri gönderirse gerekçe kullanıcının panelinde ve süreç tarihçesinde görünür; tarihçe satırına çift tıklanarak tüm ayrıntılar incelenebilir.
+3. Yönetici **[Düzeltme / Ek İnceleme İste]**, **[DÖF Aç]** veya **[DÖF Olmadan Olayı Kapat]** kararlarından birini verir. NDK bildirimi yalnızca gerekli olarak işaretlenmiş kayıtlarda yönetici panelinden yapılabilir. Düzeltme/ek inceleme talebinde gerekçe yazılması gerekir.
+4. DÖF açıldığında atanmış inceleyici araştırma sorumlusu olur. Sorumlu en az 50 karakterlik sonuç değerlendirmesini gönderir ve gerekiyorsa kanıt ekler; yönetici DÖF sonucunu onaylar veya gerekçeyle geri gönderir. Son açık DÖF onaylandığında olay kapanır.
 
-### 3. Saha Web Portalından Olay Bildirimi ve Yönetici Analizi
+### 3. Sonuç bildirimi ve NDK takibi
 
-1. Klinik personeli cep telefonu veya tabletten Web Portalındaki 3 adımlı bildirim formunu doldurarak anında kaza veya ramak kala kaydı açabilir; kayıt açıldığı anda masaüstü yönetici ekranında görünür.
-2. Kalite ve hastane yönetimi Web Portalındaki **Olay Bildirimi** yönetim panelinden bekleyen DÖF sayılarını, NDK bildirim sürelerini ve aylık olay trendini canlı olarak takip eder.
+1. Yönetici olay veya DÖF hakkında nihai kararı verdikten sonra inceleyiciye ve bildirimi yapan kişiye sonuç bildirimi gönderilir.
+2. NDK bildirimi her olay veya DÖF için zorunlu değildir. Zorunlu bildirim kriterleri mevzuat incelemesi sonrasında tanımlanacaktır; şimdilik NDK bildirimi gerekli olarak işaretlenen kayıtlarda olay tarihinden itibaren 10 takvim günlük geçici takip süresi kullanılır.
 
 ## Sıkça Sorulan Sorular (SSS) {#faq}
 
@@ -130,6 +132,15 @@ Açık DÖF faaliyeti varken olayın kapatılması emniyet kilidiyle engellenir.
 ### Olaydan açılan cihaz arıza kaydı teknik servise resmi iş emri gönderir mi?
 Hayır. Bu bağlantı yalnızca kurum içinde olay-arıza ilişkisini ve istatistiklerini izlemek içindir; harici bakım veya teknik servis firmasına resmi çağrı göndermez. Teknik servis ve arıza takibi Cihaz Arıza, Bakım ve QC modülünden yürütülür.
 
-### NDK yasal bildirim süresi nasıl hesaplanır?
-Süre olay tarihinden itibaren başlar; acil kazalarda 1 iş günü, diğer radyolojik olaylarda 3 iş günü olarak hesaplanır. Hafta sonu günleri ve resmi tatiller iş günü hesabına dahil edilmez.
+### NDK bildirimi her olay ve DÖF için zorunlu mudur?
+Hayır. Hangi olay ve DÖF'lerin NDK'ya bildirilmesinin zorunlu olduğu mevzuat incelemesi sonrasında belirlenecektir. Şimdilik yalnızca gerekli olarak işaretlenen kayıtlar için olay tarihinden başlayan 10 takvim günlük geçici kurum içi takip süresi uygulanır; bu süre mevzuat kuralı olarak değerlendirilmemelidir.
+
+### İnceleme ve DÖF kararını kim verir?
+Atanmış inceleyici olay bulgularını ve gerekiyorsa DÖF araştırma sonucunu yöneticiye gönderir. Yönetici düzeltme/ek inceleme isteyebilir, DÖF açabilir veya DÖF gerekmiyorsa olayı kapatabilir; DÖF sonucu da yönetici onayıyla tamamlanır.
+
+### DÖF kapatılırken kanıt yüklemek zorunlu mudur?
+Hayır. Kanıt zorunlu değildir. İnceleyici, bildirimi yapan kişi veya yönetici gerekiyorsa kapanıştan önce belge ya da fotoğraf ekleyebilir.
+
+### DÖF sonucu için asgari değerlendirme uzunluğu nedir?
+DÖF araştırma sorumlusu faaliyetin nasıl sonuçlandığını en az 50 karakterle açıklamalıdır. Yönetici onaylamadan DÖF ve buna bağlı olay kapanmaz.
 :::

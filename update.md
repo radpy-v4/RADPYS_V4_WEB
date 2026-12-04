@@ -6,6 +6,45 @@ Bu kılavuz; **RADPYS V4 Kurumsal Radyasyon ve Personel Yönetim Sistemi** kapsa
 
 ---
 
+## RADPYS V4.0.6.18: Olay İncelemede Rol Odaklı Ekranlar ve Daha Açık Süreç Tarihçesi (3 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **Yönetici için tek atama adımı:** Sorumlu ataması kaydedilirken inceleme aynı işlemle başlatılır; ayrı ve benzer amaçlı düğmelerin oluşturduğu karışıklık giderilir.
+- **İnceleme başlangıç notu:** Yönetici, atama sırasında inceleyiciye kısa bir not iletebilir. DÖF çalışma alanı yönetici DÖF kararı verdikten sonra açılır.
+- **İnceleyici için ayrı çalışma alanı:** Atanmış inceleyici olay bilgilerini görür, bulgularını yazar, gerekliyse kanıt ekler ve sonucu yöneticiye gönderir.
+- **Geri gönderme nedenleri ve tarihçe:** Yönetici düzeltme istediğinde gerekçe inceleyici panelinde görünür. Tarihçe kayıtlarının ayrıntıları açılarak önceki değer, yeni değer ve işlem açıklaması okunabilir.
+- **NDK bildirimi:** Bildirim düğmesi yönetici karar alanındadır ve yalnızca gerekli olarak işaretlenen olaylarda kullanılabilir. Zorunluluk kriterleri mevzuat incelemesi sonrasında belirlenecektir.
+
+### Fayda Odaklı Açıklamalar
+
+Yönetici ve inceleyici ekranlarının ayrılması, her kullanıcının kendi sorumluluğundaki işlemleri görmesini sağlar. İnceleyici geri gönderme gerekçesini ve önceki işlem ayrıntılarını aynı kayıtta inceleyerek düzeltme ihtiyacını daha net anlayabilir.
+
+## RADPYS V4.0.6.17: Güvenli Olay İncelemesi, Yönetici Kararı ve DÖF Onayı (3 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **İnceleme Sonucu ve Yönetici Kararı:** Atanmış inceleme sorumlusu bulgularını yöneticiye gönderir. Yönetici düzeltme veya ek inceleme isteyebilir, DÖF açabilir ya da DÖF gerekmiyorsa olayı kapatabilir.
+- **DÖF Sonuç Onayı:** DÖF sorumlusu faaliyetin sonucunu en az 50 karakterle açıklar. Yönetici onaylamadan DÖF ve bağlı olay kapanmaz; düzeltme gerektiğinde gerekçe ile geri gönderilebilir.
+- **İsteğe Bağlı Kanıt ve Sonuç Bildirimi:** Gerekli görülürse belge veya fotoğraf eklenebilir; kanıt yüklemek zorunlu değildir. Yönetici nihai kararı verdikten sonra inceleyiciye ve bildirimi yapan kişiye sonuç bildirimi iletilir.
+- **Geçici NDK Takibi:** Her olay veya DÖF NDK'ya bildirilmek zorunda değildir. Zorunlu bildirim kriterleri mevzuat incelemesi sonrasında belirlenecek; şimdilik gerekli olarak işaretlenen kayıtlar için olay tarihinden başlayan 10 takvim günlük geçici kurum içi takip süresi kullanılacaktır. Bu süre mevzuat kuralı değildir.
+
+> **Güncel not:** Önceki sürüm kayıtlarında geçen 1/3 iş günü veya 72 saat ifadeleri eski uygulama davranışını anlatır; güncel bir mevzuat hükmü değildir ve bu sürümdeki geçici takip yaklaşımıyla değiştirilmiştir.
+
+### Fayda Odaklı Açıklamalar
+
+#### 1. Kimin ne yapacağı ve kararın nerede beklendiği belli
+
+İnceleme sorumlusu bulgularını gönderir; yönetici düzeltme, DÖF veya kapatma kararını verir. DÖF açılması halinde atanmış inceleyici araştırma sorumlusu olarak sonucu yöneticiye sunar. Böylece inceleme ve nihai karar adımları birbirinden ayrılır.
+
+#### 2. Gerekçeli onay ve güvenli kapanış
+
+DÖF sonucu en az 50 karakterlik değerlendirmeyle yönetici incelemesine gider. Yönetici onayı olmadan DÖF tamamlanmaz; son açık DÖF onaylandığında bağlı olay kapanır. Kanıtlar yalnızca gerektiğinde eklenir ve ilgili kayıtla güvenli biçimde ilişkilendirilir.
+
+#### 3. NDK bildirimi için geçici ve açıkça sınırlı takip
+
+NDK bildiriminin zorunlu olduğu olay ve DÖF türleri ayrıca mevzuat incelemesi gerektirir. Bu kriterler tanımlanana kadar tüm kayıtlar NDK'ya bildirilmesi zorunlu kabul edilmez; yalnızca gerekli olarak işaretlenen kayıtlar için olay tarihinden itibaren 10 takvim günlük geçici takip yapılır.
+
 ## RADPYS V4.0.6.16: Personel Detay Sadeleşmesi, Toplu İçe Aktarım İyileştirmeleri ve Ekran Okunabilirlik Güncellemesi (25 Kasım 2026)
 
 ### Öne Çıkan Yenilikler
