@@ -6,6 +6,73 @@ Bu kılavuz; **RADPYS V4 Kurumsal Radyasyon ve Personel Yönetim Sistemi** kapsa
 
 ---
 
+## RADPYS V4.0.6.21: 6 Adımlı Birleşik Olay & DÖF İş Akışı, Bağımsız DÖF Sorumlusu ve Sadeleştirilmiş 3 Sekmeli Dosya Ekranı (11 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **Tek Adımda Doğrudan Kapatma veya Sorumlu Atama:** Yetkili yöneticiler yeni açılan bir olay bildirimini inceleme gerektirmeyen veya mükerrer durumlarda doğrudan gerekçesini yazarak kapatabiliyor ya da sorumlu atayıp inceleme başlatabiliyor.
+- **3 Sekmeli Birleşik "Olay ve DÖF Dosyası" Ekranı:** Karmaşık adım adım sihirbaz ve art arda açılan açılır pencereler kaldırıldı. Olay künyesi, inceleme bulguları, DÖF faaliyetleri, kanıt belgeleri ve süreç tarihçesi artık tek penceredeki **1. Özet ve İnceleme**, **2. DÖF ve Kanıtlar** ve **3. Süreç Tarihçesi** sekmelerinden yönetiliyor.
+- **İnceleme Sorumlusundan Bağımsız ve Çoklu DÖF Başlatma:** Yönetici DÖF açarken incelemeyi yapan kişiden farklı herhangi bir aktif personeli DÖF sorumlusu olarak atayabiliyor; aynı olaya paralel birden fazla DÖF tanımlanabiliyor veya mevcut bir DÖF onaylanırken tek tıkla yeni bir takip DÖF'ü başlatılabiliyor.
+- **DÖF Sorumlusu İçin Tek Ekranda Kanıt & Canlı 50 Karakter Sayacı:** Atanan DÖF sorumlusu artık olaya bağlı DÖF görevini aynı dosya penceresinde görebiliyor, kanıt ekleyebiliyor ve canlı karakter sayacı eşliğinde en az 50 karakterlik değerlendirmesini veri kaybı olmadan yönetici onayına gönderebiliyor.
+- **Ana Listede "Aşama" Rozeti & Rol Bazlı Yönetici Yetkisi:** Olay bildirimleri tablosuna iş akışının hangi aşamada olduğunu gösteren **Aşama** sütunu eklendi; karar yetkileri de kurumunuzun rol ve yetki matrisindeki yönetici rollerine uyumlu hale getirildi.
+
+### Fayda Odaklı Açıklamalar
+
+#### 1. Kopukluk Olmayan Kesintisiz Olay ve DÖF Süreci
+
+Önceki düzende DÖF sorumlusunun olaya bağlı görevini olay penceresinden görememesi ve yönetici kararlarının art arda açılan küçük diyalog pencerelerine dağılması ortadan kaldırıldı. Hem inceleme sorumlusu hem DÖF sorumlusu hem de yönetici aynı dosya içinde yalnızca kendi aşamasına ait net butonları ve metin alanlarını görür.
+
+#### 2. Gerçek Klinik İşleyişe Uygun Esnek DÖF Yönetimi
+
+Bir radyasyon olayı veya kalite uygunsuzluğu incelendikten sonra düzeltici/önleyici faaliyetin farklı bir teknik veya idari sorumluya verilmesi, birden fazla paralel aksiyon açılması ya da bir DÖF tamamlandığında yeni bir doğrulama DÖF'ü başlatılması artık kesintisiz biçimde desteklenir.
+
+---
+
+## RADPYS V4.0.6.20: Yıllık Eğitim Planı, Sadeleştirilmiş 5 Sekmeli Eğitim Yönetimi, Plan Bazlı Uyum Takibi ve Doğrulama Kodlu Sertifikalar (11 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **Yıllık Eğitim Planı (Kategori Bazlı Toplu & İsteğe Bağlı Tekil Eğitim):** Eğitim yöneticileri artık yıl bazlı faaliyet planını **Eğitim Kategorisi** (altındaki tüm eğitimleri tek seferde kapsayacak şekilde) veya isteğe bağlı tekil eğitim seçerek hazırlayabiliyor. Hedef **Hizmet Sınıfı** seçildiğinde katılımcı sayısı aktif personel listesinden otomatik hesaplanıyor; tek tuşla **[Atama Başlat]** üzerinden hedef personele toplu görev açılıyor ve plan resmi formatta Excel'e aktarılabiliyor.
+- **Sadeleştirilmiş 5 Sekmeli Eğitim Ekranı:** Masaüstü Hizmet İçi Eğitim modülü; **Yıllık Eğitim Planı**, **Uyum Raporu**, **Eğitim Atamaları**, **Eğitim Havuzu** ve **Soru Bankası** olarak beş net sekmeye ayrıldı. Formlar ana tabloları daraltmayacak şekilde bağımsız pencerelere taşındı; **Eğitim Atamaları** sekmesine yıl filtresi ve toplam kayıt özeti eklendi.
+- **Plan Bazlı Uyum Raporu & Personel İlerleme Kırılımı:** Uyum tablosu artık aynı personeli tekrar eden uzun listeler yerine yıllık plandaki her eğitim/kategori için tek özet satır gösteriyor. Satıra tıklandığında açılan **[Personel Detayı]** penceresinde her çalışanın tamamlama ilerlemesi (örneğin `8/11`), geçerlilik durumu ve doğrulama kodu tek satırda izlenebiliyor.
+- **Otomatik Onay & Doğrulama Kodlu Sertifikalar (Masaüstü & Web Portal):** Çalışanlar Web Portal'da doküman okuma onayını veya barajı geçen online sınavı tamamladığında eğitim otomatik olarak onaylanıyor ve 10 haneli benzersiz doğrulama koduna sahip sertifika anında oluşuyor. Web Portal'daki yeni **Sertifikalarım** sekmesinden ve masaüstü detay penceresinden tek tıkla A4 PDF sertifika indirilebiliyor.
+- **RD.F43 İmzalı Belge Sürüm Takibi & Okunmuş Bildirim Sekmeleri:** Kapatılan RD.F43 araştırma formlarında son imzalı belge doğrudan açılabiliyor ve gerekçeli revizyonlarda sürüm geçmişi korunuyor. Bildirim panelinde okunan bildirimler ayrı sekmeye taşındı ve açık görevler için 48 saatlik yeniden hatırlatma devreye alındı.
+
+### Fayda Odaklı Açıklamalar
+
+#### 1. Planlamadan Sertifikaya Kesintisiz Eğitim Zinciri
+
+Yıllık eğitim planında tanımlanan bir kategori veya tekil eğitim, tek adımda ilgili hizmet sınıfındaki tüm personele atanır; çalışan Web Portal üzerinden **"Kaldığın Yerden Devam Et"** şeridiyle eğitimine kaldığı yerden ulaşır ve sınavı geçtiğinde sertifikasını beklemeden alır.
+
+#### 2. Tekrar Etmeyen, Denetime Hazır Uyum Tabloları
+
+Denetim anında yüzlerce satır arasında personel aramak yerine doğrudan yıllık eğitim planındaki her faaliyetin genel tamamlama oranı görülür; eksik veya süresi yaklaşan personeller tek tıkla ayrı pencerede listelenip sertifikaları kontrol edilebilir.
+
+---
+
+## RADPYS V4.0.6.19: 12+12 ve 24 Saat Esnek Nöbet Devri, Satır İçi Rehberli RD.F43 Formları, Birim Kapsamlı Bildirimler ve İyileştirilmiş Olay/Eğitim Akışları (10 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **12+12 Nöbetlerde Gündüz, Gece veya 24 Saat Devir Seçeneği:** Aynı günde 12+12 saatlik gündüz ve gece nöbeti bulunan çalışanlar artık tek işlemle **24 Saat**, **Gündüz** veya **Gece** kapsamında devir ya da değişim havuzu ilanı açabiliyor. Devralacak meslektaş da 24 saatlik teklifin tamamını veya yalnızca Gündüz/Gece yarısını seçebiliyor; havuzda kısmi devralınan ilanın kalan yarısı otomatik olarak havuzda açık tutuluyor.
+- **RD.F43 ve Dozimetre Aksiyon Formlarında Satır İçi Sarı Zemin Rehberi:** Araştırma formu (RD.F43) ve dozimetre aksiyon pencerelerinde eksik veya hatalı giriş yapıldığında ekranı bölen açılır uyarı kutuları yerine doğrudan ilgili soru veya alan satırı **sarı zemin** ve yönlendirici açıklamayla vurgulanıyor; alan doldurulduğunda uyarı otomatik kayboluyor.
+- **Birim Kapsamlı Bildirimler ve Doğru Sayfa Yönlendirmesi:** Birim sorumluları artık yalnızca kendi yetkili birimlerine veya kendilerine atanan görevlere ait bildirimleri alıyor ve görüntülüyor. Bildirim panelindeki kayıtlara tıklandığında ilgili görev veya form ekranına doğrudan geçiş sağlanıyor; aylık nöbet planı yayınlandığında ise her nöbet günü için ayrı uyarı yerine personel başına tek bir özet bildirim gönderiliyor.
+- **NDK 72 Saat / 10 Gün Ayrımı, Standart Olay/DÖF Tutanağı ve Portal İyileştirmeleri:** Açık kaynak kazalarında 72 saatlik bildirim ile dozimetre anomalilerinde 10 iş günlük RD.F43 araştırma süresi ayrıştırıldı. Olay inceleme ve DÖF tutanak çıktıları kurumsal PDF düzenine kavuşturuldu; Web Portal Birim Nöbet Çizelgesi ay filtresi, RD.F43 çalışan beyanı kaydı, Dozimetre Kullanıcısı Beyanı hızlı geçiş butonu, DÖF/aksiyon kapatma, eğitim doküman görüntüleme ve soru düzenleme adımları düzeltildi.
+
+### Fayda Odaklı Açıklamalar
+
+#### 1. Tek Seferde 24 Saat veya Yarım Vardiya Devir Kolaylığı
+
+Özellikle 12+12 düzeninde çalışan birimlerde gündüz ve gece nöbetleri için ayrı ayrı iki devir kaydı açma zorunluluğu ortadan kalktı. Hem masaüstü hem de Web Portal Nöbet Değişim Merkezi üzerinden tek adımda tam 24 saatlik veya tek vardiyalık devir yapılabilmesi hatalı ve yarım kalan devir riskini önler.
+
+#### 2. Form Üzerinde Anında Yol Gösteren Sarı Zemin Uyarıları
+
+RD.F43 araştırma formu veya birim inceleme/kapatma pencereleri doldurulurken eksik kalan satırlar doğrudan form üzerinde sarı renkle işaretlenir ve kullanıcı ilk eksik satıra odaklanır. Böylece uzun formlarda hangi sorunun eksik kaldığı pop-up kapatmadan tek bakışta görülür.
+
+#### 3. Sadeleşen Bildirim Akışı ve Standart Resmi Çıktılar
+
+Birim yöneticilerinin başka birimlerin bildirimleriyle karşılaşması önlenirken aylık nöbet yayınlarında oluşan bildirim kalabalığı tek mesaja indirildi. Olay ve DÖF tutanaklarının diğer resmi evraklarla aynı formata getirilmesi denetim dosyalarında bütünlük sağlar.
+
 ## RADPYS V4.0.6.18: Olay İncelemede Rol Odaklı Ekranlar ve Daha Açık Süreç Tarihçesi (3 Aralık 2026)
 
 ### Öne Çıkan Yenilikler

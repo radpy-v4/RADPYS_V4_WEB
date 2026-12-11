@@ -29,7 +29,7 @@
           </div>
           <div class="flex flex-col">
             <span class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
-              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.18</span>
+              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.21</span>
             </span>
             <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Kullanım Kılavuzu &amp; Karar Destek Portalı</span>
           </div>
@@ -157,18 +157,46 @@
     </thead>
     <tbody class="divide-y divide-slate-100 dark:divide-slate-800/60 font-medium text-slate-600 dark:text-slate-300">
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Yıllık Eğitim Planı &amp; [Atama Başlat]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Kategori Bazlı Toplu / Tekil Planlama &amp; [Excel İndir]</span></td>
+        <td class="py-3.5 px-4">Yıllık eğitim takvimini hizmet sınıfına göre planlayıp tek adımda tüm hedef personele görev açmak.</td>
+        <td class="py-3.5 px-4">Kategori seçildiğinde altındaki tüm aktif eğitimleri (veya isteğe bağlı tekil eğitimi) kapsar; hedef hizmet sınıfına göre katılımcı sayısını otomatik hesaplar ve <strong>[Atama Başlat]</strong> ile toplu görev oluşturur.</td>
+        <td class="py-3.5 px-4">Yıllık planlama ve dönem başlangıcında.</td>
+        <td class="py-3.5 px-4">Eğitim Sorumlusu / RKS</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Plan Bazlı Uyum Raporu &amp; [Personel Detayı]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Sertifika PDF İndir] &amp; İlerleme (X/Y)</span></td>
+        <td class="py-3.5 px-4">Aynı personeli tekrar etmeden her yıllık plan eğitimindeki kurumsal uyumu ve bireysel ilerlemeyi izlemek.</td>
+        <td class="py-3.5 px-4">Ana tabloda yıllık plandaki her eğitim/kategori için tek özet satır sunar; satıra çift tıklandığında açılan pencerede personelin ilerleme oranını, doğrulama kodunu ve onaylı PDF sertifika çıktısını gösterir.</td>
+        <td class="py-3.5 px-4">Denetim ve rutin takipte.</td>
+        <td class="py-3.5 px-4">Kalite / RKS / Yönetim</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Eğitim Atamaları &amp; Yıl Filtresi</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Yeni Atama] &amp; [Atamayı İptal Et]</span></td>
+        <td class="py-3.5 px-4">Açılan görevlerin son tarih, okuma, sınav puanı/deneme ve tamamlanma durumlarını tek listede takip etmek.</td>
+        <td class="py-3.5 px-4">Yıl, eğitim, birim ve durum süzgeçleriyle atamaları listeler; aynı personele aynı eğitim için ikinci kez bekleyen görev açılmasını engeller ve toplam kayıt özetini gösterir.</td>
+        <td class="py-3.5 px-4">Atama takibinde ve görev iptalinde.</td>
+        <td class="py-3.5 px-4">Eğitim Sorumlusu / RKS</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Sertifikalarım &amp; Kaldığın Yerden Devam Et</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Otomatik Onay &amp; 10 Haneli Doğrulama Kodu</span></td>
+        <td class="py-3.5 px-4">Tamamlanan eğitimler için beklemeden doğrulanabilir katılım belgesi sunmak ve yarım kalan eğitimlere hızla dönmek.</td>
+        <td class="py-3.5 px-4">Web Portalda doküman okuma onayı veya barajı geçen online sınav sonrasında eğitimi otomatik onaylayarak 10 haneli benzersiz doğrulama kodlu A4 sertifika üretir.</td>
+        <td class="py-3.5 px-4">Eğitim veya sınav tamamlandığında.</td>
+        <td class="py-3.5 px-4">Tüm Çalışanlar</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
         <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Kurumsal Uyum Matrisi &amp; [Excel Raporu]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Personel Matrisi, Takvim &amp; Sertifika İzleme</span></td>
         <td class="py-3.5 px-4">Hangi çalışanın hangi zorunlu eğitimde eksik veya gecikmiş olduğunu tek ekranda kanıtlamak.</td>
-        <td class="py-3.5 px-4">Tüm aktif çalışanları yalnızca zorunlu eğitimlerle çapraz eşleştirir; masaüstünde 15 gün alarmıyla, Web Portalda ise <strong>Personel Matrisi</strong>, yıllık tamamlama/yenileme takvimi, 30 gün içinde yenileneceklerin erken uyarı rozetiyle uyuma dahil edildiği öncelikli eylem listesi ve güvenli sertifika önizlemesiyle raporlar.</td>
+        <td class="py-3.5 px-4">Tüm aktif çalışanları zorunlu eğitimlerle veya cari yılın aktif yıllık eğitim planıyla eşleştirir; masaüstünde 15 gün alarmıyla, Web Portalda ise <strong>Personel Matrisi</strong> ve yıllık tamamlama takvimiyle raporlar.</td>
         <td class="py-3.5 px-4">Denetim ve rutin takipte.</td>
         <td class="py-3.5 px-4">Kalite / RKS / Yönetim</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
         <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Eğitim Kataloğu &amp; NDK Talimatları (TL.RAD.01–11)</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Kurumsal Zorunlu Eğitim] &amp; [Online Sınav Aktif]</span></td>
         <td class="py-3.5 px-4">Yıllık zorunlu radyasyon müfredatını, geçerlilik ayını, materyali ve RKP talimatlarını yönetmek.</td>
-        <td class="py-3.5 px-4">PDF/sunum/video materyali, geçerlilik ayı (varsayılan 12, süresiz 0), baraj (%) ve NDK RKP 11 talimat setini tutar.</td>
-        <td class="py-3.5 px-4">Katalog oluşturulurken.</td>
-        <td class="py-3.5 px-4">Yönetici / RKS</td>
+        <td class="py-3.5 px-4">PDF/sunum/video materyalini (Web Portal eğitim doküman görüntüleyicisinde doğrudan açılacak şekilde), geçerlilik ayını (varsayılan 12, süresiz 0), barajı (%) ve NDK RKP 11 talimat setini tutar.</td>
+        <td class="py-3.5 px-4">Katalog oluşturulurken ve doküman açılırken.</td>
+        <td class="py-3.5 px-4">Yönetici / RKS / Personel</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
         <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Seçilen Personele Ata] &amp; [Atamayı İptal Et]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Birim &amp; Hizmet Sınıfı Filtresi</span></td>
@@ -180,8 +208,8 @@
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
         <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Görselli Soru Havuzu &amp; [Excel'den Soru Yükle]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Başka Eğitimden Kopyala...]</span></td>
         <td class="py-3.5 px-4">Çoktan seçmeli soru bankasını radyolojik görsellerle ve doğrulanmış aktarımla hızla hazırlamak.</td>
-        <td class="py-3.5 px-4">Soru köküne ve A–D şıklarına görsel ekler (yalnızca görsel içeren şıkları da korur); Excel/CSV aktarımında başlık eşleştirmesi ve geçerli doğru şık doğrulaması yapar.</td>
-        <td class="py-3.5 px-4">Sınav soruları hazırlanırken.</td>
+        <td class="py-3.5 px-4">Soru köküne ve A–D şıklarına görsel ekler (yalnızca görsel içeren şıkları da korur); soru düzenlemede kategori ve eğitim eşleştirmesini eksiksiz günceller, Excel/CSV aktarımında başlık eşleştirmesi ve geçerli doğru şık doğrulaması yapar.</td>
+        <td class="py-3.5 px-4">Sınav soruları hazırlanırken ve düzenlenirken.</td>
         <td class="py-3.5 px-4">Sınav Komisyonu / RKS</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
@@ -341,18 +369,19 @@ flowchart TB
   <li><strong>Sınav Soruları Havuzu</strong> sekmesinde soruları ve şıkları tek tek ekleyebileceğiniz gibi (soru ve A–D şıkları için <strong>[Görsel Seç...]</strong> / <strong>[Görsel...]</strong> desteklidir), <strong>[Excel'den Soru Yükle]</strong> ile şablondan toplu yükleyebilir veya <strong>[Başka Eğitimden Kopyala...]</strong> ile önceki eğitimden aktarabilirsiniz.</li>
 </ol>
 
-<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">2. Toplu Personel Ataması Yapma ve Uyum Matrisini Raporlama</h3>
+<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">2. Yıllık Eğitim Planı, Toplu Atama ve Uyum Raporu</h3>
 
 <ol class="list-decimal list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-2 my-2">
-  <li><strong>Eğitim Atamaları</strong> sekmesinde birim ve hizmet sınıfı süzgeçleriyle hedef grubu daraltın, <strong>[Tümünü Seç]</strong> veya onay kutularıyla personeli işaretleyin; atanacak eğitimi ve son tamamlama tarihini belirleyip <strong>[Seçilen Personele Ata]</strong> butonuna basın (gerekirse listeden <strong>[Atamayı İptal Et]</strong> kullanılır).</li>
-  <li><strong>Uyum ve Denetim Raporu</strong> sekmesinde üstteki 5 KPI göstergesini (Genel Uyum Oranı, Geçerli Eğitimler, 15 Gün Kalanlar, Süresi Dolanlar ve Hiç Alınmamış) izleyip <strong>[Filtrele]</strong> ile süzün; denetimler için <strong>[Excel Raporu]</strong> butonuna tıklayın.</li>
+  <li><strong>Yıllık Eğitim Planı</strong> sekmesinde <strong>[Plan Ekle]</strong> butonuna basın; yılı, <strong>Eğitim Kategorisi</strong>'ni (altındaki tüm aktif eğitimler için) veya isteğe bağlı tekil eğitimi, <strong>Eğitim Konusu</strong>'nu ve <strong>Hizmet Sınıfı</strong>'nı seçerek kaydedin (tahmini katılımcı sayısı otomatik hesaplanır). Plan satırından <strong>[Atama Başlat]</strong> ile hedef personele tek adımda görev açabilir veya <strong>[Excel İndir]</strong> ile resmi plan dökümü alabilirsiniz.</li>
+  <li><strong>Eğitim Atamaları</strong> sekmesinde yıl, eğitim, birim ve durum filtreleriyle tüm görevlerin okuma ve sınav puan/deneme durumlarını izleyin; gerekirse <strong>[Yeni Atama]</strong> veya <strong>[Atamayı İptal Et]</strong> butonlarını kullanın.</li>
+  <li><strong>Uyum Raporu</strong> sekmesinde üstteki 5 KPI göstergesini (Genel Uyum Oranı, Geçerli Eğitimler, 15 Gün Kalanlar, Süresi Dolanlar ve Hiç Alınmamış) izleyip yıllık plan bazlı özet satırlara çift tıklayarak <strong>[Personel Detayı]</strong> ve <strong>[Sertifika PDF İndir]</strong> işlemlerini yürütün; denetimler için <strong>[Excel Raporu]</strong> butonuna tıklayın.</li>
 </ol>
 
-<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">3. Web Portalında Video / Doküman İnceleme ve Online Sınav</h3>
+<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">3. Web Portalında Video / Doküman İnceleme, Online Sınav ve Sertifikalarım</h3>
 
 <ol class="list-decimal list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-2 my-2">
-  <li>Kendisine görev atanan personel Web Portalındaki eğitim panelinden PDF/sunum dokümanlarını açar veya videoları kesintisiz ileri/geri sararak izler.</li>
-  <li>Sınav şartı yoksa <strong>Okudum / İnceledim</strong> onayıyla, sınav aktifse <strong>[Sınavı Tamamla ve Gönder]</strong> ekranında barajı geçerek eğitimi anında tamamlar ve dijital sertifika/uyum kaydını yeniler.</li>
+  <li>Kendisine görev atanan personel Web Portalındaki <strong>Eğitimlerim</strong> sekmesinde yer alan <strong>Kaldığın Yerden Devam Et</strong> şeridinden veya kurs kartlarından PDF/sunum dokümanlarını açar ya da videoları izler.</li>
+  <li>Sınav şartı yoksa <strong>Okudum / İnceledim</strong> onayıyla, sınav aktifse <strong>[Sınavı Tamamla ve Gönder]</strong> ekranında barajı geçerek eğitimi otomatik onayla tamamlar; ardından <strong>Sertifikalarım</strong> sekmesinden 10 haneli doğrulama kodunu kopyalayıp A4 sertifikasını PDF olarak indirebilir.</li>
 </ol>
 </section>
 
@@ -433,7 +462,7 @@ flowchart TB
 
   <footer class="border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-16">
     <div class="max-w-[1720px] mx-auto px-6">
-      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.18) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
+      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.21) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
       <p class="mt-1 text-xs text-slate-400 dark:text-slate-500">Bu kılavuzdaki tüm ekran görüntüleri ve örnek kayıtlar KVKK 6698 kapsamında test amaçlı sentetik veridir; gerçek kişilerle benzerlikler tesadüfidir.</p>
     </div>
   </footer>
