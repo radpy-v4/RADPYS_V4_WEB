@@ -1,10 +1,10 @@
 {
-  "version": "4.0.6.21",
-  "release_version": "4.0.6.21",
-  "build_version": "4.0.6.21",
-  "latest_demo_version": "4.0.6.21",
-  "release_date": "2026-12-11",
+  "version": "4.0.6.23",
+  "release_version": "4.0.6.23",
+  "build_version": "4.0.6.23",
+  "latest_demo_version": "4.0.6.23",
+  "release_date": "2026-12-13",
   "download_url": "https://download.radpys.com.tr/releases/RADPYS_Setup_latest.exe",
-  "changelog": "RADPYS V4.0.6.21: 6 adımlı birleşik Olay Bildirimi & DÖF iş akışı, tek 3 sekmeli Olay & DÖF Dosyası ekranı, inceleme sorumlusundan bağımsız DÖF sorumlusu atama, paralel ve ek DÖF başlatma, RBAC uyumlu yönetici karar yetkisi ve Ortam Dozu / Hizmet İçi Eğitim UI klasör ayrımı tamamlandı.",
-  "notes": "Yetkili yöneticiler yeni olayları doğrudan kapatabilir veya inceleme başlatabilir; inceleme ve DÖF süreçleri artık tek 3 sekmeli dosya penceresinde, bağımsız DÖF sorumlusu ve canlı 50 karakter sayacıyla yürütülür."
+  "changelog": "RADPYS V4.0.6.23: 8 standart hastane rolü ve temel rolü bozmayan süreli Birim Sorumluluğu / Saha Görevi (RBAC v2) mimarisi, modül bazlı Onaya Tabi / Onaylayabilir ayrımı, öz-onay (SoD) ve yetki yükseltme kilitleri, KVKK özel nitelikli klinik sağlık verisi maskelemesi (yalnızca İşyeri Hekimi), Masaüstü giriş kapısı ve Web Portal self-servis/kokpit ayrımı tamamlandı.",
+  "notes": "Yetkilendirme sistemi 8 standart hastane rolüyle sadeleştirildi; birim sorumluluğu ve saha görevleri personelin ana rolünü değiştirmeden süreli ve gerekçeli olarak atanır. Yaptığı iş onaya düşen rollerle onay verebilen roller ayrıldı, kendi talebini onaylama engellendi ve özel nitelikli klinik sağlık bulguları yalnızca İşyeri Hekimi ile çalışanın kendisine açık olacak şekilde koruma altına alındı."
 }

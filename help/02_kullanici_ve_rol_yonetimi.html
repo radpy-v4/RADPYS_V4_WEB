@@ -29,7 +29,7 @@
           </div>
           <div class="flex flex-col">
             <span class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
-              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.21</span>
+              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.23</span>
             </span>
             <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Kullanım Kılavuzu &amp; Karar Destek Portalı</span>
           </div>
@@ -74,16 +74,16 @@
 
 <section id="overview" class="mb-10 border-b border-slate-200 dark:border-slate-800 pb-6">
   <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
-    <div class="flex flex-wrap items-center gap-2.5"><span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">SKS 6.1 & Bilgi Güvenliği Uyumlu</span></div>
-    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Tahmini Okuma: 4 Dakika</span>
+    <div class="flex flex-wrap items-center gap-2.5"><span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">SKS 6.1, KVKK 6698 & Bilgi Güvenliği Uyumlu</span></div>
+    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700"><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Tahmini Okuma: 5 Dakika</span>
   </div>
   <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-3">
     Kullanıcı ve Rol Yönetimi
   </h1>
   <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-4xl">
-    Rol Tabanlı Erişim Kontrolü (RBAC), modül düzeyinde 4 kademeli veri kapsamı (Miras, Kendisi, Departman, Tümü), kişiye özel yetki istisnaları, rol bazlı yönetici onay zorunluluğu ve birim sorumlusu ile saha görev tahsisini yönetmenizi sağlar.
+    Rol Tabanlı Erişim Kontrolü (RBAC v2); 8 standart hastane rolü, 3 net veri kapsamı (Kendisi, Birim, Tümü), modül bazlı ikili onay şalteri, KVKK klinik sağlık verisi koruması, masaüstü giriş kapısı ve personelin ana rolünü değiştirmeyen süreli birim sorumluluğu ile saha görev tahsisini yönetmenizi sağlar.
   </p>
-  <div class="mt-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400"><strong>Yasal Güvence:</strong> Kullanıcılar ve roller hiçbir zaman fiziksel olarak silinmez; pasife alınan hesapların geçmişte onayladığı tüm işlemler denetim izinde kalıcı olarak korunur.</div>
+  <div class="mt-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400"><strong>Yasal Güvence:</strong> Kullanıcılar, roller ve geçmiş görevlendirmeler hiçbir zaman denetim izinden silinmez; özel nitelikli klinik sağlık bulguları KVKK 6698 Madde 6 kapsamında yalnızca İşyeri Hekimi ve ilgili çalışanın kendisine açık tutulur.</div>
   
   
 </section>
@@ -91,13 +91,13 @@
 <section id="quick-recipe" class="mb-12">
   <h2 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-2.5 mb-4">
     <span class="w-3 h-3 rounded bg-cyan-600 shrink-0"></span>
-    <span>Kısa Reçete: Yeni Kullanıcı Açma ve Birim Sorumlusu Atama</span>
+    <span>Kısa Reçete: Yeni Kullanıcı Açma ve Süreli Birim / Saha Görevi Atama</span>
   </h2>
   <div class="p-6 sm:p-7 rounded-3xl bg-cyan-50/70 dark:bg-cyan-950/30 border border-cyan-200/90 dark:border-cyan-800/60 shadow-md">
   <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
     <div class="flex items-center gap-2.5 text-cyan-900 dark:text-cyan-200 font-bold text-sm sm:text-base">
       <svg class="w-5 h-5 text-cyan-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-      <span>Kısa Reçete: Yeni Kullanıcı Açma ve Birim Sorumlusu Atama</span>
+      <span>Kısa Reçete: Yeni Kullanıcı Açma ve Süreli Birim / Saha Görevi Atama</span>
     </div>
     <span class="text-xs font-mono px-2.5 py-1 rounded bg-cyan-200/80 dark:bg-cyan-900 text-cyan-800 dark:text-cyan-300 font-bold">20 SANİYELİK AKIŞ</span>
   </div>
@@ -105,21 +105,21 @@
   <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5 text-xs sm:text-sm">
     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-1">
       <span class="font-bold text-slate-700 dark:text-slate-200 uppercase tracking-wider text-[11px] block">1. İstenen Sonuç</span>
-      <p class="text-slate-700 dark:text-slate-200 font-medium leading-relaxed">Yeni başlayan personele sağlık özlük kartıyla bağlantılı kullanıcı hesabı tanımlamak ve departman sorumlusunu veya saha görevlerini belirlemek.</p>
+      <p class="text-slate-700 dark:text-slate-200 font-medium leading-relaxed">Yeni başlayan personele sağlık özlük kartıyla bağlantılı kullanıcı hesabı tanımlamak ve ana rolünü değiştirmeden süreli birim sorumluluğu veya saha görevleri belirlemek.</p>
     </div>
     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-1">
       <span class="font-bold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider text-[11px] block">2. Yapılacak İşlem</span>
-      <p class="text-slate-700 dark:text-slate-200 font-medium leading-relaxed"><strong>[Kullanıcı İşlemleri]</strong> sekmesinde <strong>[Yeni Kullanıcı]</strong> butonuna basıp rol ve <strong>[Personel Bağlantısı]</strong> seçimini kaydedin. Ardından <strong>[Birim Sorumlulukları]</strong> sekmesinden departmanı seçip <strong>[Sorumluyu Değiştir]</strong> veya <strong>[Görev Ata]</strong> butonunu kullanın.</p>
+      <p class="text-slate-700 dark:text-slate-200 font-medium leading-relaxed"><strong>[Kullanıcı İşlemleri]</strong> sekmesinde <strong>[Yeni Kullanıcı]</strong> butonuna basıp rol (standart personel için <strong>Kullanıcı</strong>) ve <strong>[Personel Bağlantısı]</strong> seçimini kaydedin. Ardından <strong>[Birim Sorumlulukları]</strong> sekmesinden departmanı seçip başlangıç-bitiş tarihi ve gerekçeyle <strong>[Sorumluyu Değiştir]</strong> veya <strong>[Görev Ata]</strong> butonunu kullanın.</p>
     </div>
     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-1">
       <span class="font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider text-[11px] block">3. Sistem Etkisi</span>
-      <p class="text-slate-700 dark:text-slate-200 font-medium leading-relaxed">Kullanıcı yalnızca yetkili olduğu modüllere ve veri kapsamına erişir; departmana tek asli birim sorumlusu atanır ve RKE, Cihaz, Dozimetre, Ortam Dozu ile Eğitim saha görevleri personellere dağıtılır.</p>
+      <p class="text-slate-700 dark:text-slate-200 font-medium leading-relaxed">Kullanıcının ana rolü bozulmadan birim veya saha görevi yetkileri birleşir; birim sorumlusu atanan personel masaüstü uygulamasına da erişebilirken standart kullanıcılar yalnızca Web Portal üzerinden kendi self-servis işlemlerini yürütür. Süre dolduğunda görev yetkisi otomatik sona erer.</p>
     </div>
   </div>
   <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-cyan-200/60 dark:border-cyan-800/40">
     <div class="p-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center shadow-xs">
       <span class="text-xs text-slate-400 block uppercase font-bold tracking-wider mb-1">Erişim Modeli</span>
-      <span class="text-sm sm:text-base font-black text-cyan-600 dark:text-cyan-400 font-mono">RBAC & 4 Kapsam</span>
+      <span class="text-sm sm:text-base font-black text-cyan-600 dark:text-cyan-400 font-mono">8 Rol & 3 Kapsam</span>
     </div>
     <div class="p-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center shadow-xs">
       <span class="text-xs text-slate-400 block uppercase font-bold tracking-wider mb-1">Yetkili Rol</span>
@@ -131,7 +131,7 @@
     </div>
     <div class="p-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center shadow-xs">
       <span class="text-xs text-slate-400 block uppercase font-bold tracking-wider mb-1">Platform</span>
-      <span class="text-sm sm:text-base font-black text-emerald-600 dark:text-emerald-400 font-mono">Masaüstü Kokpit</span>
+      <span class="text-sm sm:text-base font-black text-emerald-600 dark:text-emerald-400 font-mono">Masaüstü & Web Portal</span>
     </div>
   </div>
 </div>
@@ -142,7 +142,7 @@
     <span class="w-3 h-3 rounded bg-cyan-600 shrink-0"></span>
     <span>5N1K Kural ve Arayüz Çözümleme Tablosu</span>
   </h2>
-  <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3"><em>Kullanıcı yönetimi, rol yetki matrisi ve güvenlik kilitlerinin operasyonel kuralları.</em></p>
+  <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3"><em>Kullanıcı yönetimi, rol yetki matrisi, süreli görevlendirme ve KVKK güvenlik kilitlerinin operasyonel kuralları.</em></p>
 
 <div class="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 custom-scrollbar shadow-sm my-4">
   <table class="w-full text-left border-collapse text-xs sm:text-sm">
@@ -157,74 +157,67 @@
     </thead>
     <tbody class="divide-y divide-slate-100 dark:divide-slate-800/60 font-medium text-slate-600 dark:text-slate-300">
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Personel Bağlantısı]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Kullanıcı Formu Açılır Kutusu</span></td>
-        <td class="py-3.5 px-4">Giriş hesabını sağlık personelinin özlük siciliyle eşleştirmek.</td>
-        <td class="py-3.5 px-4">Bağlantı kurulmazsa hesap yalnızca operatör olur; nöbet, izin ve dozimetre listelerinde görünmez.</td>
-        <td class="py-3.5 px-4">Kullanıcı oluşturulurken veya güncellenirken.</td>
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>8 Standart Hastane Rolü</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Roller ve Yetkiler] Listesi</span></td>
+        <td class="py-3.5 px-4">Hastane görev dağılımını sade ve tutarlı hale getirmek.</td>
+        <td class="py-3.5 px-4">Admin, Yönetici, RKS, İşyeri Hekimi, Birim Sorumlusu, Kalite ve Eğitim Sorumlusu, İzleyici ve Kullanıcı rolleri sistem temel rolü olarak korunur; adları değiştirilemez ve silinemez.</td>
+        <td class="py-3.5 px-4">Rol listesi açıldığında veya düzenlendiğinde.</td>
         <td class="py-3.5 px-4">Sistem Yöneticisi</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Aktif/Pasif] ve Hesap Kilitleri</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Güvenlik Kalkanı</span></td>
-        <td class="py-3.5 px-4">Kurumu yöneticisiz bırakmamak, yetkisiz rol terfisini önlemek ve geçmiş izleri korumak.</td>
-        <td class="py-3.5 px-4">Kendi hesabını/Admin'i pasife alma, Admin dışı rollerin aktif veya pasif Admin hesaplarını düzenlemesi ve toplu rol kapatmada üst role otomatik geçiş kesin olarak engellenir.</td>
-        <td class="py-3.5 px-4">Pasife alma, düzenleme veya rol kapatma girişiminde.</td>
-        <td class="py-3.5 px-4">Sistem Yöneticisi / Sistem Kilidi</td>
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Masaüstü Uygulamasına Giriş Yapabilir]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Rol Formu Giriş Şalteri</span></td>
+        <td class="py-3.5 px-4">Standart çalışanları yalnızca Web Portal self-servis akışında tutmak.</td>
+        <td class="py-3.5 px-4">İşaretli olmayan roller Masaüstü uygulamasına giriş yapamaz; ancak aktif Birim Sorumluluğu atanan personel görev süresince Masaüstü ekranlarına da erişebilir.</td>
+        <td class="py-3.5 px-4">Masaüstü oturum açılışı sırasında.</td>
+        <td class="py-3.5 px-4">Sistem Yöneticisi / Giriş Kilidi</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Değişiklikler Yönetici Onayı Gerektirir]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Rol Formu Onay Kutusu</span></td>
-        <td class="py-3.5 px-4">Kontrollü rollerin kritik veri değişikliklerini çapraz onaydan geçirmek.</td>
-        <td class="py-3.5 px-4">İşaretli roldeki kullanıcının kayıt ekleme, güncelleme veya silme işlemleri doğrudan yazılmayıp Merkezi Onay paneline sevk edilir.</td>
-        <td class="py-3.5 px-4">Rol tanımlanırken ve veri kaydedilirken.</td>
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Özel Nitelikli Klinik Sağlık Verilerini Görebilir]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">KVKK Sağlık Verisi Şalteri</span></td>
+        <td class="py-3.5 px-4">Tanı, tetkik ve muayene bulgularını yetkisiz yöneticilerden gizlemek.</td>
+        <td class="py-3.5 px-4">Yalnızca İşyeri Hekimi rolünde (ve çalışanın kendi kaydında) açıktır; Admin, Yönetici, RKS ve Birim Sorumlusu yalnızca <em>Uygun / Kısıtlı / Takip</em> durumunu görür. Bu ayarı yalnızca Admin değiştirebilir.</td>
+        <td class="py-3.5 px-4">Sağlık muayenesi veya personel sağlık özeti açıldığında.</td>
+        <td class="py-3.5 px-4">Admin / İşyeri Hekimi</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Onaya Tabi] ve [Onaylayabilir] Şalterleri</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Modül Yetki Matrisi</span></td>
+        <td class="py-3.5 px-4">Yaptığı iş onaya düşen roller ile başkasını onaylayabilen rolleri kesin olarak ayırmak.</td>
+        <td class="py-3.5 px-4">Modül bazında bağımsız işaretlenir; kapalı modülde (Okuma kapalıyken) her iki onay kutusu otomatik sıfırlanır. Hiçbir kullanıcı kendi oluşturduğu veya kendisine ait talebi onaylayamaz.</td>
+        <td class="py-3.5 px-4">Modül yetki matrisi kaydedilirken ve onay işlemi yapılırken.</td>
         <td class="py-3.5 px-4">Sistem Yöneticisi / Onay Amiri</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Okuma Bağımlılık Zinciri</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Modül Yetki Matrisi</span></td>
-        <td class="py-3.5 px-4">Görüntüleme hakkı olmayan modülde yazma veya silme açılmasını önlemek.</td>
-        <td class="py-3.5 px-4">Yazma, Güncelleme veya Silme kutusu işaretlendiğinde Okuma otomatik açılır; Okuma kapatıldığında tümü kapanır.</td>
-        <td class="py-3.5 px-4">Rol veya özel yetki kutuları işaretlenirken.</td>
-        <td class="py-3.5 px-4">Sistem Yöneticisi</td>
-      </tr>
-      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>4 Kademeli Veri Kapsamı</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Miras / Kendisi / Departman / Tümü</span></td>
-        <td class="py-3.5 px-4">Modül bazında kullanıcının göreceği kayıt sınırını belirlemek.</td>
-        <td class="py-3.5 px-4">Miras seçilirse rolün genel kapsamı uygulanır; istenen modüller için yalnızca kendi sicili, birimi veya tüm kurum seçilir.</td>
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>3 Net Veri Kapsamı</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Kendisi / Birim / Tümü</span></td>
+        <td class="py-3.5 px-4">Modül bazında kullanıcının göreceği kayıt sınırını belirsizliğe yer bırakmadan belirlemek.</td>
+        <td class="py-3.5 px-4">Her açık modül için yalnızca <strong>[Kendisi]</strong> (kendi sicili), <strong>[Birim]</strong> (sorumlu olduğu departman ve alt birimleri) veya <strong>[Tümü]</strong> (tüm kurum) seçilir.</td>
         <td class="py-3.5 px-4">Modül yetkisi yapılandırılırken.</td>
         <td class="py-3.5 px-4">Sistem Yöneticisi</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Kişiye Özel Yetkiler]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">İstisna Paneli</span></td>
-        <td class="py-3.5 px-4">Kullanıcının ana rolünü değiştirmeden tekil modüllerde özel izin veya kapsam vermek.</td>
-        <td class="py-3.5 px-4">Özel İzin kutusuyla seçili modülün izin ve kapsamı değiştirilir; <strong>[Role Dön (İstisnaları Kaldır)]</strong> ile rol varsayılanına dönülür.</td>
-        <td class="py-3.5 px-4">Personele rolü dışında ek veya kısıtlı yetki gerektiğinde.</td>
-        <td class="py-3.5 px-4">Sistem Yöneticisi</td>
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Süreli ve Gerekçeli Birim / Saha Görevleri</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Birim Sorumlulukları] & Görev Özeti</span></td>
+        <td class="py-3.5 px-4">Ana rolü değiştirmeden ve eski yetkiyi kaybetmeden geçici sorumluluk vermek.</td>
+        <td class="py-3.5 px-4">Başlangıç-bitiş tarihi (veya süresiz) ile zorunlu gerekçe girilerek Birim Sorumlusu veya 5 saha görevi (RKE, Cihaz, Ortam Dozu, Dozimetre, Eğitim) atanır. Birim Sorumlusu kendi biriminde, RKE/Cihaz vb. saha görevlisi ise yalnızca görevlendirildiği birimde o modülü yönetir.</td>
+        <td class="py-3.5 px-4">Görev atama penceresinden kaydedildiğinde.</td>
+        <td class="py-3.5 px-4">Sistem Yöneticisi / Birim Sorumlusu</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Rol ve Durum Rozetleri</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Tablo Göstergeleri</span></td>
-        <td class="py-3.5 px-4">Yetki seviyesini ve hesap aktifliğini listede tek bakışta ayırt etmek.</td>
-        <td class="py-3.5 px-4">Kullanıcı ve rol listelerinde yetki düzeyleri (Admin, Yönetici, Birim Sorumlusu, Kullanıcı) ve aktiflik durumu renkli rozetlerle gösterilir.</td>
-        <td class="py-3.5 px-4">Kullanıcı veya rol listesi incelenirken.</td>
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Öz-Yetki Yükseltme ve Admin Koruma Kilidi</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Rol ve Kullanıcı Güvenlik Kalkanı</span></td>
+        <td class="py-3.5 px-4">Yetkili kullanıcıların kendi rolünü yükseltmesini veya Admin hesabına müdahalesini engellemek.</td>
+        <td class="py-3.5 px-4">Admin dışı roller Admin rolünü kopyalayamaz, kendi bağlı rolünün yetki matrisini değiştiremez, Admin hesaplarını düzenleyemez/pasife alamaz ve tüm yetki değişiklikleri denetim izine yazılır.</td>
+        <td class="py-3.5 px-4">Rol matrisi veya kullanıcı düzenleme kaydedilirken.</td>
+        <td class="py-3.5 px-4">Sistem Kilidi / Admin</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Personel Bağlantısı] & Pasif Bağ Koruması</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Kullanıcı Formu Açılır Kutusu</span></td>
+        <td class="py-3.5 px-4">Giriş hesabını sağlık personelinin özlük siciliyle eşleştirmek ve geçmiş kaydı korumak.</td>
+        <td class="py-3.5 px-4">Bağlantı kurulmazsa hesap nöbet, izin ve dozimetre listelerinde görünmez; işten ayrılmış personele bağlı hesap düzenlenirken mevcut personel bağı korunur.</td>
+        <td class="py-3.5 px-4">Kullanıcı oluşturulurken veya güncellenirken.</td>
         <td class="py-3.5 px-4">Sistem Yöneticisi</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
         <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Yönetici Sudo 3 Hatalı Deneme Kilidi</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">İkinci Parola Doğrulama Penceresi</span></td>
-        <td class="py-3.5 px-4">Yönetici parolasının deneme-yanılma ile tahmin edilmesini önlemek.</td>
-        <td class="py-3.5 px-4">Yetki değişikliği veya kritik işlemlerde art arda 3 kez yanlış şifre girildiğinde işlem 5 dakika kilitlenir ve denetim izine yetkisiz girişim kaydedilir.</td>
+        <td class="py-3.5 px-4">Yetki değişikliği sırasında parolanın deneme-yanılma ile tahmin edilmesini önlemek.</td>
+        <td class="py-3.5 px-4">Kritik işlemlerde art arda 3 kez yanlış parola girildiğinde işlem 5 dakika kilitlenir ve denetim izine yetkisiz girişim kaydedilir.</td>
         <td class="py-3.5 px-4">Sudo parolası 3 kez hatalı girildiğinde.</td>
         <td class="py-3.5 px-4">Sistem Yöneticisi / Güvenlik Kilidi</td>
-      </tr>
-      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Akıcı Kullanıcı Listesi ve Güvenli Silme</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Kullanıcılar] Tablosu ve [Sil]</span></td>
-        <td class="py-3.5 px-4">Yüzlerce kullanıcı kaydı yüklenirken arayüzün donmasını önlemek ve silme işlemlerini tek adımda tamamlamak.</td>
-        <td class="py-3.5 px-4">Kullanıcı listesi arka planda yüklenerek buton kilitleri devreye alınır; çoklu kullanıcı silme işlemleri veri kaybı riski olmadan tek seferde güvenle uygulanır.</td>
-        <td class="py-3.5 px-4">Kullanıcı listesi açıldığında veya personel silinirken.</td>
-        <td class="py-3.5 px-4">Sistem Yöneticisi</td>
-      </tr>
-      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Pasif Personel Bağ Koruması</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Kullanıcı Düzenleme Formu</span></td>
-        <td class="py-3.5 px-4">İşten ayrılmış veya pasife alınmış personele bağlı kullanıcı kartı düzenlenirken personel bağlantısının kaybolmasını önlemek.</td>
-        <td class="py-3.5 px-4">Düzenleme açılır kutusunda pasif personel kaydını korur ve yalnızca rol veya hesap durumu güncellenirken mevcut personel bağını değiştirmeden saklar.</td>
-        <td class="py-3.5 px-4">Pasif personele ait kullanıcı hesabı güncellenirken.</td>
-        <td class="py-3.5 px-4">Sistem Yöneticisi</td>
       </tr>
     </tbody>
   </table>
@@ -239,16 +232,16 @@
   <div class="p-6 rounded-3xl bg-amber-50/70 dark:bg-amber-950/20 border border-amber-200 dark:border-amber-900/50 shadow-sm">
   <div class="flex items-center gap-2.5 text-amber-800 dark:text-amber-300 font-bold text-sm sm:text-base mb-3">
     <svg class="w-5 h-5 text-amber-600 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
-    <span>Ayrılan Personelin Hesabını Kapatırsam Onayladığı Kayıtlar Silinir mi?</span>
+    <span>Birim Sorumlusu Yaptığım Personelin Ana Rolü Değişir mi, Görevi Bitince Eski Rolünü Kaybeder mi?</span>
   </div>
   <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-3 text-sm">
     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-rose-200 dark:border-rose-900/50 text-rose-900 dark:text-rose-200 leading-relaxed">
       <span class="font-bold block mb-1">Yanlış Algı</span>
-      <div><em>"İşten ayrılan personelin kullanıcı hesabını kapattığımda geçmişte onayladığı nöbetler ve girdiği dozimetre ölçümleri sistemden silinir veya bozulur."</em></div>
+      <div><em>"RKS veya Kullanıcı rolündeki bir personeli Tomografi Birim Sorumlusu yaptığımda ana rolü değişir; görevi sonlandırdığımda eski rolünü yeniden bulup geri vermem gerekir."</em></div>
     </div>
     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-emerald-200 dark:border-emerald-800/60 text-emerald-900 dark:text-emerald-200 leading-relaxed">
       <span class="font-bold block mb-1">Gerçek Sistem Mantığı</span>
-      <div><strong>Hiçbir geçmiş kayıt silinmez.</strong> <strong>[Aktif/Pasif]</strong> işlemi kullanıcının sisteme giriş yetkisini durdurur ancak personel kartını veya onay geçmişini silmez. Geçmişte onaylanan nöbetler, dozimetre verileri ve denetim izleri veritabanında eksiksiz korunur.</div>
+      <div><strong>Ana rol hiçbir zaman değişmez.</strong> Birim Sorumluluğu ve saha görevleri kişinin temel rolünün üzerine süreli bir katman olarak eklenir. Görev süresi dolduğunda veya görev sonlandırıldığında personel kendiliğinden önceki temel rolünün (örneğin RKS veya Kullanıcı) sınırlarına geri döner.</div>
     </div>
   </div>
 </div>
@@ -262,36 +255,36 @@
   <div class="p-6 rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-sm overflow-x-auto my-4">
   <div class="mermaid text-sm">
 flowchart TB
- subgraph S1 ["1. AŞAMA: OTURUM VE ROL ÇÖZÜMLEME"]
+ subgraph S1 ["1. AŞAMA: KATMANLI YETKİ BİRLEŞİMİ"]
   direction LR
-  A(["Kullanıcı Oturum Açar"]) --> B{"Kişiye Özel<br/>Yetki İstisnası Var mı?"}
-  B -->|Evet| C["Özel Modül İzni ve Kapsamı Uygulanır"]
-  B -->|Hayır| D["Rolün Modül Yetki Matrisi Okunur"]
+  A(["Kullanıcı Oturum Açar"]) --> B["Temel Rol Yetkileri Okunur"]
+  B --> C{"Aktif ve Süresi Geçmemiş<br/>Birim / Saha Görevi Var mı?"}
+  C -->|Evet| D["Temel Rol + Birim Sorumluluğu + Saha Görevi Birleşir"]
+  C -->|Hayır| E["Yalnızca Temel Rol Uygulanır"]
  end
 
- subgraph S2 ["2. AŞAMA: EYLEM VE VERİ KAPSAMI"]
+ subgraph S2 ["2. AŞAMA: KANAL, KAPSAM VE KVKK FİLTRESİ"]
   direction LR
-  E{"Okuma / Yazma<br/>Yetkisi Var mı?"} -->|Hayır| F["Ekran veya İşlem Butonu Gizlenir"]
-  E -->|Evet| G{"Kapsam Sınırı"}
-  G -->|Kendisi / Departman| H["Kişisel veya Birim Verisi Filtrelenir"]
-  G -->|Tümü| I["Tüm Kurum Verisi Açılır"]
+  F{"Masaüstü Giriş İzni veya<br/>Aktif Birim Sorumluluğu Var mı?"} -->|Hayır| G["Yalnızca Web Portal Self-Servis Açılır"]
+  F -->|Evet| H["Masaüstü ve Web Kokpitleri Açılır"]
+  H --> I["Kapsam (Kendisi/Birim/Tümü) + KVKK Klinik Maskeleme Uygulanır"]
  end
 
- subgraph S3 ["3. AŞAMA: EVRENSEL ONAY DENETİMİ"]
+ subgraph S3 ["3. AŞAMA: MODÜL BAZLI ONAY VE ÖZ-ONAY ENGELİ"]
   direction LR
-  J{"Rolde Yönetici Onayı<br/>Zorunlu mu?"} -->|Evet| K["İşlem Merkezi Onay Kuyruğuna Düşer"]
+  J{"İşlem Yapılan Modülde<br/>Onaya Tabi Açık mı?"} -->|Evet| K["Merkezi Onay Kuyruğuna Düşer (Kendi Kaydını Onaylayamaz)"]
   J -->|Hayır| L(["Değişiklik Anında Kaydedilir"])
  end
 
- C & D ==> E
- H & I ==> J
+ D & E ==> F
+ G & I ==> J
   </div>
 </div>
 
 <ol class="list-decimal list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-2 my-2">
-  <li><strong>Oturum ve Rol Çözümleme:</strong> Kullanıcı giriş yaptığında önce kişiye özel modül istisnaları, yoksa bağlı olduğu rolün yetki matrisi yüklenir.</li>
-  <li><strong>Eylem ve Veri Kapsamı:</strong> Okuma izni olmayan modüller gizlenir; yetkili modüllerde kayıtlar seçilen kapsam sınırına (Kendisi, Departman veya Tümü) göre süzülür.</li>
-  <li><strong>Evrensel Onay Denetimi:</strong> Rolünde yönetici onayı zorunlu tutulan kullanıcıların kritik veri değişiklikleri doğrudan uygulanmayıp Merkezi Onay paneline yönlendirilir.</li>
+  <li><strong>Katmanlı Yetki Birleşimi:</strong> Kullanıcı oturum açtığında temel rol matrisi ile aktif ve süresi dolmamış birim sorumluluğu ve saha görevi katmanları birleştirilir; yetki değiştiğinde önbellek sürüm sayacıyla tüm ekranlarda anında yenilenir.</li>
+  <li><strong>Kanal, Kapsam ve KVKK Filtresi:</strong> Masaüstü giriş izni olmayan standart personel yalnızca Web Portal üzerinden işlem yapar; sağlık bulguları ise yalnızca İşyeri Hekimi ve kişinin kendisine açık tutulur.</li>
+  <li><strong>Modül Bazlı Onay ve Öz-Onay Engeli:</strong> İşlemin onaya düşüp düşmeyeceği ve kullanıcının başka talepleri onaylayıp onaylayamayacağı modül bazında belirlenir; hiç kimse kendi oluşturduğu talebi onaylayamaz.</li>
 </ol>
 </section>
 
@@ -305,10 +298,10 @@ flowchart TB
       <span class="font-semibold text-slate-700 dark:text-slate-200 flex items-center gap-2">
         <span>Ekran Konumu:</span> <strong class="text-slate-900 dark:text-white font-bold">Yönetici Paneli > Kullanıcı ve Rol Yönetimi > Kullanıcı İşlemleri</strong>
       </span>
-      <span class="text-xs font-semibold px-3 py-1 rounded-full bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">Kullanıcı &amp; İstisna Yönetimi</span>
+      <span class="text-xs font-semibold px-3 py-1 rounded-full bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">Kullanıcı &amp; Görev Özeti</span>
     </div>
   <div class="p-6 flex justify-center bg-slate-950/20 dark:bg-black/30">
-    <img src="assets/img/02_kullanici_yonetim_page.png" alt="Kullanıcı İşlemleri ve Kişiye Özel Yetkiler" class="rounded-2xl border border-slate-300 dark:border-slate-700 max-h-[500px] object-contain shadow-lg">
+    <img src="assets/img/02_kullanici_yonetim_page.png" alt="Kullanıcı İşlemleri ve Birim/Görev Özeti" class="rounded-2xl border border-slate-300 dark:border-slate-700 max-h-[500px] object-contain shadow-lg">
   </div>
 </figure>
 
@@ -330,28 +323,28 @@ flowchart TB
     <span class="w-3 h-3 rounded bg-cyan-600 shrink-0"></span>
     <span>Adım Adım İşlem Rehberi</span>
   </h2>
-  <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">1. Kullanıcı Hesabı Kilit Açma ve Kişiye Özel Yetki İstisnası Tanımlama</h3>
+  <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">1. Kullanıcı Hesabı Kilit Açma ve Birim/Görev Özetini İnceleme</h3>
 
 <ol class="list-decimal list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-2 my-2">
   <li><strong>[Kullanıcı ve Rol Yönetimi] > [Kullanıcı İşlemleri]</strong> sekmesinden arama kutusu veya durum/rol filtreleriyle ilgili kullanıcıyı bulun.</li>
   <li>Hatalı şifre denemesiyle bloke olmuş bir kullanıcıyı seçip araç çubuğundaki <strong>[Kilidi Kaldır]</strong> butonuna basarak hesabı anında açın.</li>
-  <li>Rolünü değiştirmeden belirli modüllerde farklı izin veya kapsam vermek için satırı seçip <strong>[Kişiye Özel Yetkiler]</strong> panelini açın; ilgili modülde özel izin kutusunu işaretleyip izinleri ayarladıktan sonra <strong>[Özel Yetkileri Kaydet]</strong> butonuna tıklayın.</li>
+  <li>Seçili kullanıcının sağ panelindeki <strong>[Birim / Görev Özeti]</strong> görünümünden aktif birim sorumluluklarını, süreli saha görevlerini ve temel rolünü tek bakışta kontrol edin.</li>
 </ol>
 
-<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">2. Rol Oluşturma, Klonlama, Şablon Uygulama ve Karşılaştırma</h3>
+<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">2. Rol Oluşturma, Şalter Ayarları ve Modül Matrisi Düzenleme</h3>
 
 <ol class="list-decimal list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-2 my-2">
-  <li><strong>[Roller ve Yetkiler]</strong> sekmesine geçin; sıfırdan rol tanımlamak için <strong>[Yeni Rol Ekle]</strong> butonunu kullanın veya mevcut bir rolün yetkilerini devralmak için <strong>[İşlemler] > [Rolü Kopyala]</strong> seçeneğini tıklayın.</li>
-  <li>Matrisi tek tek işaretlemek yerine üstteki <strong>[Şablon Uygula]</strong> açılır kutusundan hazır bir profil (<em>Sadece Okuma</em>, <em>Operasyon</em> veya <em>Tam Yetki</em>) uygulayıp gerekli modüllerde kapsamı özelleştirin ve <strong>[Kaydet]</strong> butonuna basın.</li>
-  <li>İki rol arasındaki izin ve kapsam farklarını denetlemek için <strong>[Karşılaştır]</strong> butonuna tıklayıp farklı satırları vurgulu görünümde inceleyin.</li>
+  <li><strong>[Roller ve Yetkiler]</strong> sekmesine geçin; yeni rol oluşturmak için <strong>[Yeni Rol Ekle]</strong> butonunu, mevcut bir rolden türetmek için <strong>[İşlemler] > [Rolü Kopyala]</strong> seçeneğini kullanın (Admin rolü yalnızca Admin tarafından kopyalanabilir).</li>
+  <li>Rol formunda <strong>[Masaüstü Uygulamasına Giriş Yapabilir]</strong> ve <strong>[Özel Nitelikli Klinik Sağlık Verilerini Görebilir]</strong> seçeneklerini rolün görev tanımına göre belirleyin.</li>
+  <li>Sağdaki modül yetki tablosunda her modül için <strong>Okuma, Yazma, Güncelleme, Silme</strong>, <strong>[Onaya Tabi]</strong>, <strong>[Onaylayabilir]</strong> kutularını ve <strong>[Kendisi] / [Birim] / [Tümü]</strong> kapsamını seçip <strong>[Kaydet]</strong> butonuna basın; iki rol arasındaki farkları <strong>[Karşılaştır]</strong> ile inceleyin.</li>
 </ol>
 
-<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">3. Birim Sorumlusu ve Saha Görev Tahsisi Yapma</h3>
+<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">3. Süreli Birim Sorumlusu ve Saha Görev Tahsisi Yapma</h3>
 
 <ol class="list-decimal list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-2 my-2">
   <li><strong>[Birim Sorumlulukları]</strong> sekmesinde sol listeden ilgili departmanı seçin (dilerseniz <strong>[Sadece Yöneticiler]</strong> filtresini kullanın).</li>
-  <li>Departmanın asli amirini belirlemek için sağ listeden personeli seçip <strong>[Sorumluyu Değiştir]</strong> butonuna tıklayın.</li>
-  <li>RKE Muayene, Cihaz Bakım/Arıza, Ortam Dozu, Dozimetre veya Eğitim saha görevlerini iş yükünü paylaşacak personellere atamak için <strong>[Görev Ata]</strong> butonunu kullanın; görevi geri almak için <strong>[Görevi Kaldır]</strong> butonuna basın.</li>
+  <li>Departmanın asli amirini belirlemek için sağ listeden personeli seçip <strong>[Sorumluyu Değiştir]</strong> butonuna tıklayın; başlangıç-bitiş tarihi ve atama gerekçesini girerek kaydedin.</li>
+  <li>RKE Muayene, Cihaz Bakım/Arıza, Ortam Dozu, Dozimetre veya Eğitim saha görevlerini iş yükünü paylaşacak personellere süreli ve gerekçeli olarak atamak için <strong>[Görev Ata]</strong> butonunu kullanın; süresi dolmadan geri almak için <strong>[Görevi Kaldır]</strong> butonuna basın.</li>
 </ol>
 </section>
 
@@ -363,29 +356,29 @@ flowchart TB
   <div class="space-y-3" id="faqAccordion">
   <details class="group p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
     <summary class="font-bold text-slate-900 dark:text-white text-sm sm:text-base cursor-pointer flex items-center justify-between">
-      <span>Kullanımda olmayan bir rolü silmeye çalıştığımda sistem neden izin vermiyor?</span>
+      <span>Standart Kullanıcı rolündeki personel Masaüstü uygulamasına neden giriş yapamıyor?</span>
       <svg class="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
     </summary>
     <div class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800/60 pt-3 space-y-2">
-      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Silmek istediğiniz role halen bağlı aktif veya pasif kullanıcı hesapları varsa sistem veri tutarlılığını korumak için silme işlemini engeller. Önce <strong>[Kullanıcı İşlemleri]</strong> sekmesinden o kullanıcıları başka bir role aktarın; ardından rolü silebilirsiniz. Yerleşik sistem rolleri (Admin, Yönetici, Kullanıcı, İzleyici) ise hiçbir zaman silinemez.</p>
+      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Güvenlik ve kullanım kolaylığı gereği standart çalışanlar (<strong>Kullanıcı</strong> rolü) yalnızca <strong>Web Portal</strong> üzerinden kendi izin, nöbet devri, eğitim ve olay bildirimi işlemlerini yürütür. Masaüstü uygulaması yalnızca yönetim/uzman rolleri ve aktif <strong>Birim Sorumlusu</strong> ataması bulunan personele açıktır.</p>
     </div>
   </details>
   <details class="group p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
     <summary class="font-bold text-slate-900 dark:text-white text-sm sm:text-base cursor-pointer flex items-center justify-between">
-      <span>"Miras" kapsamı seçildiğinde personelin veri görme sınırı nasıl belirlenir?</span>
+      <span>Birim Sorumlusu kendi izin talebini veya kendi birimiyle ilgili kendi açtığı kaydı onaylayabilir mi?</span>
       <svg class="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
     </summary>
     <div class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800/60 pt-3 space-y-2">
-      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Modül yetki tablosundaki <strong>Miras</strong> seçeneği, ilgili modülün bağlı olduğu rolün genel veri kapsamını (Kendisi, Departman veya Tümü) otomatik olarak uygulamasını sağlar. Yalnızca belirli bir modülde farklı sınır gerekiyorsa o satırın radyo butonunu doğrudan <strong>[Kendisi]</strong>, <strong>[Departman]</strong> veya <strong>[Tümü]</strong> yapabilirsiniz.</p>
+      <strong>Hayır.</strong> Sistem çapraz denetim (görevler ayrılığı) ilkesi gereği hiç kimsenin kendi oluşturduğu veya şahsına ait bir talebi onaylamasına izin vermez. Bu talepler otomatik olarak bir üst onaylayıcıya (Bölüm Yöneticisi veya yedek onaylayıcıya) yönlendirilir.
     </div>
   </details>
   <details class="group p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
     <summary class="font-bold text-slate-900 dark:text-white text-sm sm:text-base cursor-pointer flex items-center justify-between">
-      <span>Birim Sorumlusu atamasını neden Departman Tanımları penceresinde göremiyorum?</span>
+      <span>Sağlık muayenesi ekranında Admin veya Yönetici neden tanı ve klinik bulguları göremiyor?</span>
       <svg class="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
     </summary>
     <div class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800/60 pt-3 space-y-2">
-      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Departman hiyerarşisi ile yetki yönetimini birbirinden ayırmak amacıyla birim sorumlusu ve saha görevlisi (RKE, Cihaz, Ortam Dozu, Dozimetre, Eğitim) atamaları <strong>[Kullanıcı ve Rol Yönetimi] > [Birim Sorumlulukları]</strong> sekmesinde merkezileştirilmiştir.</p>
+      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">6698 sayılı KVKK kapsamında klinik tanı ve muayene bulguları özel nitelikli kişisel sağlık verisidir. Bu veriler yalnızca <strong>İşyeri Hekimi</strong> rolüne ve çalışanın kendi hesabına açık tutulur; diğer yönetici ve RKS rolleri yalnızca operasyonel uygunluk durumunu görür.</p>
     </div>
   </details>
 </div>
@@ -409,7 +402,7 @@ flowchart TB
       <div class="sticky top-24 space-y-4">
         <span class="text-xs font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 block mb-3">Bu Sayfada</span>
         <nav class="space-y-2.5 text-sm" id="onPageToc">
-          <a href="#quick-recipe" data-toc-link="quick-recipe" class="block py-1 pl-3 border-l-2 border-transparent text-xs text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition leading-snug">Kısa Reçete: Yeni Kullanıcı Açma ve Birim Sorumlusu Atama</a>
+          <a href="#quick-recipe" data-toc-link="quick-recipe" class="block py-1 pl-3 border-l-2 border-transparent text-xs text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition leading-snug">Kısa Reçete: Yeni Kullanıcı Açma ve Süreli Birim / Saha Görevi Atama</a>
           <a href="#5w1h" data-toc-link="5w1h" class="block py-1 pl-3 border-l-2 border-transparent text-xs text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition leading-snug">5N1K Kural ve Arayüz Çözümleme Tablosu</a>
           <a href="#myth-buster" data-toc-link="myth-buster" class="block py-1 pl-3 border-l-2 border-transparent text-xs text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition leading-snug">Kritik Sahada Yanlış Bilinen Kurallar (Mit Avcısı)</a>
           <a href="#workflow" data-toc-link="workflow" class="block py-1 pl-3 border-l-2 border-transparent text-xs text-slate-600 dark:text-slate-400 hover:text-cyan-600 dark:hover:text-cyan-400 transition leading-snug">Süreç Akış Şeması</a>
@@ -423,7 +416,7 @@ flowchart TB
 
   <footer class="border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-16">
     <div class="max-w-[1720px] mx-auto px-6">
-      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.21) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
+      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.23) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
       <p class="mt-1 text-xs text-slate-400 dark:text-slate-500">Bu kılavuzdaki tüm ekran görüntüleri ve örnek kayıtlar KVKK 6698 kapsamında test amaçlı sentetik veridir; gerçek kişilerle benzerlikler tesadüfidir.</p>
     </div>
   </footer>

@@ -6,6 +6,52 @@ Bu kılavuz; **RADPYS V4 Kurumsal Radyasyon ve Personel Yönetim Sistemi** kapsa
 
 ---
 
+## RADPYS V4.0.6.23: Yenilenen Kurumsal Yetkilendirme (RBAC v2), Süreli Birim ve Saha Görevleri, Modül Bazlı Onay Ayrımı ve KVKK Klinik Veri Koruması (13 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **8 Standart Hastane Rolü ve Sadeleştirilmiş Yetki Matrisi:** Hastane işleyişine uygun **8 standart temel rol** (*Admin, Yönetici, RKS, İşyeri Hekimi, Birim Sorumlusu, Kalite ve Eğitim Sorumlusu, İzleyici, Kullanıcı*) tanımlandı. Karmaşıklığa yol açan *Kişiye Özel Yetkiler* ve *Miras* kapsamı kaldırılarak her modülde net biçimde **Kendisi**, **Birim** veya **Tümü** sınırları getirildi.
+- **Ana Rolü Bozmayan Süreli Birim ve Saha Görevleri:** Bir personele **Birim Sorumlusu** veya **RKE, Cihaz, Ortam Dozu, Dozimetre, Eğitim** saha görevlerinden biri verildiğinde artık kişinin ana rolü değişmiyor. Başlangıç-bitiş tarihi ve gerekçe girilerek atanan görev süresi dolduğunda personel otomatik olarak eski rol sınırlarına dönüyor.
+- **Modül Bazlı İkili Onay Ayrımı ve Öz-Onay Engeli:** Yetki matrisinde **"Yaptığı iş onaya düşer (Onaya Tabi)"** ve **"Başkasının talebini onaylayabilir (Onaylayabilir)"** seçenekleri modül bazında ayrıldı. Ayrıca hiç kimsenin kendi oluşturduğu veya kendisine ait bir talebi onaylayamaması için çapraz onay kilidi devreye alındı.
+- **KVKK Özel Nitelikli Klinik Sağlık Verisi Koruması:** Sağlık muayenelerindeki tanı, tetkik ve klinik bulgular; Sistem Yöneticisi (Admin), İdari Yönetici ve RKS dahil tüm yetkisiz rollerden maskelendi. Klinik bulgular yalnızca **İşyeri Hekimi** rolüne ve çalışanın kendi hesabına açık tutuluyor; diğer yöneticiler yalnızca *Uygun / Kısıtlı / Takip* sonucunu görebiliyor.
+- **Masaüstü Giriş Kapısı & Web Portal Self-Servis Ayrımı:** Standart çalışanlar (*Kullanıcı* rolü) yalnızca **Web Portal** üzerinden kendi izin, nöbet devri, eğitim ve olay bildirimi işlemlerini yürütürken; aktif **Birim Sorumlusu** ataması olan ve yönetim/uzman rolündeki personel Masaüstü uygulamasına da erişebiliyor.
+- **Kullanıcı Özeti ve Denetim İzi Güvenliği:** Kullanıcı İşlemleri ekranında seçili personelin aktif birim sorumluluklarını ve saha görevlerini gösteren **Birim / Görev Özeti** eklendi; Admin dışı rollerin kendi rol yetkilerini yükseltmesi veya Admin hesaplarına müdahalesi engellendi.
+
+### Fayda Odaklı Açıklamalar
+
+#### 1. Geçici Görevlendirmelerde Sıfır Yetki Kayması
+
+Daha önce birim sorumlusu yapılan veya geçici saha görevi verilen personellerin ana rolü değişebiliyor, görev bittiğinde eski yetkilerinin tek tek geri ayarlanması gerekiyordu. Yeni katmanlı yapı sayesinde kişinin temel rolü sabit kalır; süreli birim sorumlulukları ve saha görevleri görev bitiminde ek müdahale gerektirmeden sona erer.
+
+#### 2. Mevzuata Tam Uyumlu KVKK ve Çapraz Onay Güvencesi
+
+Klinik muayene bulgularının yalnızca İşyeri Hekimi tarafından görülmesi 6698 sayılı KVKK gerekliliklerini tam karşılar. Öz-onay kilidi ve modül bazlı onay ayrımı ise hiçbir işlemin kontrolsüz veya tek taraflı onaylanmamasını güvence altına alır.
+
+---
+
+## RADPYS V4.0.6.22: 3 Pencereli Sade Olay & DÖF Akışı, Kapalı Olaylara İleri DÖF, Radyasyon Güvenliği Menüsü ve Üst Bildirim Merkezi (12 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **3 Odaklı Pencerede Net Olay & DÖF İş Akışı:** Olay inceleme ve DÖF işlemleri birbirinden ayrıştırılarak üç sade ekrana taşındı: **Olay Dosyası** (1. Özet ve İnceleme, 2. Süreç Tarihçesi), **DÖF İşlemi** (uygulama sonucu, yapısal kontrol, kanıt ve yönetici kararı) ve **Yeni DÖF Başlat** penceresi. Her pencerede güncel adımı gösteren 4 aşamalı şerit yer alır.
+- **Yapısal DÖF Kontrol Formu & Kalıcı Bulgu Özeti:** Saha inceleme ve DÖF sonuçlandırma aşamalarında doldurulan standart kontrol maddeleri ve değerlendirme bulguları artık olay ve DÖF kapatıldıktan sonra da dosya özeti içinde kalıcı olarak görüntülenebiliyor ve resmi tutanağa işleniyor.
+- **Kapatılan Olaylara İlişkili İleri Düzey DÖF Desteği:** İlk müdahaleyle kapatılan bir olay dosyası sonradan gerektiğinde olay numarasıyla ilişkili olarak yeni bir ileri düzey DÖF çalışmasına bağlanabiliyor; olayın kapanış durumu ve ilk kapanış notu korunurken DÖF süreci bağımsız olarak tamamlanabiliyor.
+- **4 Gruplu Masaüstü Sol Menüsü (Yeni Radyasyon Güvenliği Grubu):** Sol menü; **Personel**, **Cihaz**, **Radyasyon Güvenliği** (RGS/RSO, RKE Muayene, Ortam Dozu, NDK RKP Sihirbazı) ve **Kalite** gruplarıyla daha düzenli hale getirildi; Dozimetre takibi Personel grubunda korundu.
+- **Üst Araç Çubuğunda Bildirim Merkezi & İyileştirilmiş Tablo Seçimi:** Bildirim zili alt durum çubuğundan sağ üst araç çubuğuna taşındı ve bildirim penceresi başlıkları kesmeyecek genişlikte sağa hizalı açılacak şekilde yenilendi. Diyaloglardaki ikincil tablolarda seçili satır vurgusu metin okunabilirliğini koruyacak biçimde yumuşatıldı.
+- **Web Portalda Olay Bildirimi ve İnceleme/DÖF Ayrımı:** Çalışanların hızlıca bildirim oluşturduğu **Olay / Ramak Kala Bildir** ekranı ile inceleme ve DÖF takibinin yürütüldüğü **Olay İnceleme & DÖF Takip** kokpiti sol menüde ayrıldı; bildirim tıklamaları doğrudan ilgili inceleme/DÖF kaydına yönlendiriliyor.
+
+### Fayda Odaklı Açıklamalar
+
+#### 1. Gerçek Saha İş Akışıyla Birebir Uyumlu Ekranlar
+
+Olay bildirimi, sorumlu atama, saha incelemesi, olay kapatma ve DÖF takibi artık tek kalabalık bir pencerede üst üste binmeden, her rolün kendi adımına odaklanan sade pencerelerde yürütülür. İnceleme ve DÖF sırasında doldurulan tüm yapısal kontrol yanıtları denetim ve gözden geçirme anında kaybolmadan erişilebilir kalır.
+
+#### 2. Kapalı Olaylarda Esnek DÖF ve Güvenli Kanıt Kilidi
+
+Sahada acil müdahale sonrası kapatılan bir olay için sonradan önleyici veya ileri düzey DÖF başlatmak gerektiğinde kayıt yeniden açılmadan ilişkili DÖF yürütülebilir. Tamamlanmış veya iptal edilmiş DÖF kayıtlarına sonradan kanıt eklenmesi ise sistem tarafından engellenerek denetim bütünlüğü korunur.
+
+---
+
 ## RADPYS V4.0.6.21: 6 Adımlı Birleşik Olay & DÖF İş Akışı, Bağımsız DÖF Sorumlusu ve Sadeleştirilmiş 3 Sekmeli Dosya Ekranı (11 Aralık 2026)
 
 ### Öne Çıkan Yenilikler
@@ -14,6 +60,9 @@ Bu kılavuz; **RADPYS V4 Kurumsal Radyasyon ve Personel Yönetim Sistemi** kapsa
 - **3 Sekmeli Birleşik "Olay ve DÖF Dosyası" Ekranı:** Karmaşık adım adım sihirbaz ve art arda açılan açılır pencereler kaldırıldı. Olay künyesi, inceleme bulguları, DÖF faaliyetleri, kanıt belgeleri ve süreç tarihçesi artık tek penceredeki **1. Özet ve İnceleme**, **2. DÖF ve Kanıtlar** ve **3. Süreç Tarihçesi** sekmelerinden yönetiliyor.
 - **İnceleme Sorumlusundan Bağımsız ve Çoklu DÖF Başlatma:** Yönetici DÖF açarken incelemeyi yapan kişiden farklı herhangi bir aktif personeli DÖF sorumlusu olarak atayabiliyor; aynı olaya paralel birden fazla DÖF tanımlanabiliyor veya mevcut bir DÖF onaylanırken tek tıkla yeni bir takip DÖF'ü başlatılabiliyor.
 - **DÖF Sorumlusu İçin Tek Ekranda Kanıt & Canlı 50 Karakter Sayacı:** Atanan DÖF sorumlusu artık olaya bağlı DÖF görevini aynı dosya penceresinde görebiliyor, kanıt ekleyebiliyor ve canlı karakter sayacı eşliğinde en az 50 karakterlik değerlendirmesini veri kaybı olmadan yönetici onayına gönderebiliyor.
+- **DÖF Açılışında "Doğrulama Koşulu" Beklentisi:** Yönetici yeni DÖF başlatırken faaliyetin hangi kanıt veya kontrolle kapanacağını belirten **Doğrulama Koşulu** notu yazabiliyor; DÖF sorumlusu bu beklentiyi kendi panelinde, yetkili ekip ise resmi A4 PDF tutanakta doğrudan görebiliyor.
+- **Kategoriye Özel Standart Saha İnceleme Formu (Masaüstü, Web Portal & PDF Tutanak):** Olay incelemesi sırasında olayın kategorisine (MR Güvenliği, Çalışan/Hasta Radyasyon Güvenliği, Kontrast, Cihaz Arızası, Genel Hasta Güvenliği) göre 3 maddelik saha kontrolü otomatik geliyor; acil güvenlik müdahalesi, kayıt doğrulama ve *Uygun / Uygun Değil / Kapsam Dışı* kontrolleri tek tıkla doldurulup resmi PDF tutanağa tablo olarak işleniyor.
+- **Web Portal Saha Kokpiti & Mobil Yönetici Eşitlemesi:** Saha inceleyicileri, bağımsız DÖF sorumluları ve mobil yöneticiler artık masaüstüyle aynı 6 adımlı iş akışını Web Portal üzerinden de kesintisiz yürütebiliyor (sorumlu atama/değiştirme, doğrudan kapatma, paralel veya takip DÖF başlatma, 50 karakter canlı sayacı ve Aşama rozetleri).
 - **Ana Listede "Aşama" Rozeti & Rol Bazlı Yönetici Yetkisi:** Olay bildirimleri tablosuna iş akışının hangi aşamada olduğunu gösteren **Aşama** sütunu eklendi; karar yetkileri de kurumunuzun rol ve yetki matrisindeki yönetici rollerine uyumlu hale getirildi.
 
 ### Fayda Odaklı Açıklamalar

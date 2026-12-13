@@ -189,15 +189,15 @@
     <link
         href="https://api.fontshare.com/v2/css?f[]=clash-display@300,400,500,600,700&f[]=manrope@300,400,500,600,700&f[]=jetbrains-mono@400,500&display=swap"
         rel="stylesheet" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="assets/js/tailwind.config.js"></script>
+    <link rel="stylesheet" href="assets/css/tailwind.min.css" />
     <link rel="stylesheet" href="assets/css/tokens.css" />
 </head>
 
 <body>
     <div id="site-nav">
-        <nav id="topnav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
-          <div class="container-narrow h-16 flex items-center justify-between">
+<!-- prerender:start:site-nav -->
+<header id="topnav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+          <nav aria-label="Ana menü" class="container-narrow h-16 flex items-center justify-between">
             <a href="/" class="flex items-center gap-2.5 group">
               <img src="images/logo.webp" data-radpys-logo alt="RADPYS Radyoloji Yönetim Sistemi Logo" loading="eager" fetchpriority="high" decoding="async" class="w-8 h-8 object-contain transition-transform group-hover:scale-105" width="32" height="32" />
               <span class="font-display text-lg font-bold tracking-wide">RADPYS<span class="text-neon-teal">.</span></span>
@@ -212,7 +212,7 @@
             <button id="mobile-toggle" class="lg:hidden p-2" aria-label="Menü">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
             </button>
-          </div>
+          </nav>
 
           <div id="mobile-menu" class="lg:hidden overflow-hidden max-h-0 transition-[max-height] duration-300 border-t border-white/5 bg-[#0a0f1e]/95 backdrop-blur-xl">
             <div class="px-6 py-5 flex flex-col gap-2">
@@ -220,7 +220,9 @@
               <a href="https://download.radpys.com.tr/releases/RADPYS_Setup_latest.exe" data-radpys-download class="btn btn-outline mt-3 justify-center">Demo İndir</a>
             </div>
           </div>
-        </nav></div>
+        </header>
+<!-- prerender:end:site-nav -->
+</div>
 
     <main>
         <!-- HERO -->
@@ -372,7 +374,7 @@
 
                             <!-- Ekran Görüntüsü Önizleme Kartı -->
                             <div class="relative rounded-xl overflow-hidden border border-white/10 bg-slate-900/90 group shadow-2xl">
-                                <img id="hero-screen-img" src="help/assets/img/08_nobet_cizelge_dialog.webp" alt="RADPYS V4 Otomatik Nöbet Çizelgesi Dağıtım Arayüzü ve Kısıt Çözücü Ekranı" width="582" height="678" loading="lazy" decoding="async" class="w-full h-auto max-h-[540px] object-cover object-top transition-all duration-300 cursor-pointer" onclick="window.location.href='moduller.html#m-08'">
+                                <img id="hero-screen-img" src="help/assets/img/08_nobet_plan_onizleme.webp" alt="RADPYS V4 Otomatik Nöbet Çizelgesi Dağıtım Arayüzü ve Kısıt Çözücü Ekranı" width="1667" height="1032" loading="lazy" decoding="async" class="w-full h-auto max-h-[540px] object-cover object-top transition-all duration-300 cursor-pointer" onclick="window.location.href='moduller.html#m-08'">
                                 <div class="absolute bottom-0 inset-x-0 p-4 bg-gradient-to-t from-slate-950 via-slate-950/85 to-transparent flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                                     <div>
                                         <div id="hero-screen-title" class="font-display font-bold text-white text-sm md:text-base">Modül 08: Otomatik Nöbet Solver Motoru & Kısıt Çözücü</div>
@@ -1093,7 +1095,8 @@
     </main>
 
     <div id="site-footer">
-        <footer class="relative mt-24 border-t border-white/5" style="background:#070b16">
+<!-- prerender:start:site-footer -->
+<footer class="relative mt-24 border-t border-white/5" style="background:#070b16">
           <div class="container-narrow py-16 grid grid-cols-2 md:grid-cols-4 gap-10">
             <div class="col-span-2">
               <a href="/" class="flex items-center gap-2.5 group">
@@ -1117,7 +1120,7 @@
                 </a>
               </div>
 
-              <p class="mt-6 text-xs font-mono uppercase tracking-[0.2em] text-slate-500">© 2026 RADPYS — Tüm hakları saklıdır · <span data-radpys-version="v{v}">v4.0.5.24</span></p>
+              <p class="mt-6 text-xs font-mono uppercase tracking-[0.2em] text-slate-400">© 2026 RADPYS — Tüm hakları saklıdır · <span data-radpys-version="v{v}">v4.0.6.23</span></p>
             </div>
             <div>
               <p class="text-xs uppercase tracking-[0.2em] text-neon-teal font-mono">Ürün</p>
@@ -1140,7 +1143,9 @@
             </div>
           </div>
           <div style="height:1px; width:100%; background:linear-gradient(90deg,transparent,rgba(20,184,166,0.4),transparent)"></div>
-        </footer></div>
+        </footer>
+<!-- prerender:end:site-footer -->
+</div>
 
     <script src="assets/js/content/site-config.js"></script>
     <script src="assets/js/content/modules.js"></script>

@@ -1,6 +1,6 @@
 # RADPYS V4 — Güncel Kullanım Kılavuzu
 
-> **Yazılım ve Kılavuz Sürümü:** v4.0.6.19
+> **Yazılım ve Kılavuz Sürümü:** v4.0.6.23
 > **Veri Gizliliği Notu:** Kılavuzda geçen tüm örnek kayıtlar ve görseller KVKK 6698 kapsamında test amaçlı sentetik veridir.
 
 RADPYS (Radyoloji ve Radyasyon Yönetim Sistemi); hastane radyoloji ve radyasyon onkolojisi birimlerinin personel nöbetlerini, izin ve şua hakedişlerini, kişisel dozimetre takibini, sağlık muayenelerini, ortam radyasyon ölçümlerini, koruyucu ekipman (RKE) muayenelerini, tıbbi cihaz envanterini, kalite kontrol süreçlerini ve resmi mevzuat raporlamasını (NDK, Sağlık Bakanlığı SKS 6.1, DIN 6857-1, TİTCK TCS-KLVZ-06 ve KVKK 6698) tek çatı altında yöneten entegre karar destek platformudur.
@@ -82,78 +82,78 @@ Geçici şifre kalıcı olarak iptal edilir; yeni şifre yalnızca size özel ş
 
 ## 02. Kullanıcı ve Rol Yönetimi
 
-Rol Tabanlı Erişim Kontrolü (RBAC), modül düzeyinde 4 kademeli veri kapsamı (Miras, Kendisi, Departman, Tümü), kişiye özel yetki istisnaları, rol bazlı yönetici onay zorunluluğu ve birim sorumlusu ile saha görev tahsisini yönetmenizi sağlar.
+Rol Tabanlı Erişim Kontrolü (RBAC v2); 8 standart hastane rolü, 3 net veri kapsamı (Kendisi, Birim, Tümü), modül bazlı ikili onay şalteri, KVKK klinik sağlık verisi koruması, masaüstü giriş kapısı ve personelin ana rolünü değiştirmeyen süreli birim sorumluluğu ile saha görev tahsisini yönetmenizi sağlar.
 
-> **Yasal Güvence:** Kullanıcılar ve roller hiçbir zaman fiziksel olarak silinmez; pasife alınan hesapların geçmişte onayladığı tüm işlemler denetim izinde kalıcı olarak korunur.
+> **Yasal Güvence:** Kullanıcılar, roller ve geçmiş görevlendirmeler hiçbir zaman denetim izinden silinmez; özel nitelikli klinik sağlık bulguları KVKK 6698 Madde 6 kapsamında yalnızca İşyeri Hekimi ve ilgili çalışanın kendisine açık tutulur.
 
-### Kısa Reçete: Yeni Kullanıcı Açma ve Birim Sorumlusu Atama
+### Kısa Reçete: Yeni Kullanıcı Açma ve Süreli Birim / Saha Görevi Atama
 
-**Kısa Reçete: Yeni Kullanıcı Açma ve Birim Sorumlusu Atama**
+**Kısa Reçete: Yeni Kullanıcı Açma ve Süreli Birim / Saha Görevi Atama**
 
 **1. İstenen Sonuç:**
-Yeni başlayan personele sağlık özlük kartıyla bağlantılı kullanıcı hesabı tanımlamak ve departman sorumlusunu veya saha görevlerini belirlemek.
+Yeni başlayan personele sağlık özlük kartıyla bağlantılı kullanıcı hesabı tanımlamak ve ana rolünü değiştirmeden süreli birim sorumluluğu veya saha görevleri belirlemek.
 **2. Yapılacak İşlem:**
-**[Kullanıcı İşlemleri]** sekmesinde **[Yeni Kullanıcı]** butonuna basıp rol ve **[Personel Bağlantısı]** seçimini kaydedin. Ardından **[Birim Sorumlulukları]** sekmesinden departmanı seçip **[Sorumluyu Değiştir]** veya **[Görev Ata]** butonunu kullanın.
+**[Kullanıcı İşlemleri]** sekmesinde **[Yeni Kullanıcı]** butonuna basıp rol (standart personel için **Kullanıcı**) ve **[Personel Bağlantısı]** seçimini kaydedin. Ardından **[Birim Sorumlulukları]** sekmesinden departmanı seçip başlangıç-bitiş tarihi ve gerekçeyle **[Sorumluyu Değiştir]** veya **[Görev Ata]** butonunu kullanın.
 **3. Sistem Etkisi:**
-Kullanıcı yalnızca yetkili olduğu modüllere ve veri kapsamına erişir; departmana tek asli birim sorumlusu atanır ve RKE, Cihaz, Dozimetre, Ortam Dozu ile Eğitim saha görevleri personellere dağıtılır.
+Kullanıcının ana rolü bozulmadan birim veya saha görevi yetkileri birleşir; birim sorumlusu atanan personel masaüstü uygulamasına da erişebilirken standart kullanıcılar yalnızca Web Portal üzerinden kendi self-servis işlemlerini yürütür. Süre dolduğunda görev yetkisi otomatik sona erer.
 
-- **Erişim Modeli:** RBAC & 4 Kapsam
+- **Erişim Modeli:** 8 Rol & 3 Kapsam
 - **Yetkili Rol:** Sistem Yöneticisi
 - **Şifre Kuralı:** Min. 8 Karakter
-- **Platform:** Masaüstü Kokpit
+- **Platform:** Masaüstü & Web Portal
 
 ### 5N1K Kural ve Arayüz Çözümleme Tablosu
 
-*Kullanıcı yönetimi, rol yetki matrisi ve güvenlik kilitlerinin operasyonel kuralları.*
+*Kullanıcı yönetimi, rol yetki matrisi, süreli görevlendirme ve KVKK güvenlik kilitlerinin operasyonel kuralları.*
 
 | NE? (Bileşen / Kontrol) | NEDEN? (Amacı) | NASIL? (Çalışma Mantığı) | NE ZAMAN? (Tetiklenme) | KİM? (Yetkili Rol) |
 | --- | --- | --- | --- | --- |
-| **[Personel Bağlantısı]** (Kullanıcı Formu Açılır Kutusu) | Giriş hesabını sağlık personelinin özlük siciliyle eşleştirmek. | Bağlantı kurulmazsa hesap yalnızca operatör olur; nöbet, izin ve dozimetre listelerinde görünmez. | Kullanıcı oluşturulurken veya güncellenirken. | Sistem Yöneticisi |
-| **[Aktif/Pasif] ve Hesap Kilitleri** (Güvenlik Kalkanı) | Kurumu yöneticisiz bırakmamak ve geçmiş izleri korumak. | Kendi hesabını/Admin'i pasife alma, yerleşik sistem rollerini silme ve bağlı kullanıcısı olan rolü silme otomatik engellenir. | Pasife alma veya rol silme girişiminde. | Sistem Yöneticisi / Sistem Kilidi |
-| **[Değişiklikler Yönetici Onayı Gerektirir]** (Rol Formu Onay Kutusu) | Kontrollü rollerin kritik veri değişikliklerini çapraz onaydan geçirmek. | İşaretli roldeki kullanıcının kayıt ekleme, güncelleme veya silme işlemleri doğrudan yazılmayıp Merkezi Onay paneline sevk edilir. | Rol tanımlanırken ve veri kaydedilirken. | Sistem Yöneticisi / Onay Amiri |
-| **Okuma Bağımlılık Zinciri** (Modül Yetki Matrisi) | Görüntüleme hakkı olmayan modülde yazma veya silme açılmasını önlemek. | Yazma, Güncelleme veya Silme kutusu işaretlendiğinde Okuma otomatik açılır; Okuma kapatıldığında tümü kapanır. | Rol veya özel yetki kutuları işaretlenirken. | Sistem Yöneticisi |
-| **4 Kademeli Veri Kapsamı** (Miras / Kendisi / Departman / Tümü) | Modül bazında kullanıcının göreceği kayıt sınırını belirlemek. | Miras seçilirse rolün genel kapsamı uygulanır; istenen modüller için yalnızca kendi sicili, birimi veya tüm kurum seçilir. | Modül yetkisi yapılandırılırken. | Sistem Yöneticisi |
-| **[Kişiye Özel Yetkiler]** (İstisna Paneli) | Kullanıcının ana rolünü değiştirmeden tekil modüllerde özel izin veya kapsam vermek. | Özel İzin kutusuyla seçili modülün izin ve kapsamı değiştirilir; **[Role Dön (İstisnaları Kaldır)]** ile rol varsayılanına dönülür. | Personele rolü dışında ek veya kısıtlı yetki gerektiğinde. | Sistem Yöneticisi |
-| **Rol ve Durum Rozetleri** (Tablo Göstergeleri) | Yetki seviyesini ve hesap aktifliğini listede tek bakışta ayırt etmek. | Kullanıcı ve rol listelerinde yetki düzeyleri (Admin, Yönetici, Birim Sorumlusu, Kullanıcı) ve aktiflik durumu renkli rozetlerle gösterilir. | Kullanıcı veya rol listesi incelenirken. | Sistem Yöneticisi |
+| **8 Standart Hastane Rolü** ([Roller ve Yetkiler] Listesi) | Hastane görev dağılımını sade ve tutarlı hale getirmek. | Admin, Yönetici, RKS, İşyeri Hekimi, Birim Sorumlusu, Kalite ve Eğitim Sorumlusu, İzleyici ve Kullanıcı rolleri sistem temel rolü olarak korunur; adları değiştirilemez ve silinemez. | Rol listesi açıldığında veya düzenlendiğinde. | Sistem Yöneticisi |
+| **[Masaüstü Uygulamasına Giriş Yapabilir]** (Rol Formu Giriş Şalteri) | Standart çalışanları yalnızca Web Portal self-servis akışında tutmak. | İşaretli olmayan roller Masaüstü uygulamasına giriş yapamaz; ancak aktif Birim Sorumluluğu atanan personel görev süresince Masaüstü ekranlarına da erişebilir. | Masaüstü oturum açılışı sırasında. | Sistem Yöneticisi / Giriş Kilidi |
+| **[Özel Nitelikli Klinik Sağlık Verilerini Görebilir]** (KVKK Sağlık Verisi Şalteri) | Tanı, tetkik ve muayene bulgularını yetkisiz yöneticilerden gizlemek. | Yalnızca İşyeri Hekimi rolünde (ve çalışanın kendi kaydında) açıktır; Admin, Yönetici, RKS ve Birim Sorumlusu yalnızca *Uygun / Kısıtlı / Takip* durumunu görür. Bu ayarı yalnızca Admin değiştirebilir. | Sağlık muayenesi veya personel sağlık özeti açıldığında. | Admin / İşyeri Hekimi |
+| **[Onaya Tabi] ve [Onaylayabilir] Şalterleri** (Modül Yetki Matrisi) | Yaptığı iş onaya düşen roller ile başkasını onaylayabilen rolleri kesin olarak ayırmak. | Modül bazında bağımsız işaretlenir; kapalı modülde (Okuma kapalıyken) her iki onay kutusu otomatik sıfırlanır. Hiçbir kullanıcı kendi oluşturduğu veya kendisine ait talebi onaylayamaz. | Modül yetki matrisi kaydedilirken ve onay işlemi yapılırken. | Sistem Yöneticisi / Onay Amiri |
+| **3 Net Veri Kapsamı** (Kendisi / Birim / Tümü) | Modül bazında kullanıcının göreceği kayıt sınırını belirsizliğe yer bırakmadan belirlemek. | Her açık modül için yalnızca **[Kendisi]**, **[Birim]** veya **[Tümü]** seçilir. | Modül yetkisi yapılandırılırken. | Sistem Yöneticisi |
+| **Süreli ve Gerekçeli Birim / Saha Görevleri** ([Birim Sorumlulukları] & Görev Özeti) | Ana rolü değiştirmeden ve eski yetkiyi kaybetmeden geçici sorumluluk vermek. | Başlangıç-bitiş tarihi ve zorunlu gerekçe girilerek Birim Sorumlusu veya 5 saha görevi (RKE, Cihaz, Ortam Dozu, Dozimetre, Eğitim) atanır. | Görev atama penceresinden kaydedildiğinde. | Sistem Yöneticisi / Birim Sorumlusu |
+| **Öz-Yetki Yükseltme ve Admin Koruma Kilidi** (Rol ve Kullanıcı Güvenlik Kalkanı) | Yetkili kullanıcıların kendi rolünü yükseltmesini veya Admin hesabına müdahalesini engellemek. | Admin dışı roller Admin rolünü kopyalayamaz, kendi bağlı rolünün yetki matrisini değiştiremez, Admin hesaplarını düzenleyemez/pasife alamaz ve tüm yetki değişiklikleri denetim izine yazılır. | Rol matrisi veya kullanıcı düzenleme kaydedilirken. | Sistem Kilidi / Admin |
 
 ### Kritik Sahada Yanlış Bilinen Kurallar (Mit Avcısı)
 
-> **Mit Avcısı — Ayrılan Personelin Hesabını Kapatırsam Onayladığı Kayıtlar Silinir mi?**
+> **Mit Avcısı — Birim Sorumlusu Yaptığım Personelin Ana Rolü Değişir mi?**
 >
-> - **Yanlış Algı:** *"İşten ayrılan personelin kullanıcı hesabını kapattığımda geçmişte onayladığı nöbetler ve girdiği dozimetre ölçümleri sistemden silinir veya bozulur."*
-> - **Gerçek Sistem Mantığı:** **Hiçbir geçmiş kayıt silinmez.** **[Aktif/Pasif]** işlemi kullanıcının sisteme giriş yetkisini durdurur ancak personel kartını veya onay geçmişini silmez. Geçmişte onaylanan nöbetler, dozimetre verileri ve denetim izleri veritabanında eksiksiz korunur.
+> - **Yanlış Algı:** *"RKS veya Kullanıcı rolündeki bir personeli Tomografi Birim Sorumlusu yaptığımda ana rolü değişir; görevi sonlandırdığımda eski rolünü yeniden bulup geri vermem gerekir."*
+> - **Gerçek Sistem Mantığı:** **Ana rol hiçbir zaman değişmez.** Birim Sorumluluğu ve saha görevleri kişinin temel rolünün üzerine süreli bir katman olarak eklenir. Görev süresi dolduğunda personel kendiliğinden önceki temel rolünün sınırlarına geri döner.
 
 ### Süreç Akış Şeması
 
-1. **Oturum ve Rol Çözümleme:** Kullanıcı giriş yaptığında önce kişiye özel modül istisnaları, yoksa bağlı olduğu rolün yetki matrisi yüklenir.
-2. **Eylem ve Veri Kapsamı:** Okuma izni olmayan modüller gizlenir; yetkili modüllerde kayıtlar seçilen kapsam sınırına (Kendisi, Departman veya Tümü) göre süzülür.
-3. **Evrensel Onay Denetimi:** Rolünde yönetici onayı zorunlu tutulan kullanıcıların kritik veri değişiklikleri doğrudan uygulanmayıp Merkezi Onay paneline yönlendirilir.
+1. **Katmanlı Yetki Birleşimi:** Kullanıcı oturum açtığında temel rol matrisi ile aktif ve süresi dolmamış birim sorumluluğu ve saha görevi katmanları birleştirilir.
+2. **Kanal, Kapsam ve KVKK Filtresi:** Masaüstü giriş izni olmayan standart personel yalnızca Web Portal üzerinden işlem yapar; sağlık bulguları ise yalnızca İşyeri Hekimi ve kişinin kendisine açık tutulur.
+3. **Modül Bazlı Onay ve Öz-Onay Engeli:** İşlemin onaya düşüp düşmeyeceği ve kullanıcının başka talepleri onaylayıp onaylayamayacağı modül bazında belirlenir; hiç kimse kendi oluşturduğu talebi onaylayamaz.
 
 ### Adım Adım İşlem Rehberi
 
-#### 1. Kullanıcı Hesabı Kilit Açma ve Kişiye Özel Yetki İstisnası Tanımlama
+#### 1. Kullanıcı Hesabı Kilit Açma ve Birim/Görev Özetini İnceleme
 
 1. **[Kullanıcı ve Rol Yönetimi] > [Kullanıcı İşlemleri]** sekmesinden arama kutusu veya durum/rol filtreleriyle ilgili kullanıcıyı bulun.
 2. Hatalı şifre denemesiyle bloke olmuş bir kullanıcıyı seçip araç çubuğundaki **[Kilidi Kaldır]** butonuna basarak hesabı anında açın.
-3. Rolünü değiştirmeden belirli modüllerde farklı izin veya kapsam vermek için satırı seçip **[Kişiye Özel Yetkiler]** panelini açın; ilgili modülde özel izin kutusunu işaretleyip izinleri ayarladıktan sonra **[Özel Yetkileri Kaydet]** butonuna tıklayın.
+3. Seçili kullanıcının sağ panelindeki **[Birim / Görev Özeti]** görünümünden aktif birim sorumluluklarını, süreli saha görevlerini ve temel rolünü tek bakışta kontrol edin.
 
-#### 2. Rol Oluşturma, Klonlama, Şablon Uygulama ve Karşılaştırma
+#### 2. Rol Oluşturma, Şalter Ayarları ve Modül Matrisi Düzenleme
 
-1. **[Roller ve Yetkiler]** sekmesine geçin; sıfırdan rol tanımlamak için **[Yeni Rol Ekle]** butonunu kullanın veya mevcut bir rolün yetkilerini devralmak için **[İşlemler] > [Rolü Kopyala]** seçeneğini tıklayın.
-2. Matrisi tek tek işaretlemek yerine üstteki **[Şablon Uygula]** açılır kutusundan hazır bir profil (*Sadece Okuma*, *Operasyon* veya *Tam Yetki*) uygulayıp gerekli modüllerde kapsamı özelleştirin ve **[Kaydet]** butonuna basın.
-3. İki rol arasındaki izin ve kapsam farklarını denetlemek için **[Karşılaştır]** butonuna tıklayıp farklı satırları vurgulu görünümde inceleyin.
+1. **[Roller ve Yetkiler]** sekmesine geçin; yeni rol oluşturmak için **[Yeni Rol Ekle]** butonunu, mevcut bir rolden türetmek için **[İşlemler] > [Rolü Kopyala]** seçeneğini kullanın.
+2. Rol formunda **[Masaüstü Uygulamasına Giriş Yapabilir]** ve **[Özel Nitelikli Klinik Sağlık Verilerini Görebilir]** seçeneklerini rolün görev tanımına göre belirleyin.
+3. Sağdaki modül yetki tablosunda her modül için **Okuma, Yazma, Güncelleme, Silme**, **[Onaya Tabi]**, **[Onaylayabilir]** kutularını ve **[Kendisi] / [Birim] / [Tümü]** kapsamını seçip **[Kaydet]** butonuna basın; iki rol arasındaki farkları **[Karşılaştır]** ile inceleyin.
 
-#### 3. Birim Sorumlusu ve Saha Görev Tahsisi Yapma
+#### 3. Süreli Birim Sorumlusu ve Saha Görev Tahsisi Yapma
 
 1. **[Birim Sorumlulukları]** sekmesinde sol listeden ilgili departmanı seçin (dilerseniz **[Sadece Yöneticiler]** filtresini kullanın).
-2. Departmanın asli amirini belirlemek için sağ listeden personeli seçip **[Sorumluyu Değiştir]** butonuna tıklayın.
-3. RKE Muayene, Cihaz Bakım/Arıza, Ortam Dozu, Dozimetre veya Eğitim saha görevlerini iş yükünü paylaşacak personellere atamak için **[Görev Ata]** butonunu kullanın; görevi geri almak için **[Görevi Kaldır]** butonuna basın.
+2. Departmanın asli amirini belirlemek için sağ listeden personeli seçip **[Sorumluyu Değiştir]** butonuna tıklayın; başlangıç-bitiş tarihi ve gerekçe girerek kaydedin.
+3. RKE Muayene, Cihaz Bakım/Arıza, Ortam Dozu, Dozimetre veya Eğitim saha görevlerini süreli ve gerekçeli atamak için **[Görev Ata]** butonunu kullanın; geri almak için **[Görevi Kaldır]** butonuna basın.
 
 ### Sıkça Sorulan Sorular (SSS)
 
-- **Kullanımda olmayan bir rolü silmeye çalıştığımda sistem neden izin vermiyor?** Silmek istediğiniz role halen bağlı aktif veya pasif kullanıcı hesapları varsa sistem veri tutarlılığını korumak için silme işlemini engeller. Önce **[Kullanıcı İşlemleri]** sekmesinden o kullanıcıları başka bir role aktarın; ardından rolü silebilirsiniz. Yerleşik sistem rolleri (Admin, Yönetici, Kullanıcı, İzleyici) ise hiçbir zaman silinemez.
-- **"Miras" kapsamı seçildiğinde personelin veri görme sınırı nasıl belirlenir?** Modül yetki tablosundaki **Miras** seçeneği, ilgili modülün bağlı olduğu rolün genel veri kapsamını (Kendisi, Departman veya Tümü) otomatik olarak uygulamasını sağlar. Yalnızca belirli bir modülde farklı sınır gerekiyorsa o satırın radyo butonunu doğrudan **[Kendisi]**, **[Departman]** veya **[Tümü]** yapabilirsiniz.
-- **Birim Sorumlusu atamasını neden Departman Tanımları penceresinde göremiyorum?** Departman hiyerarşisi ile yetki yönetimini birbirinden ayırmak amacıyla birim sorumlusu ve saha görevlisi (RKE, Cihaz, Ortam Dozu, Dozimetre, Eğitim) atamaları **[Kullanıcı ve Rol Yönetimi] > [Birim Sorumlulukları]** sekmesinde merkezileştirilmiştir.
+- **Standart Kullanıcı rolündeki personel Masaüstü uygulamasına neden giriş yapamıyor?** Standart çalışanlar yalnızca **Web Portal** üzerinden self-servis işlemlerini yürütür; Masaüstü uygulaması yönetim/uzman rolleri ve aktif **Birim Sorumlusu** ataması olan personele açıktır.
+- **Birim Sorumlusu kendi talebini onaylayabilir mi?** **Hayır.** Görevler ayrılığı gereği hiç kimse kendi oluşturduğu veya kendisine ait bir talebi onaylayamaz; talep üst onaylayıcıya yönlendirilir.
+- **Sağlık muayenesi ekranında Admin veya Yönetici neden klinik bulguları göremiyor?** KVKK 6698 kapsamında tanı ve klinik muayene bulguları yalnızca **İşyeri Hekimi** rolüne ve çalışanın kendi hesabına açık tutulur.
 
 ---
 

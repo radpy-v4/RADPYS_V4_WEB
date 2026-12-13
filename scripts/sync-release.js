@@ -624,6 +624,10 @@ function main() {
     buildHelpSearchIndex();
     buildLlmsFullTxt(version);
 
+    // 4.5. Kök HTML sayfalarını statik olarak ön-derle (non-JS AI tarayıcıları için)
+    const { prerenderAll } = require('./prerender-pages');
+    prerenderAll();
+
     // 5. sitemap.xml <lastmod> tarihlerini güncelle
     if (fs.existsSync(SITEMAP_XML_PATH)) {
       const sitemap = fs.readFileSync(SITEMAP_XML_PATH, 'utf8');

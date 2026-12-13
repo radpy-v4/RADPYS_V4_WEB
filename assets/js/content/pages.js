@@ -11,9 +11,9 @@
                                     "tabLabel": "Nöbet Solver Motoru",
                                     "title": "Modül 08: Otomatik Nöbet Solver Motoru & Kısıt Çözücü",
                                     "desc": "Google OR-Tools CP-SAT tabanlı matematiksel kısıt optimizasyonu ve adil nöbet dağıtım matrisi.",
-                                    "img": "help/assets/img/08_nobet_cizelge_dialog.webp",
-                                    "w": 582,
-                                    "h": 678,
+                                    "img": "help/assets/img/08_nobet_plan_onizleme.webp",
+                                    "w": 1667,
+                                    "h": 1032,
                                     "link": "moduller.html#m-08",
                                     "ctaLabel": "Nöbet Solver Modülünü İncele →"
                             },

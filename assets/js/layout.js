@@ -56,8 +56,8 @@
       .join("");
 
     return `
-        <nav id="topnav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
-          <div class="container-narrow h-16 flex items-center justify-between">
+        <header id="topnav" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+          <nav aria-label="Ana menü" class="container-narrow h-16 flex items-center justify-between">
             <a href="${homeHref}" class="flex items-center gap-2.5 group">
               <img src="images/logo.webp" data-radpys-logo alt="RADPYS Radyoloji Yönetim Sistemi Logo" loading="eager" fetchpriority="high" decoding="async" class="w-8 h-8 object-contain transition-transform group-hover:scale-105" width="32" height="32" />
               <span class="font-display text-lg font-bold tracking-wide">RADPYS<span class="text-neon-teal">.</span></span>
@@ -72,7 +72,7 @@
             <button id="mobile-toggle" class="lg:hidden p-2" aria-label="Menü">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
             </button>
-          </div>
+          </nav>
 
           <div id="mobile-menu" class="lg:hidden overflow-hidden max-h-0 transition-[max-height] duration-300 border-t border-white/5 bg-[#0a0f1e]/95 backdrop-blur-xl">
             <div class="px-6 py-5 flex flex-col gap-2">
@@ -80,7 +80,7 @@
               <a href="${cfg.downloadUrl}" data-radpys-download class="btn btn-outline mt-3 justify-center">Demo İndir</a>
             </div>
           </div>
-        </nav>
+        </header>
       `;
   }
 
@@ -111,10 +111,10 @@
                 </a>
               </div>
 
-              <p class="mt-6 text-xs font-mono uppercase tracking-[0.2em] text-slate-500">© ${new Date().getFullYear()} RADPYS — Tüm hakları saklıdır · <span data-radpys-version="v{v}">v${cfg.versionInfo.version}</span></p>
+              <p class="mt-6 text-xs font-mono uppercase tracking-[0.2em] text-slate-400">© ${new Date().getFullYear()} RADPYS — Tüm hakları saklıdır · <span data-radpys-version="v{v}">v${cfg.versionInfo.version}</span></p>
             </div>
             <div>
-              <h4 class="text-xs uppercase tracking-[0.2em] text-neon-teal font-mono">Ürün</h4>
+              <p class="text-xs uppercase tracking-[0.2em] text-neon-teal font-mono">Ürün</p>
               <ul class="mt-4 space-y-2 text-sm text-slate-300">
                 <li><a href="moduller.html" class="hover:text-white">Modüller (<span data-radpys-module-count>${cfg.moduleCount}</span>)</a></li>
                 <li><a href="gelistirme-planlari.html" class="hover:text-white">Ar-Ge & Yol Haritası</a></li>
@@ -123,7 +123,7 @@
               </ul>
             </div>
             <div>
-              <h4 class="text-xs uppercase tracking-[0.2em] text-neon-teal font-mono">Kurumsal & Destek</h4>
+              <p class="text-xs uppercase tracking-[0.2em] text-neon-teal font-mono">Kurumsal & Destek</p>
               <ul class="mt-4 space-y-2 text-sm text-slate-300">
                 <li><a href="hakkimizda.html" class="hover:text-white">Hakkımızda</a></li>
                 <li><a href="changelog.html" class="hover:text-white">Sürüm Notları</a></li>
@@ -305,36 +305,6 @@
     }
 
     initReveals();
-
-    // Optimize logo client-side to 128x128 WebP data URL
-    (function optimizeLogoImages() {
-      const cached = sessionStorage.getItem("radpys_logo_128");
-      if (cached) {
-        document.querySelectorAll("img[data-radpys-logo]").forEach((img) => {
-          img.src = cached;
-        });
-        return;
-      }
-      const rawImg = new Image();
-      rawImg.crossOrigin = "anonymous";
-      rawImg.onload = function () {
-        const cvs = document.createElement("canvas");
-        cvs.width = 128;
-        cvs.height = 128;
-        const ctx = cvs.getContext("2d");
-        ctx.imageSmoothingEnabled = true;
-        ctx.imageSmoothingQuality = "high";
-        ctx.drawImage(rawImg, 0, 0, 128, 128);
-        try {
-          const webpData = cvs.toDataURL("image/webp", 0.88);
-          sessionStorage.setItem("radpys_logo_128", webpData);
-          document.querySelectorAll("img[data-radpys-logo]").forEach((img) => {
-            img.src = webpData;
-          });
-        } catch (e) {}
-      };
-      rawImg.src = "images/logo.webp";
-    })();
 
     if ("MutationObserver" in window) {
       const mutObserver = new MutationObserver(() => {
