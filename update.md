@@ -6,9 +6,12 @@ Bu kılavuz; **RADPYS V4 Kurumsal Radyasyon ve Personel Yönetim Sistemi** kapsa
 
 ---
 
-## RADPYS V4.0.6.25: Kurumsal Eğitimler (Radyoloji Dışı Hastane Personeli), Açık Web Kayıt/Sınav Portalı ve Tek Tıkla Sertifikasyon (14 Aralık 2026)
+## RADPYS V4.0.6.25: Kurumsal Eğitimler (Radyoloji Dışı Hastane Personeli), Açık Web Kayıt/Sınav Portalı ve Veritabanı Yükseltme Güvencesi (14 Aralık 2026)
 
 ### Öne Çıkan Yenilikler
+
+- **Güncelleme Öncesi Otomatik Güvenlik Yedeği:** Yeni bir RADPYS sürümü kurulup uygulama ilk kez açıldığında, veritabanı yapısı güncellenmeden hemen önce otomatik güvenlik yedeği alınır; sistem açılış ekranında bilgilendirme gösterir ve son 5 sürüm geçiş yedeğini otomatik olarak saklar.
+- **Sıfırdan Kurulumda Kalıcı Veritabanı Bağlantısı & Eski Sürümlerden Güvenli Geçiş:** İlk kurulumda otomatik oluşturulan yerel veritabanı erişim bilgileri kalıcı olarak kaydedilir; eski sürümlerden yükseltmelerde eksik tablo veya eski durum kayıtları nedeniyle güncellemenin yarıda kalması engellenir ve Web Portal Başlatıcı gömülü çalışma motorunu doğrudan tanır.
 
 - **Ayrı Kurumsal Eğitimler Ekranı (Masaüstü):** **Kalite ve Gelişim** menüsü altına eklenen **Kurumsal Eğitimler** ekranından radyoloji dışı hastane personeline yönelik eğitim dönemleri tek noktadan açılır; doküman/video bağlanır, tekil veya **[Toplu Soru Yükle]** / **[Soru Şablonu]** ile sınav soruları hazırlanır ve yayın bağlantısı **[Bağlantı Kopyala]** ile kurum içi yazışmaya eklenir.
 - **Süre Uzatma ve Tamamlayan Kişi Kilidi:** Dönem bitiş tarihi dolduğunda yeni kayıt ve sınav erişimi otomatik kapanır; sahadan gelen taleplerde yönetici **[Süre Uzat]** ile bitiş tarihini ileri alabilir. Eğitimi tamamlayıp sertifikasını alan personel süre uzatılsa dahi eğitim ve sınava tekrar giremez; giriş yaptığında yalnızca salt-okunur **Sertifikamı İndir / Yazdır** kartını görür.
@@ -25,6 +28,10 @@ Kurum içi yıllık temel radyasyon güvenliği eğitimleri radyoloji dışı t�
 #### 2. Son Dakika Taleplerine Esnek Süre Yönetimi ve Anında Belge
 
 Sahada son güne kalan personel için yöneticiler tek tıkla ek süre tanımlayabilir; eğitimini başarıyla tamamlamış çalışanlar ise belge doğrulama kodu ezberlemek zorunda kalmadan kendi TC Kimlik ve dönem şifreleriyle giriş yapıp sertifikalarını diledikleri zaman yeniden yazdırabilir.
+
+#### 3. Güncelleme Sırasında Sıfır Veri Kaybı Riski ve Kesintisiz Kurulum
+
+Sürüm yükseltmelerinde değişiklikler başlamadan önce alınan otomatik güvenlik yedeği sayesinde kurum verileriniz en son güvenli durumdan geri döndürülebilir halde korunur; yeni kurulum yapılan bilgisayarlarda ise hem masaüstü uygulama hem Web Portal Başlatıcı ek ayar gerektirmeden çalışır.
 
 ---
 
