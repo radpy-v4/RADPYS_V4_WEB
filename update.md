@@ -6,6 +6,28 @@ Bu kılavuz; **RADPYS V4 Kurumsal Radyasyon ve Personel Yönetim Sistemi** kapsa
 
 ---
 
+## RADPYS V4.0.6.24: Kalite Dokümanları Havuzu, Revizyon Takibi, Personel Okuma Tebliği ve Web Portal Doküman Kütüphanesi (13 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **Merkezi Kalite Dokümanları Havuzu (Masaüstü):** Kalite menüsü altına eklenen **Kalite Dokümanları** ekranıyla *Talimat*, *Prosedür*, *Form*, *Rehber* ve *Politika* türündeki tüm kurumsal dokümanlar tek doküman kodu ve şifreli belge kasası güvencesiyle tek merkezden yönetilir hale getirildi.
+- **Otomatik Revizyon Zinciri ve Geçmiş İzleme:** **[Yeni Revizyon]** ile güncel bir sürüm yayınlandığında önceki revizyon otomatik olarak arşivlenir; **[Revizyon Geçmişi]** penceresinden tüm geçmiş sürümler, yayın tarihleri, revizyon nedenleri ve okuma oranları kronolojik olarak incelenebilir ve **[Dosyayı Aç]** ile doğrudan görüntülenebilir.
+- **Tek Tıkla Okuma Tebliği ve İsteğe Bağlı Kısa Sınav:** Doküman kaydedilirken veya sonrasında **[Tebliğ Gönder]** ile tüm aktif personele ya da seçili birimlere okuma görevi açılabilir; gerekirse okuma sonrası kısa sınav zorunluluğu eklenebilir.
+- **Canlı Okuma Uyumu Takibi:** **Okuma Uyumu** sekmesinde hangi çalışanın hangi dokümanın hangi revizyonunu okuyup onayladığı, son tarihi ve genel tamamlanma yüzdesi canlı olarak takip edilir.
+- **Web Portalda Kalite Dokümanları Kütüphanesi:** Çalışanlar Web Portal sol menüsündeki **Kalite Dokümanları** ekranından yürürlükteki tüm güncel talimat, prosedür, form ve rehberlere kategori ve kod/ad aramasıyla tek tıkla erişebilir; kendilerine tebliğ edilen yeni revizyonları doğrudan eğitim ekranından okuyup onaylayabilir.
+
+### Fayda Odaklı Açıklamalar
+
+#### 1. SKS ve NDK Denetimlerinde Eksiksiz Revizyon Kanıtı
+
+Kalite ve radyasyon güvenliği dokümanları güncellendiğinde eski çıktıların sahada kalması veya personelin yeni revizyondan haberdar olmaması denetimlerde önemli bir risk oluşturuyordu. Artık tek doküman kodu altında yürürlükteki tek güncel sürüm korunur; yeni revizyon yayınlandığında henüz tamamlanmamış eski tebliğler de güncel revizyona taşınır ve kimin ne zaman okuyup onayladığı anında raporlanır.
+
+#### 2. Sahadaki Tüm Çalışanlar İçin Tek Tıkla Güncel Doküman Erişimi
+
+Web Portal sol menüsüne eklenen salt-okunur **Kalite Dokümanları** kütüphanesi sayesinde teknikerler, hemşireler ve hekimler güncel talimat veya prosedürlere masaüstü programına ihtiyaç duymadan tarayıcı veya mobil cihazlarından saniyeler içinde ulaşabilir.
+
+---
+
 ## RADPYS V4.0.6.23: Yenilenen Kurumsal Yetkilendirme (RBAC v2), Süreli Birim ve Saha Görevleri, Modül Bazlı Onay Ayrımı ve KVKK Klinik Veri Koruması (13 Aralık 2026)
 
 ### Öne Çıkan Yenilikler

@@ -1,10 +1,10 @@
 {
-  "version": "4.0.6.23",
-  "release_version": "4.0.6.23",
-  "build_version": "4.0.6.23",
-  "latest_demo_version": "4.0.6.23",
+  "version": "4.0.6.24",
+  "release_version": "4.0.6.24",
+  "build_version": "4.0.6.24",
+  "latest_demo_version": "4.0.6.24",
   "release_date": "2026-12-13",
   "download_url": "https://download.radpys.com.tr/releases/RADPYS_Setup_latest.exe",
-  "changelog": "RADPYS V4.0.6.23: 8 standart hastane rolü ve temel rolü bozmayan süreli Birim Sorumluluğu / Saha Görevi (RBAC v2) mimarisi, modül bazlı Onaya Tabi / Onaylayabilir ayrımı, öz-onay (SoD) ve yetki yükseltme kilitleri, KVKK özel nitelikli klinik sağlık verisi maskelemesi (yalnızca İşyeri Hekimi), Masaüstü giriş kapısı ve Web Portal self-servis/kokpit ayrımı tamamlandı.",
-  "notes": "Yetkilendirme sistemi 8 standart hastane rolüyle sadeleştirildi; birim sorumluluğu ve saha görevleri personelin ana rolünü değiştirmeden süreli ve gerekçeli olarak atanır. Yaptığı iş onaya düşen rollerle onay verebilen roller ayrıldı, kendi talebini onaylama engellendi ve özel nitelikli klinik sağlık bulguları yalnızca İşyeri Hekimi ile çalışanın kendisine açık olacak şekilde koruma altına alındı."
+  "changelog": "RADPYS V4.0.6.24: Kalite Dokümanları Havuzu, revizyon zinciri ve şifreli evrak kasası saklaması, personele okuma tebliği ve Okuma Uyumu takibi ile Web Portal Kalite Dokümanları kütüphanesi tamamlandı.",
+  "notes": "Talimat, prosedür, form, rehber ve politika dokümanları tek kod ve revizyon tarihçesi altında şifreli kasada yönetilir. Yeni revizyon yayınlandığında eski revizyon otomatik arşivlenir, seçilen personele isteğe bağlı kısa sınavla okuma tebliği gönderilir ve Web Portalda yürürlükteki dokümanlara tek tıkla erişilir."
 }
