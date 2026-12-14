@@ -1515,9 +1515,9 @@ Vize bitimine 60 ve 30 gün kala sarı/turuncu erken uyarı üretilir; imzalı b
 
 ---
 
-## 17. Hizmet İçi Eğitim ve Online Sınav Yönetimi
+## 17. Hizmet İçi Eğitim, Kalite Dokümanları ve Kurumsal Eğitimler
 
-SKS 6.1 ve 19.02.2025 / 32818 sayılı Radyasyondan Korunma Eğitimlerine İlişkin Yönetmelik ile NDK RSGD-KLV-014 talimatları (TL.RAD.01–TL.RAD.11) kapsamındaki yıllık zorunlu eğitim kataloğunu, toplu personel atamalarını, görselli soru havuzunu, dinamik karıştırmalı online sınavı, 15 gün erken uyarısını ve Kurumsal Uyum Matrisini yönetmenizi sağlar.
+SKS 6.1 ve 19.02.2025 / 32818 sayılı Radyasyondan Korunma Eğitimlerine İlişkin Yönetmelik ile NDK RSGD-KLV-014 talimatları (TL.RAD.01–TL.RAD.11) kapsamındaki yıllık eğitim planını, zorunlu eğitim kataloğunu, toplu personel atamalarını, görselli soru havuzunu, dinamik karıştırmalı online sınavı, 10 haneli doğrulama kodlu PDF sertifikaları, revizyon zincirli **Kalite Dokümanları** havuzunu ve radyoloji dışı hastane personeli için izole **Kurumsal Eğitimler** açık web portalını yönetmenizi sağlar.
 
 > **Denetim İlkesi:** Kurumsal Zorunlu Eğitim olarak işaretlenen eğitimleri henüz hiç almamış aktif çalışanlar Uyum Matrisinde mor rozetle (Hiç Alınmamış) gösterilir ve genel uyum oranını doğrudan düşürür; 15 gün kalan eğitimler için günlük tekrar korumalı otomatik hatırlatma gönderilir.
 
@@ -1547,7 +1547,10 @@ Online sınavda her çalışana soru ve şık sırası rastgele karıştırılar
 | **Eğitim Kataloğu & NDK Talimatları (TL.RAD.01–11)** ([Kurumsal Zorunlu Eğitim] & [Online Sınav Aktif]) | Yıllık zorunlu radyasyon müfredatını, geçerlilik ayını, materyali ve RKP talimatlarını yönetmek. | PDF/sunum/video materyali, geçerlilik ayı (varsayılan 12, süresiz 0), baraj (%) ve NDK RKP 11 talimat setini tutar. | Katalog oluşturulurken. | Yönetici / RKS |
 | **[Seçilen Personele Ata] & [Atamayı İptal Et]** (Birim & Hizmet Sınıfı Filtresi) | Yüzlerce çalışana tek tek uğraşmadan birim veya meslek grubu bazında eğitim görevi açmak. | Süzülen personellere son tamamlama tarihiyle görev kaydı oluşturur ve bildirim iletir; hatalı görevler iptal edilebilir. | Yıllık eğitim planlamasında. | Eğitim Sorumlusu / RKS |
 | **Görselli Soru Havuzu & [Excel'den Soru Yükle]** ([Başka Eğitimden Kopyala...]) | Çoktan seçmeli soru bankasını radyolojik görsellerle ve toplu aktarımla hızla hazırlamak. | Soru köküne ve A–D şıklarına görsel ekler; şablondan toplu yükleme veya önceki dönem eğitiminden soru kopyalama yapar. | Sınav soruları hazırlanırken. | Sınav Komisyonu / RKS |
-| **Dinamik Karıştırmalı Online Sınav & Tescil** ([Sınavı Tamamla ve Gönder]) | Kopyayı engellemek ve yalnızca aktif atanmış eğitimleri geçerli takvim ayı süresiyle tescillemek. | Masaüstü veya Web Portalından yalnızca aktif atanmış eğitimlerde sınava girilir; her denemede soru ve şık sırası karıştırılır, baraj geçildiğinde geçerlilik bitişi tam takvim ayına göre hesaplanır ve sertifikalar şifreli kasada saklanır. | Çalışan eğitimi tamamlarken. | Tüm Çalışanlar |
+| **Dinamik Karıştırmalı Online Sınav & Doğrulama Kodlu Sertifika** ([Sınavı Tamamla ve Gönder]) | Kopyayı engellemek ve yalnızca aktif atanmış eğitimleri 10 haneli doğrulama kodlu PDF sertifikayla tescillemek. | Masaüstü veya Web Portalından yalnızca aktif atanmış eğitimlerde sınava girilir; her denemede soru ve şık sırası karıştırılır, baraj geçildiğinde geçerlilik bitişi tam takvim ayına göre hesaplanır ve sertifika **Sertifikalarım** sekmesinden indirilir. | Çalışan eğitimi tamamlarken. | Tüm Çalışanlar |
+| **Yıllık Eğitim Planı & Plan Bazlı Uyum** ([Plan Ekle] & [Atama Başlat]) | Yıllık eğitim hedeflerini kategori veya tekil eğitim bazında planlayıp tek tıkla atamak ve denetim dökümü almak. | Kategori veya tekil eğitim + hizmet sınıfı bazında yıllık plan oluşturur; katılımcı sayısını hesaplar, toplu atama başlatır ve plan bazlı uyum/Excel çıktısı üretir. | Yıllık planlama ve denetimlerde. | Eğitim Sorumlusu / RKS |
+| **Kalite Dokümanları Havuzu & Revizyon Tebliği** (*Doküman Havuzu* & *Okuma Uyumu*) | Talimat, prosedür, form ve politikaları revizyon tarihçesiyle yönetip personele okuma tebliği göndermek. | Yeni revizyon yayınlandığında önceki sürümü eski statüsüne çeker, bekleyen atamaları günceller ve Web Portal **Kalite Dokümanları** kütüphanesinde salt-okunur sunar. | Doküman yayın veya revizyonlarında. | Kalite / Eğitim Sorumlusu |
+| **Kurumsal Eğitimler (Radyoloji Dışı) & Açık Web Portalı** (*Kurumsal Eğitimler* & `/kurumsal-egitim`) | Ameliyathane, acil ve yoğun bakım gibi radyoloji dışı hastane personeline ana kadrodan izole eğitim ve sınav sunmak. | Dönem başlangıç/bitiş tarihi ve şifreyle açık web sayfasından kayıt/giriş alır; materyal okuma, online sınav, süre uzatma ve tek tıkla SKS/NDK Excel/PDF sertifika çıktısı verir. | Hastane geneli radyasyon güvenliği eğitimlerinde. | Kalite / Eğitim Sorumlusu |
 | **15 Gün Erken Uyarı Bildirim Motoru** (Mükerrer Bildirim Koruması) | Geçerlilik süresi dolmak üzere olan eğitimlerin unutulmasını önlemek. | Sürenin dolmasına 15 gün ve daha az kalan eğitimleri otomatik tarayıp ilgili çalışana günde en fazla bir kez hatırlatma gönderir. | Zamanlanmış kontrolde. | Sistem Otomatik / Çalışan |
 
 ### Kritik Sahada Yanlış Bilinen Kurallar (Mit Avcısı)
@@ -1576,10 +1579,15 @@ Online sınavda her çalışana soru ve şık sırası rastgele karıştırılar
 1. **Eğitim Atamaları** sekmesinde birim ve hizmet sınıfı süzgeçleriyle hedef grubu daraltın, **[Tümünü Seç]** veya onay kutularıyla personeli işaretleyin; atanacak eğitimi ve son tamamlama tarihini belirleyip **[Seçilen Personele Ata]** butonuna basın (gerekirse listeden **[Atamayı İptal Et]** kullanılır).
 2. **Uyum ve Denetim Raporu** sekmesinde üstteki 5 KPI göstergesini (Genel Uyum Oranı, Geçerli Eğitimler, 15 Gün Kalanlar, Süresi Dolanlar ve Hiç Alınmamış) izleyip **[Filtrele]** ile süzün; denetimler için **[Excel Raporu]** butonuna tıklayın.
 
-#### 3. Web Portalında Video / Doküman İnceleme ve Online Sınav
+#### 3. Web Portalında Video / Doküman İnceleme, Online Sınav ve Sertifikalarım
 
 1. Kendisine görev atanan personel Web Portalındaki eğitim panelinden PDF/sunum dokümanlarını açar veya videoları kesintisiz ileri/geri sararak izler.
-2. Sınav şartı yoksa **Okudum / İnceledim** onayıyla, sınav aktifse **[Sınavı Tamamla ve Gönder]** ekranında barajı geçerek eğitimi anında tamamlar ve dijital sertifika/uyum kaydını yeniler.
+2. Sınav şartı yoksa **Okudum / İnceledim** onayıyla, sınav aktifse **[Sınavı Tamamla ve Gönder]** ekranında barajı geçerek eğitimi anında tamamlar ve **Sertifikalarım** sekmesinden 10 haneli doğrulama kodlu A4 PDF sertifikasını indirir.
+
+#### 4. Kalite Dokümanları Havuzu ve Radyoloji Dışı Kurumsal Eğitimler
+
+1. **Kalite Dokümanları:** Masaüstünde **Kalite ve Gelişim > Kalite Dokümanları** ekranından yeni talimat, prosedür veya form yayınlayın; yeni revizyon yayınlandığında önceki sürüm otomatik arşive çekilir, personele okuma tebliği gönderilebilir ve çalışanlar güncel dokümanlara Web Portalındaki **Kalite Dokümanları** kütüphanesinden salt-okunur erişir.
+2. **Kurumsal Eğitimler (Radyoloji Dışı Hastane Personeli):** Ameliyathane, acil ve yoğun bakım gibi radyoloji dışı birimler için masaüstünde **Kalite ve Gelişim > Kurumsal Eğitimler** ekranından ayrı dönem açın; katılımcılar **[Bağlantı Kopyala]** ile paylaşılan açık web adresi (`/kurumsal-egitim`) üzerinden dönem şifresiyle kayıt olup materyali okur, sınava girer ve doğrulama kodlu sertifikasını alır (gerektiğinde **[Süre Uzat]** ve SKS/NDK Excel dışa aktarım kullanılır).
 
 ### Sıkça Sorulan Sorular (SSS)
 
@@ -1587,6 +1595,7 @@ Online sınavda her çalışana soru ve şık sırası rastgele karıştırılar
 - **Uyum Matrisinde "Hiç Alınmamış" görünen çalışanlar kurum puanını etkiler mi?** Evet. Zorunlu eğitimleri henüz hiç tamamlamamış tüm aktif personel mor renkli **Hiç Alınmamış** durumunda listelenir ve genel uyum yüzdesini doğrudan düşürür; bu gruba öncelikle toplu atama yapılmalıdır.
 - **Online sınavı kapalı olan doküman/video eğitimleri nasıl tamamlanmış sayılır?** Katalogda **[Online Sınav Aktif]** seçeneği işaretlenmemişse personel eğitim dokümanını veya videosunu inceledikten sonra portaldan okuma onayını verdiğinde eğitim doğrudan tamamlandı olarak tescil edilir.
 - **15 gün erken uyarı bildirimi günde kaç kez gönderilir?** Arka plandaki bildirim kontrolünde mükerrer uyarı koruması bulunur; geçerlilik süresine 15 gün ve daha az kalan eğitimler için aynı personele günde yalnızca bir kez hatırlatma gönderilir.
+- **Radyoloji dışı personel için açılan Kurumsal Eğitimler radyoloji uyum oranını etkiler mi?** Hayır. Kurumsal Eğitimler ana radyoloji personel listesinden ve yıllık radyoloji uyum matrisinden tamamen izole çalışır; aktif radyoloji personeli açık kayıt ekranına TC kimlik girdiğinde kendi radyoloji portalına yönlendirilir.
 
 ---
 

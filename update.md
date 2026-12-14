@@ -6,6 +6,28 @@ Bu kılavuz; **RADPYS V4 Kurumsal Radyasyon ve Personel Yönetim Sistemi** kapsa
 
 ---
 
+## RADPYS V4.0.6.25: Kurumsal Eğitimler (Radyoloji Dışı Hastane Personeli), Açık Web Kayıt/Sınav Portalı ve Tek Tıkla Sertifikasyon (14 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **Ayrı Kurumsal Eğitimler Ekranı (Masaüstü):** **Kalite ve Gelişim** menüsü altına eklenen **Kurumsal Eğitimler** ekranından radyoloji dışı hastane personeline yönelik eğitim dönemleri tek noktadan açılır; doküman/video bağlanır, tekil veya **[Toplu Soru Yükle]** / **[Soru Şablonu]** ile sınav soruları hazırlanır ve yayın bağlantısı **[Bağlantı Kopyala]** ile kurum içi yazışmaya eklenir.
+- **Süre Uzatma ve Tamamlayan Kişi Kilidi:** Dönem bitiş tarihi dolduğunda yeni kayıt ve sınav erişimi otomatik kapanır; sahadan gelen taleplerde yönetici **[Süre Uzat]** ile bitiş tarihini ileri alabilir. Eğitimi tamamlayıp sertifikasını alan personel süre uzatılsa dahi eğitim ve sınava tekrar giremez; giriş yaptığında yalnızca salt-okunur **Sertifikamı İndir / Yazdır** kartını görür.
+- **Açık Web Kayıt & Sınav Sayfası:** Hastane personeli paylaşılan eğitim bağlantısı üzerinden her dönem için TC Kimlik, Ad Soyad, Üst Birim / Alt Birim (hazır öneriler veya *Diğer* seçeneği) ve dönem şifresiyle kayıt olur; dokümanı okuyup online sınavı geçtiğinde doğrulama kodlu katılım sertifikasını anında alır.
+- **Radyoloji Kadrosu ile Tam İzolasyon:** Radyoloji personeli bu ekrandan yanlışlıkla kayıt olmaya çalışırsa otomatik olarak normal Web Portal girişine yönlendirilir; radyoloji dışı katılımcı kayıtları ana personel kadrosu, şua/FHZ ve radyoloji uyum oranlarını hiçbir şekilde etkilemez.
+- **SKS / NDK Denetim Çıktıları:** Masaüstü **Katılımcılar & Sertifikalar** sekmesinde eğitim, yıl, üst birim, alt birim ve durum süzgeçleriyle tüm dönem geçmişi izlenir; tek tıkla PDF sertifika veya **[Excel Dışa Aktar (SKS/NDK)]** raporu alınır.
+
+### Fayda Odaklı Açıklamalar
+
+#### 1. Ameliyathane, Acil ve Yoğun Bakım Personeli İçin Sıfır Karmaşa
+
+Kurum içi yıllık temel radyasyon güvenliği eğitimleri radyoloji dışı tüm hastane personelini kapsadığı için bu kişileri ana radyoloji personel listesine eklemek nöbet, dozimetre ve uyum raporlarını bozabiliyordu. Yeni izole yapı sayesinde hastane personeli yalnızca açık web bağlantısından dönem bazlı kayıt olurken, Masaüstü radyoloji ekranları ve uyum oranları tamamen temiz kalır.
+
+#### 2. Son Dakika Taleplerine Esnek Süre Yönetimi ve Anında Belge
+
+Sahada son güne kalan personel için yöneticiler tek tıkla ek süre tanımlayabilir; eğitimini başarıyla tamamlamış çalışanlar ise belge doğrulama kodu ezberlemek zorunda kalmadan kendi TC Kimlik ve dönem şifreleriyle giriş yapıp sertifikalarını diledikleri zaman yeniden yazdırabilir.
+
+---
+
 ## RADPYS V4.0.6.24: Kalite Dokümanları Havuzu, Revizyon Takibi, Personel Okuma Tebliği ve Web Portal Doküman Kütüphanesi (13 Aralık 2026)
 
 ### Öne Çıkan Yenilikler

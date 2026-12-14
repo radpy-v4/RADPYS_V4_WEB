@@ -29,7 +29,7 @@
           </div>
           <div class="flex flex-col">
             <span class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
-              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.24</span>
+              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.25</span>
             </span>
             <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Kullanım Kılavuzu &amp; Karar Destek Portalı</span>
           </div>
@@ -246,6 +246,20 @@
         <td class="py-3.5 px-4">Masaüstü Okuma Uyumu sekmesinde personel, birim, tarih ve tamamlanma yüzdesi listelenir; çalışanlar Web Portal sol menüsündeki Kalite Dokümanları ekranından kategori ve kod/ad aramasıyla güncel dosyalara ulaşır.</td>
         <td class="py-3.5 px-4">Denetim takibinde ve çalışan portaldan doküman açtığında.</td>
         <td class="py-3.5 px-4">Kalite / RKS / Tüm Çalışanlar</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Kurumsal Eğitimler &amp; [Süre Uzat] / [Toplu Soru Yükle]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Yeni Kurumsal Eğitim], [Soru Şablonu], [Bağlantı Kopyala], [Excel Dışa Aktar]</span></td>
+        <td class="py-3.5 px-4">Radyoloji dışı hastane personelinin (ameliyathane, acil, yoğun bakım vb.) kurumsal radyasyon güvenliği eğitimlerini ana radyoloji kadrosunu kirletmeden tek ekrandan yönetmek.</td>
+        <td class="py-3.5 px-4">Kalite ve Gelişim menüsündeki ayrı Kurumsal Eğitimler ekranından dönem açılır, doküman/sınav bağlanır (tekil veya Excel/CSV şablonuyla toplu soru), bitiş dolduğunda <strong>[Süre Uzat]</strong> uygulanır ve katılımcılar üst/alt birim filtreli PDF sertifika veya SKS/NDK Excel raporu ile izlenir.</td>
+        <td class="py-3.5 px-4">Dönem açılışında, sahadan ek süre talep edildiğinde ve denetimde.</td>
+        <td class="py-3.5 px-4">Eğitim Sorumlusu / RKS / Yönetim</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Açık Kurumsal Eğitim Portalı &amp; Salt-Okunur Sertifika Kilidi</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Dönem Bazlı Kayıt, Hazır Birim Seçimi &amp; [Sertifikamı İndir / Yazdır]</span></td>
+        <td class="py-3.5 px-4">Hastane personelinin kurum içi yazışmayla paylaşılan açık web adresi üzerinden kayıt olup dokümanı okuyarak doğrulama kodlu sertifika almasını sağlamak.</td>
+        <td class="py-3.5 px-4">Personel TC Kimlik, Üst/Alt Birim (hazır öneriler veya <em>Diğer</em>) ve dönem şifresiyle KVKK onaylı kayıt olur; radyoloji kadrosundaysa normal Web Portal girişine yönlendirilir. Eğitimi tamamlayanlar süre uzatılsa bile sınava tekrar giremez, yalnızca sertifikalarını indirir.</td>
+        <td class="py-3.5 px-4">Resmi yazışma sonrası personel web bağlantısını açtığında.</td>
+        <td class="py-3.5 px-4">Radyoloji Dışı Hastane Personeli</td>
       </tr>
     </tbody>
   </table>
@@ -476,7 +490,7 @@ flowchart TB
 
   <footer class="border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-16">
     <div class="max-w-[1720px] mx-auto px-6">
-      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.24) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
+      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.25) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
       <p class="mt-1 text-xs text-slate-400 dark:text-slate-500">Bu kılavuzdaki tüm ekran görüntüleri ve örnek kayıtlar KVKK 6698 kapsamında test amaçlı sentetik veridir; gerçek kişilerle benzerlikler tesadüfidir.</p>
     </div>
   </footer>

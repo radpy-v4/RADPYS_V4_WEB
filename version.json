@@ -1,10 +1,10 @@
 {
-  "version": "4.0.6.24",
-  "release_version": "4.0.6.24",
-  "build_version": "4.0.6.24",
-  "latest_demo_version": "4.0.6.24",
-  "release_date": "2026-12-13",
+  "version": "4.0.6.25",
+  "release_version": "4.0.6.25",
+  "build_version": "4.0.6.25",
+  "latest_demo_version": "4.0.6.25",
+  "release_date": "2026-12-14",
   "download_url": "https://download.radpys.com.tr/releases/RADPYS_Setup_latest.exe",
-  "changelog": "RADPYS V4.0.6.24: Kalite Dokümanları Havuzu, revizyon zinciri ve şifreli evrak kasası saklaması, personele okuma tebliği ve Okuma Uyumu takibi ile Web Portal Kalite Dokümanları kütüphanesi tamamlandı.",
-  "notes": "Talimat, prosedür, form, rehber ve politika dokümanları tek kod ve revizyon tarihçesi altında şifreli kasada yönetilir. Yeni revizyon yayınlandığında eski revizyon otomatik arşivlenir, seçilen personele isteğe bağlı kısa sınavla okuma tebliği gönderilir ve Web Portalda yürürlükteki dokümanlara tek tıkla erişilir."
+  "changelog": "RADPYS V4.0.6.25: Radyoloji dışı hastane personeli için Kurumsal Eğitimler ekranı, açık web kayıt/sınav portalı, süre uzatma ve tek tıkla SKS/NDK sertifikasyon takibi tamamlandı.",
+  "notes": "Ameliyathane, acil ve yoğun bakım gibi radyoloji dışı hastane birimleri için ana radyoloji kadrosundan tamamen izole kurumsal eğitim dönemleri açılabilir; personel dönem şifresiyle açık web sayfasından kayıt olup eğitim dokümanını okur, sınava girer ve doğrulama kodlu sertifikasını anında alır."
 }
