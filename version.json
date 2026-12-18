@@ -1,10 +1,10 @@
 {
-  "version": "4.0.6.25",
-  "release_version": "4.0.6.25",
-  "build_version": "4.0.6.25",
-  "latest_demo_version": "4.0.6.25",
-  "release_date": "2026-12-14",
+  "version": "4.0.6.26",
+  "release_version": "4.0.6.26",
+  "build_version": "4.0.6.26",
+  "latest_demo_version": "4.0.6.26",
+  "release_date": "2026-12-18",
   "download_url": "https://download.radpys.com.tr/releases/RADPYS_Setup_latest.exe",
-  "changelog": "RADPYS V4.0.6.25: Kurumsal Eğitimler açık web kayıt/sınav portalı, sürüm yükseltme öncesi otomatik güvenlik yedeği, sıfırdan kurulum PostgreSQL parola kalıcılığı, eski sürüm migration sertleştirmesi ve otomatik Portal Launcher derleme koruması tamamlandı.",
-  "notes": "Ameliyathane, acil ve yoğun bakım gibi radyoloji dışı hastane birimleri için ana radyoloji kadrosundan tamamen izole kurumsal eğitim dönemleri açılabilir; ayrıca yeni sürüm yükseltmelerinde otomatik veritabanı güvenlik yedeği alınır, sıfırdan kurulumlarda veritabanı parolası kalıcı kaydedilir ve Web Portal Başlatıcı gömülü Node.js ile her pakette güncel derlenir."
+  "changelog": "RADPYS V4.0.6.26: Nöbet planlama iş akışına Sabit Atama (kilitli hücre), tek tıkla Geri Al/Yinele, Revizyon durumu ve yıllık Fiili Hizmet mührü koruması, Radyoloji What-If Senaryo Simülatörü, yayın/revizyon sürüm karşılaştırması (v1, v2...) ve yasal parametrelerde 2 kademeli koruyucu yön kilidi eklendi.",
+  "notes": "Sorumlu teknikerler artık kritik nöbet atamalarını kilitleyerek otomatik dağıtım sırasında koruyabilir, taslak değişikliklerini tek tıkla geri alabilir, What-If simülatörüyle personel istekleri, cihaz kesintisi ve ±10 saat mesai makası senaryolarını taslağı bozmadan deneyebilir; yayınlanmış planlarda yapılan revizyonların sürüm farklarını Excel'e aktarabilir ve yasal çalışma sınırlarının çalışan aleyhine yanlışlıkla gevşetilmesini önleyebilir."
 }

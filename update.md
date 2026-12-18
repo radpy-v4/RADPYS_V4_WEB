@@ -6,6 +6,29 @@ Bu kılavuz; **RADPYS V4 Kurumsal Radyasyon ve Personel Yönetim Sistemi** kapsa
 
 ---
 
+## RADPYS V4.0.6.26: Nöbet Planlama Yeni Nesil İş Akışı — Sabit Atama, Tek Tıkla Geri Al, What-If Simülatörü, Plan Versiyonlama ve Yasal Yön Kilidi (18 Aralık 2026)
+
+### Öne Çıkan Yenilikler
+
+- **Kilitli Hücre ([Sabit Atama]):** Sorumlu teknikerin kritik gün veya cihazlara elle yerleştirdiği nöbetler artık kilitlenebiliyor; **[Otomatik Oluştur]** yeniden çalıştırıldığında kilitli hücrelere dokunulmaz, yalnızca kilitsiz boş slotlar en adil şekilde doldurulur.
+- **Tek Tıkla [Geri Al] / [Yinele] & Taslak Temizleme:** Taslak ve revizyon çizelgelerinde yapılan son manuel ekleme, silme, taşıma veya otomatik dağıtım işlemleri tek tıkla geri alınabilir (`Ctrl+Z` / `Ctrl+Y`). Sadeleştirilen araç çubuğundaki **[Araçlar]** menüsünden yalnızca ilk taslaktaki planlar temizlenip sıfırdan başlanabilir.
+- **Radyoloji "What-If" Senaryo Simülatörü & Birleşik [Hazırlık Simülasyon] Ekranı:** 3 adımlı eski hazırlık sihirbazı tek ekranda birleştirildi. Sorumlu tekniker; bekleyen personel taleplerini, cihaz bakım/arıza kesintilerini (radyasyonlu alan değişimi dahil) ve **±10 saat mesai makası daraltma** seçeneğini kayıtlı taslağı hiç bozmadan simüle edip sonucu tek tıkla taslağa aktarabilir.
+- **Revizyon Durumu, Yıllık Fiili Hizmet Mührü Koruması & Akıllı Bildirim:** Yayından veya arşivden geri çekilen planlar artık ilk taslaktan ayrı olarak **Revizyon** durumunda izlenir. Yıllık Fiili Hizmet (FHZ) mührü kapatılmış bir yılın arşiv planları yeniden açılamaz; geçmiş aylardaki düzeltmeler personeli gereksiz bildirimlerle rahatsız etmeden sessizce yayınlanır.
+- **Yayın & Revizyon Sürüm Takibi (`v1, v2...`) ve [Revizyon Geçmişi]:** Yayından revizyona çekilen her planda gerekçe girilmesi zorunludur. Sürüm numarası yalnızca plan yayınlandığında artar; **[Revizyon Geçmişi]** ekranında iki sürüm arasındaki tüm nöbet değişiklikleri salt-okunur karşılaştırılır ve Excel'e aktarılır.
+- **Yasal Parametrelerde 2 Kademeli Koruyucu Yön Kilidi:** Kurumsal genel yasal kısıtlar (haftalık 35/40 saat çalışma, süt izni, sendika izni, dinlenme süresi, 130 saat fazla mesai tavanı) silinemez ve pasife çekilemez; birim kuralları genel kuraldan daha gevşek olamaz. Çalışan lehine sıkılaştırma serbestken, mevzuat güncellemesi gibi çalışan aleyhine gevşetmeler yalnızca Sistem Yöneticisi (Admin) şifre onayı ve gerekçeyle yapılabilir.
+
+### Fayda Odaklı Açıklamalar
+
+#### 1. Taslağı Bozmadan Senaryo Deneme ve Hızlı Geri Dönüş
+
+Klinik yoğunluk, cihaz arızası veya son dakika personel istekleri nedeniyle nöbet listesi üzerinde deneme yapmak artık risksizdir. **[Hazırlık Simülasyon]** ekranında tüm kadro ve kısıtlarla gerçekçi provayı görüp mesai farklarını ±10 saat bandına çekebilir, beğenilen sonucu tek tıkla taslağa uygulayıp gerekirse **[Geri Al]** ile önceki duruma dönebilirsiniz.
+
+#### 2. Denetimlerde Eksiksiz Revizyon İzi ve Mevzuat Güvencesi
+
+Yayınlandıktan sonra zorunlu değişiklik yapılan planlarda `v1`, `v2` sürümleri arasındaki her nöbet farkı kayıt altında tutulur; Fiili Hizmet dönemleri korunur ve yasal çalışma sınırlarının yanlışlıkla çalışan aleyhine gevşetilmesi engellenir.
+
+---
+
 ## RADPYS V4.0.6.25: Kurumsal Eğitimler (Radyoloji Dışı Hastane Personeli), Açık Web Kayıt/Sınav Portalı ve Veritabanı Yükseltme Güvencesi (14 Aralık 2026)
 
 ### Öne Çıkan Yenilikler

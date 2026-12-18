@@ -29,7 +29,7 @@
           </div>
           <div class="flex flex-col">
             <span class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
-              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.25</span>
+              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.26</span>
             </span>
             <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Kullanım Kılavuzu &amp; Karar Destek Portalı</span>
           </div>
@@ -81,7 +81,7 @@
     Nöbet Hazırlık, Çizelge Matrisi & Dağıtım Motoru
   </h1>
   <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-4xl">
-    Aylık 35 saat ve 40 saat çalışma parametrelerinin hazırlandığı 3 adımlı sihirbazı, otomatik taslak yedekli arka plan dağıtım motorunu, çapraz birimden slot tamamlamayı, manuel kural ihlali onayını, yıllık adalet sayacını ve 3 gün sınırlı kısmi plan iptalini yönetmenizi sağlar.
+    Birleşik Hazırlık ve Simülasyon ekranını (What-If senaryoları, ±10 saat mesai makası daraltma), kilitli hücre (Sabit Atama) ve tek tıkla Geri Al/Yinele destekli dağıtım motorunu, Revizyon yaşam döngüsü ile sürüm karşılaştırmasını (v1, v2...) ve 3 gün sınırlı kısmi plan iptalini yönetmenizi sağlar.
   </p>
   <div class="mt-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400"><strong>Denetim Güvencesi:</strong> Kural ihlali onay kutusu işaretlenerek yapılan her manuel atama onaylayan yöneticinin kimliği, tarihi ve gerekçesiyle denetim izine işlenir; yayınlanmış bir planda ay ortası kısmi iptal ise geriye dönük en fazla 3 gün ile sınırlandırılmıştır.</div>
   
@@ -109,7 +109,7 @@
     </div>
     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-1">
       <span class="font-bold text-cyan-600 dark:text-cyan-400 uppercase tracking-wider text-[11px] block">2. Yapılacak İşlem</span>
-      <p class="text-slate-700 dark:text-slate-200 font-medium leading-relaxed"><strong>[Yeni Plan]</strong> ile dönemi ve birimi oluşturun; 3 adımlı hazırlık sihirbazında parametreleri doğrulayıp <strong>[Plan Taslağını Kaydet]</strong>'e basın. Matris ekranında <strong>[Otomatik Oluştur]</strong> ile çizelgeyi üretin; eksik günleri <strong>[Çapraz Birimden Doldur]</strong> ile tamamlayıp <strong>[Planı Onayla]</strong> ile yayına alın.</p>
+      <p class="text-slate-700 dark:text-slate-200 font-medium leading-relaxed"><strong>[Yeni Plan]</strong> ile dönemi ve birimi oluşturun; tek ekranlı <strong>[Hazırlık Simülasyon]</strong> ekranında izin/kısıt ve kapasiteyi doğrulayıp <strong>[Plan Taslağını Kaydet]</strong>'e basın. Matris ekranında kritik nöbetleri <strong>[Sabit Atama]</strong> ile kilitleyip <strong>[Otomatik Oluştur]</strong>'u çalıştırın; gerekirse <strong>[Geri Al]</strong> / <strong>[Yinele]</strong> veya <strong>[Hazırlık Simülasyon]</strong> ile iyileştirip <strong>[Planı Onayla]</strong> ile yayına alın.</p>
     </div>
     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-1">
       <span class="font-bold text-emerald-600 dark:text-emerald-400 uppercase tracking-wider text-[11px] block">3. Sistem Etkisi</span>
@@ -157,18 +157,32 @@
     </thead>
     <tbody class="divide-y divide-slate-100 dark:divide-slate-800/60 font-medium text-slate-600 dark:text-slate-300">
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>3 Adımlı Hazırlık Sihirbazı ve Simülatör</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Önizleme, Talepler &amp; Kapasite</span></td>
-        <td class="py-3.5 px-4">Ayın iş günlerini, tatilleri, onaylı talepleri ve kadro yeterliliğini dağıtımdan önce doğrulamak.</td>
-        <td class="py-3.5 px-4">Çalışma parametrelerini (35s/40s), gerekirse <strong>[Çapraz Görevlendirme]</strong> ve <strong>[Hızlı Talep Ekle]</strong> kayıtlarını derleyip kişi başı ortalama nöbet yükünü simüle eder.</td>
-        <td class="py-3.5 px-4">Yeni plan açıldığında veya taslakta.</td>
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Birleşik [Hazırlık Simülasyon] Ekranı ve What-If Simülatörü</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">±10s Makas, İstek &amp; Cihaz Kesintisi</span></td>
+        <td class="py-3.5 px-4">Kayıtlı taslağı bozmadan bekleyen personel isteklerini, cihaz bakım/arıza kesintilerini ve mesai dengesini önceden görmek.</td>
+        <td class="py-3.5 px-4">Tek ekranda (Üst: çalışma günleri, izin/kısıtlar, kapasite; Alt: What-If Simülatörü) senaryoyu dener; <strong>[Taslağa Uygula]</strong> ile sonucu mevcut taslağa aktarır.</td>
+        <td class="py-3.5 px-4">Yeni plan açıldığında veya çizelge ekranından <strong>[Hazırlık Simülasyon]</strong> tıklandığında.</td>
         <td class="py-3.5 px-4">Nöbet Planlama Sorumlusu</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Otomatik Oluştur], Taslak Kilidi ve Mutabakat</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Akıllı Dağıtım Motoru</span></td>
-        <td class="py-3.5 px-4">İki ay önceki birim mutabakatı eksik kalmadan ve onaylı/gerçekleşmiş nöbetleri bozmadan çizelge üretmek.</td>
-        <td class="py-3.5 px-4">Yalnızca <em>Taslak</em> durumundaki planlarda çalışır (<em>Birim Onaylı</em>/<em>Yayında</em>/<em>Arşiv</em> planları ve gerçekleşmiş, devredilmiş veya ikame nöbetleri korur); ilgili birimin iki ay önceki yayınlanmış mutabakatını doğrular.</td>
-        <td class="py-3.5 px-4">Taslak matrisinde başlatıldığında.</td>
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Sabit Atama], Tek Tıkla [Geri Al] / [Yinele] &amp; [Araçlar]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Kilitli Hücre &amp; Taslak Güvenliği</span></td>
+        <td class="py-3.5 px-4">Kritik atamaları korumak, hatalı hamleleri hızla geri almak ve yalnızca ilk taslakta çizelgeyi sıfırlamak.</td>
+        <td class="py-3.5 px-4">Kilitli hücreler <strong>[Otomatik Oluştur]</strong> sırasında korunur; <em>Taslak</em> ve <em>Revizyon</em> modlarında son işlemler <code>Ctrl+Z</code> / <code>Ctrl+Y</code> ile geri alınır; <strong>[Araçlar]</strong> menüsündeki temizleme seçenekleri yalnızca ilk taslakta aktiftir.</td>
+        <td class="py-3.5 px-4">Hücre sabitlendiğinde veya düzenleme sırasında.</td>
         <td class="py-3.5 px-4">Birim Sorumlusu / Motor</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>[Otomatik Oluştur], Taslak Kilidi ve Mutabakat</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Akıllı Dağıtım Motoru</span></td>
+        <td class="py-3.5 px-4">İki ay önceki birim mutabakatı eksik kalmadan ve kilitli/onaylı nöbetleri bozmadan çizelge üretmek.</td>
+        <td class="py-3.5 px-4">Yalnızca <em>Taslak</em> ve <em>Revizyon</em> durumundaki planlarda çalışır (<em>Birim Onaylı</em>/<em>Yayında</em>/<em>Arşiv</em> planları, kilitli hücreleri ve gerçekleşmiş/devredilmiş/ikame nöbetleri korur); iki ay önceki mutabakatı doğrular.</td>
+        <td class="py-3.5 px-4">Taslak veya revizyon matrisinde başlatıldığında.</td>
+        <td class="py-3.5 px-4">Birim Sorumlusu / Motor</td>
+      </tr>
+      <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Revizyon Yaşam Döngüsü, Sürüm Takibi (v1, v2...) &amp; [Revizyon Geçmişi]</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Zorunlu Gerekçe &amp; Salt-Okunur Fark</span></td>
+        <td class="py-3.5 px-4">Yayından veya arşivden geri çekilen planları ilk taslaktan ayırmak, yıllık Fiili Hizmet mührünü korumak ve sürüm farklarını denetime sunmak.</td>
+        <td class="py-3.5 px-4">Yayından <em>Revizyon</em> durumuna çekişte gerekçe ve yönetici şifresi zorunludur; yıllık Fiili Hizmet mührü kapalı arşivler açılamaz. Sürüm yalnızca yayınlandığında artar; <strong>[Revizyon Geçmişi]</strong> ile sürümler arası fark salt-okunur incelenir ve Excel'e aktarılır. Geçmiş ay revizyonları personeli rahatsız etmeden sessiz yayınlanır.</td>
+        <td class="py-3.5 px-4">Yayınlı/arşivli plan revizyona çekildiğinde veya geçmiş incelendiğinde.</td>
+        <td class="py-3.5 px-4">Yönetici / Admin</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
         <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Otomatik Taslak Yedeği, [Yedek Yükle] ve Toplu Aktarım</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Kısıt Doğrulamalı Taslak Kurtarma</span></td>
@@ -343,19 +357,21 @@ flowchart TB
     <span class="w-3 h-3 rounded bg-cyan-600 shrink-0"></span>
     <span>Adım Adım İşlem Rehberi</span>
   </h2>
-  <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">1. Yeni Nöbet Planı Açma ve 3 Adımlı Hazırlık Sihirbazı</h3>
+  <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">1. Yeni Nöbet Planı Açma ve Birleşik Hazırlık Simülasyon Ekranı</h3>
 
 <ol class="list-decimal list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-2 my-2">
   <li>Sol menüden <strong>[Nöbet Yönetimi] &gt; [Nöbet Planları]</strong> sayfasında <strong>[Yeni Plan]</strong> butonuna tıklayın; Yıl, Ay, Birim ve Hizmet Sınıfını seçip <strong>[Kaydet]</strong>'e basın.</li>
-  <li>Açılan <strong>Nöbet Planlama Hazırlığı</strong> sihirbazında sırasıyla resmi tatiller ile 35s/40s hedeflerini gözden geçirin (gerekirse <strong>[Çapraz Görevlendirme]</strong> üzerinden <strong>[Adalet Sırasına Göre Seç]</strong> ile destek personel ekleyin), <strong>[İleri]</strong> ile talepler ekranında varsa <strong>[Hızlı Talep Ekle]</strong> girişlerini yapın ve 3. adımda kapasite simülasyonunu doğrulayarak <strong>[Plan Taslağını Kaydet]</strong> butonuna tıklayın.</li>
+  <li>Açılan <strong>Hazırlık ve Simülasyon</strong> ekranının üst bölümünde çalışma günlerini, izin/kısıt listesini ve kadro kapasitesini (gerekirse <strong>[Çapraz Görevlendirme]</strong> ile destek personel ekleyerek) gözden geçirin.</li>
+  <li>Alt bölümdeki <strong>What-If Simülatörü</strong>'nde bekleyen personel isteklerini, cihaz kesintilerini ve <strong>±10 saat mesai makası daraltma</strong> seçeneğini deneyip <strong>[Simülasyonu Çalıştır]</strong>'a basın; sonucu beğenirseniz <strong>[Plan Taslağını Kaydet]</strong> ile taslağı oluşturun.</li>
 </ol>
 
-<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">2. Otomatik Dağıtım, Çapraz Doldurma ve Yedekten Geri Yükleme</h3>
+<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">2. Sabit Atama, Otomatik Dağıtım, Geri Alma ve Sürüm Geçmişi</h3>
 
 <ol class="list-decimal list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed pl-2 my-2">
   <li>Plan listesinde satırı seçip <strong>[Çizelgeyi Düzenle]</strong> butonuna tıklayın ve çizelge matrisine girin.</li>
-  <li>Üst araç çubuğunda <strong>[Otomatik Oluştur]</strong> butonuna basın; sistem iki ay önceki mutabakat kontrolünü geçtikten sonra mevcut taslağı otomatik yedekler ve arka planda nöbetleri yerleştirir (beğenmezseniz <strong>[Yedek Yükle]</strong> ile önceki taslağa dönebilirsiniz).</li>
-  <li>Hâlâ boş kalan slotlar varsa <strong>[Çapraz Birimden Doldur]</strong> penceresinden destek birimi ve gün kapsamını seçip <strong>[Otomatik Doldur]</strong> butonunu çalıştırın; ardından <strong>[Planı Onayla]</strong> ile çizelgeyi yayınlayın.</li>
+  <li>Dağıtım öncesinde korunmasını istediğiniz kritik atamaları <strong>[Sabit Atama]</strong> ile kilitleyin; ardından <strong>[Otomatik Oluştur]</strong> butonuna basın (kilitli hücreler korunur, yalnızca kilitsiz slotlar doldurulur).</li>
+  <li>Düzenlemelerden memnun kalmazsanız <strong>[Geri Al]</strong> / <strong>[Yinele]</strong> (<code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-cyan-700 dark:text-cyan-300 text-xs font-mono">Ctrl+Z</code> / <code class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-cyan-700 dark:text-cyan-300 text-xs font-mono">Ctrl+Y</code>) ile adımları geri alın veya ilk taslaktaysanız <strong>[Araçlar]</strong> altındaki temizleme seçeneklerini kullanın; ek senaryo denemeleri için araç çubuğundaki <strong>[Hazırlık Simülasyon]</strong> butonunu açın.</li>
+  <li>Hâlâ boş kalan slotlar varsa <strong>[Çapraz Birimden Doldur]</strong> penceresinden destek birimi ve gün kapsamını seçip <strong>[Otomatik Doldur]</strong> butonunu çalıştırın; ardından <strong>[Planı Onayla]</strong> ile çizelgeyi yayınlayın. Yayınlanan planlarda sonradan yapılan revizyonların sürüm farklarını <strong>[Revizyon Geçmişi]</strong> ekranından inceleyip Excel'e aktarabilirsiniz.</li>
 </ol>
 
 <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-5 mb-2">3. Hücreye Manuel Müdahale, İkame Önerisi ve Kural İhlali Onayı</h3>
@@ -450,7 +466,7 @@ flowchart TB
 
   <footer class="border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-16">
     <div class="max-w-[1720px] mx-auto px-6">
-      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.25) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
+      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.26) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
       <p class="mt-1 text-xs text-slate-400 dark:text-slate-500">Bu kılavuzdaki tüm ekran görüntüleri ve örnek kayıtlar KVKK 6698 kapsamında test amaçlı sentetik veridir; gerçek kişilerle benzerlikler tesadüfidir.</p>
     </div>
   </footer>

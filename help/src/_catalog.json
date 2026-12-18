@@ -261,11 +261,11 @@
         "tone": "emerald"
       },
       "cardTitle": "08. Nöbet Hazırlık & Dağıtım Motoru",
-      "cardDesc": "Aylık fiili çalışma parametreleri (35s/40s), arka plan iş parçacıklı solver optimizasyonu, interaktif çizelge matrisi, kural ihlal logu ve 3 gün limitli kısmi iptal.",
+      "cardDesc": "Birleşik Hazırlık ve Simülasyon (What-If) ekranı, Sabit Atama (kilitli hücre), tek tıkla Geri Al/Yinele, Revizyon sürüm karşılaştırması (v1, v2...) ve 3 gün limitli kısmi iptal.",
       "tags": [
-        "Solver Motoru",
-        "Çizelge Matrisi",
-        "JSON Snapshot",
+        "What-If Simülatör",
+        "Sabit Atama & Undo",
+        "Revizyon & Sürüm",
         "3 Gün Kuralı"
       ],
       "footerLabel": "Otomatik Çizelgeleme",

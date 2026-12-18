@@ -29,7 +29,7 @@
           </div>
           <div class="flex flex-col">
             <span class="text-lg font-extrabold tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
-              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.25</span>
+              RADPYS <span class="text-xs px-2 py-0.5 rounded font-mono font-semibold bg-cyan-100 text-cyan-800 dark:bg-cyan-900/60 dark:text-cyan-300 border border-cyan-200 dark:border-cyan-700/50">v4.0.6.26</span>
             </span>
             <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Kullanım Kılavuzu &amp; Karar Destek Portalı</span>
           </div>
@@ -83,7 +83,7 @@
   <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed max-w-4xl">
     Kural piramidinin üst kademelerini oluşturan hizmet sınıfı (Tabip, Radyoloji Teknisyeni vb.) ve birim bazlı kısıtları, Sert (Yasal) ile Yumusak (Kurumsal) ayrımını ve nöbet dağıtım adalet sınırlarını yönetmenizi sağlar.
   </p>
-  <div class="mt-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400"><strong>Kural Sırası:</strong> Bu sekmede hem Birim hem Hizmet Sınıfı birlikte seçildiğinde oluşturulan kural piramidin en tepesinde yer alır ve genel temel ayarları otomatik ezer.</div>
+  <div class="mt-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400"><strong>Kural Sırası ve Koruyucu Yön Kilidi:</strong> Hem Birim hem Hizmet Sınıfı birlikte seçildiğinde oluşturulan kural piramidin en tepesinde yer alır; ancak birim veya hizmet sınıfı özel kuralları aktif kurumsal genel kuraldan çalışan aleyhine daha gevşek tanımlanamaz. Kurumsal genel yasal kısıtlar silinemez ve pasife çekilemez.</div>
   
   
 </section>
@@ -185,11 +185,11 @@
         <td class="py-3.5 px-4">Departman Sorumlusu</td>
       </tr>
       <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Sayısal Değer &amp; [Aktif] Anahtarı</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Dinamik Eşik Kontrolü</span></td>
-        <td class="py-3.5 px-4">Kuralı silmeden geçici olarak devreye almak veya sınırını revize etmek.</td>
-        <td class="py-3.5 px-4">Girilen nöbet adedi veya saat sınırı yalnızca <strong>[Aktif]</strong> kutusu işaretliyken dağıtım motoru ve uyarılarda dikkate alınır.</td>
-        <td class="py-3.5 px-4">Kural güncellenirken.</td>
-        <td class="py-3.5 px-4">Yetkili Yönetici</td>
+        <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white"><strong>Sayısal Değer &amp; 2 Kademeli Koruyucu Yön Kilidi</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Çalışan Lehine Sıkılaştırma &amp; Admin Sudo</span></td>
+        <td class="py-3.5 px-4">Yasal sınırların yanlışlıkla çalışan aleyhine gevşetilmesini önlemek, mevzuat değişikliğinde kontrollü güncelleme sağlamak.</td>
+        <td class="py-3.5 px-4">Kurumsal genel yasal kurallar silinemez, pasife çekilemez ve kapsamı daraltılamaz; birim kuralları genel kuraldan gevşek olamaz. Çalışan lehine sıkılaştırma serbesttir; çalışan aleyhine gevşetme yalnızca Sistem Yöneticisi (Admin) şifre onayı ve en az 10 karakter gerekçeyle yapılır.</td>
+        <td class="py-3.5 px-4">Kural eklendiğinde veya güncellendiğinde.</td>
+        <td class="py-3.5 px-4">Yetkili Yönetici / Admin</td>
       </tr>
     </tbody>
   </table>
@@ -259,7 +259,16 @@
       <svg class="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
     </summary>
     <div class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800/60 pt-3 space-y-2">
-      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Tablodan ilgili kuralı seçip <strong>[Aktif]</strong> kutusundaki işareti kaldırarak <strong>[Kısıtı Güncelle]</strong> butonuna basmanız yeterlidir; kural tanımı korunur ancak planlamada uygulanmaz.</p>
+      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Yalnızca birim veya hizmet sınıfına özel oluşturduğunuz ek kurallarda <strong>[Aktif]</strong> kutusundaki işareti kaldırarak <strong>[Kısıtı Güncelle]</strong> butonuna basabilirsiniz. Kurumsal genel yasal kısıtlar ise mevzuat güvencesi gereği silinemez ve pasife çekilemez.</p>
+    </div>
+  </details>
+  <details class="group p-5 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 shadow-xs">
+    <summary class="font-bold text-slate-900 dark:text-white text-sm sm:text-base cursor-pointer flex items-center justify-between">
+      <span>Yasal bir kısıtın değerini çalışan aleyhine (örneğin haftalık çalışma saatini artırarak) değiştirebilir miyim?</span>
+      <svg class="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform shrink-0 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+    </summary>
+    <div class="mt-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed border-t border-slate-100 dark:border-slate-800/60 pt-3 space-y-2">
+      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">Birim veya hizmet sınıfı özelinde genel kuraldan daha gevşek sınır tanımlanmasına sistem kesinlikle izin vermez. Kurumsal genel kuralda mevzuat güncellemesi gibi zorunlu bir değişiklik gerekiyorsa, Sistem Yöneticisi (Admin) en az 10 karakterlik gerekçe ve şifre onayı ile güncelleme yapabilir.</p>
     </div>
   </details>
 </div>
@@ -295,7 +304,7 @@
 
   <footer class="border-t border-slate-200 dark:border-slate-800 py-8 bg-white dark:bg-slate-900 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-16">
     <div class="max-w-[1720px] mx-auto px-6">
-      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.25) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
+      <p>© 2024–2026 RADPYS Geliştirme Ekibi (v4.0.6.26) — Sağlık Bilgi Güvenliği &amp; KVKK Standartları ile Korunmaktadır.</p>
       <p class="mt-1 text-xs text-slate-400 dark:text-slate-500">Bu kılavuzdaki tüm ekran görüntüleri ve örnek kayıtlar KVKK 6698 kapsamında test amaçlı sentetik veridir; gerçek kişilerle benzerlikler tesadüfidir.</p>
     </div>
   </footer>

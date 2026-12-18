@@ -11,7 +11,7 @@
     }
   ],
   "readingTime": "4 Dakika",
-  "legalNote": "<strong>Kural Sırası:</strong> Bu sekmede hem Birim hem Hizmet Sınıfı birlikte seçildiğinde oluşturulan kural piramidin en tepesinde yer alır ve genel temel ayarları otomatik ezer."
+  "legalNote": "<strong>Kural Sırası ve Koruyucu Yön Kilidi:</strong> Hem Birim hem Hizmet Sınıfı birlikte seçildiğinde oluşturulan kural piramidin en tepesinde yer alır; ancak birim veya hizmet sınıfı özel kuralları aktif kurumsal genel kuraldan çalışan aleyhine daha gevşek tanımlanamaz. Kurumsal genel yasal kısıtlar silinemez ve pasife çekilemez."
 }
 ---
 
@@ -43,7 +43,7 @@ Eklenen kural piramit önceliğine göre genel ayarın yerine geçer; Sert kural
 | <strong>Kural Sınıfı (Sert / Yumusak)</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Delinemez vs Esnek Kısıt</span> | Yasal zorunlulukları esnetilebilir kurumsal tercihlerden ayırmak. | <em>Sert</em> sınıfı motor için mutlak engel oluşturur; <em>Yumusak</em> sınıfı ise çözümsüzlük riskinde ceza puanı karşılığı esnetilebilir. | Kural eklenirken. | Başhekimlik / Yönetici |
 | <strong>Hizmet Sınıfı Kapsamı</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Tum Hizmet Siniflari] veya Özel Grup</span> | Tabip, Radyoloji Teknisyeni gibi meslek gruplarına farklı limitler uygulamak. | Seçilen meslek grubuna özel değer uygulanır; <em>Tum Hizmet Siniflari</em> seçiliyse ayrım yapılmaksızın kapsamdaki herkese geçerlidir. | Meslek grubu ayrımında. | Birim Sorumlusu |
 | <strong>Birim Kapsamı</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">[Tum Birimler] veya Klinik</span> | Kuralı yalnızca belirli bir servise özgüleyip piramit önceliğini yükseltmek. | Hem Birim hem Hizmet Sınıfı seçildiğinde Piramit Öncelik 1 oluşur ve alt kademedeki tüm genel kuralları geçersiz kılar. | Birim kuralı tanımlanırken. | Departman Sorumlusu |
-| <strong>Sayısal Değer &amp; [Aktif] Anahtarı</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Dinamik Eşik Kontrolü</span> | Kuralı silmeden geçici olarak devreye almak veya sınırını revize etmek. | Girilen nöbet adedi veya saat sınırı yalnızca <strong>[Aktif]</strong> kutusu işaretliyken dağıtım motoru ve uyarılarda dikkate alınır. | Kural güncellenirken. | Yetkili Yönetici |
+| <strong>Sayısal Değer &amp; 2 Kademeli Koruyucu Yön Kilidi</strong><br><span class="text-[11px] text-slate-500 dark:text-slate-400">Çalışan Lehine Sıkılaştırma &amp; Admin Sudo</span> | Yasal sınırların yanlışlıkla çalışan aleyhine gevşetilmesini önlemek, mevzuat değişikliğinde kontrollü güncelleme sağlamak. | Kurumsal genel yasal kurallar silinemez, pasife çekilemez ve kapsamı daraltılamaz; birim kuralları genel kuraldan gevşek olamaz. Çalışan lehine sıkılaştırma serbesttir; çalışan aleyhine gevşetme yalnızca Sistem Yöneticisi (Admin) şifre onayı ve en az 10 karakter gerekçeyle yapılır. | Kural eklendiğinde veya güncellendiğinde. | Yetkili Yönetici / Admin |
 
 ## Arayüz Ekran Görünümleri {#screenshots}
 
@@ -68,5 +68,8 @@ Kural Piramidi uyarınca Birim + Hizmet Sınıfı ve tek başına Hizmet Sınıf
 <strong>Sert</strong> kurallar çözümsüzlük çıksa bile dağıtım motoru tarafından çiğnenemeyen katı kurallardır. <strong>Yumusak</strong> kurallar ise adalet dengesini hedefler; zorunlu personel yetersizliği halinde motor ceza puanını göze alarak bu sınırı asgari düzeyde esnetebilir.
 
 ### Mevcut bir kuralı silmeden geçici olarak nasıl devre dışı bırakabilirim?
-Tablodan ilgili kuralı seçip <strong>[Aktif]</strong> kutusundaki işareti kaldırarak <strong>[Kısıtı Güncelle]</strong> butonuna basmanız yeterlidir; kural tanımı korunur ancak planlamada uygulanmaz.
+Yalnızca birim veya hizmet sınıfına özel oluşturduğunuz ek kurallarda <strong>[Aktif]</strong> kutusundaki işareti kaldırarak <strong>[Kısıtı Güncelle]</strong> butonuna basabilirsiniz. Kurumsal genel yasal kısıtlar ise mevzuat güvencesi gereği silinemez ve pasife çekilemez.
+
+### Yasal bir kısıtın değerini çalışan aleyhine (örneğin haftalık çalışma saatini artırarak) değiştirebilir miyim?
+Birim veya hizmet sınıfı özelinde genel kuraldan daha gevşek sınır tanımlanmasına sistem kesinlikle izin vermez. Kurumsal genel kuralda mevzuat güncellemesi gibi zorunlu bir değişiklik gerekiyorsa, Sistem Yöneticisi (Admin) en az 10 karakterlik gerekçe ve şifre onayı ile güncelleme yapabilir.
 :::
